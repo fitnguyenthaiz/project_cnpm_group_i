@@ -1,1 +1,1 @@
-# project_cnpm_group_i
+Dự án môn công nghệ phần mềm nhóm I
