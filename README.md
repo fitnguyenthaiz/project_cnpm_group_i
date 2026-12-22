@@ -2,9 +2,7 @@
 
 ## Giới thiệu
 
-Đây là repository đồ án môn Công nghệ phần mềm của Nhóm I, sử dụng Odoo 19 Community làm nền tảng khảo sát và phát triển phần mở rộng.
-
-Chủ đề nhóm lựa chọn thuộc phân hệ **Studio**:
+Đề tài **Studio**:
 
 > **STD-MF-02 – Thiết kế bố cục biểu mẫu và xem trước**
 
