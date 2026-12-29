@@ -24,6 +24,12 @@
 - G0-1 đã xác nhận phạm vi toàn dự án. G0-2 đến G0-6 còn nội dung cần chốt hoặc kiểm tra. Có thể chuẩn bị khung add-on và giao diện tĩnh, phần lưu nháp còn phụ thuộc thiết kế lịch sử khóa yêu cầu.
 - Studio Lab có kết quả kiểm tra sơ bộ từ lần thiết lập trước. Lượt này Docker Engine đang dừng và không có lần chạy Odoo mới. Cả 18 ca kiểm thử của add-on đồ án vẫn chưa chạy.
 
+## Cập nhật NIC-10 ngày 29/12/2026
+
+Trung đã hoàn thiện phương án CLASS-02, ERD-02 và từ điển dữ liệu trên nhánh `docs/trung/NIC-10-class-erd`. Thiết kế bổ sung SaveRequest để nhận ra yêu cầu gửi lại sau những lần lưu khác, quy định thứ tự nhóm và tách phiên bản nền khỏi phiên bản nháp. Xem [báo cáo cá nhân](../individual/trung/NIC-10.md) để đối chiếu phạm vi, cách kiểm tra và các mục chờ Thái/Thịnh rà soát. Đây là thiết kế đề xuất chờ duyệt, chưa thay trạng thái các quyết định G0.
+
+PDF sơ đồ chung được đồng bộ trang 7 (Class) và 8 (ERD); nội dung tám trang khác và kích thước cả 10 trang được đối chiếu giữ nguyên từ main. Đã kiểm tra XML, nhãn giữa nguồn/SVG và hình render; chưa chạy TC-01 đến TC-18 hoặc viết model Odoo.
+
 ## Phối hợp tiếp theo
 
 Từng thành viên đồng bộ fork, sửa hình và nội dung phụ trách trên nhánh riêng, rồi gửi PR. Trong buổi rà soát, nhóm cần xác nhận mẫu dữ liệu, chính sách quyền và cách xử lý bản nháp khi hai phiên cùng sửa. Khi lập kế hoạch cho các sprint sau, cần tính cả sáu luồng còn lại.
