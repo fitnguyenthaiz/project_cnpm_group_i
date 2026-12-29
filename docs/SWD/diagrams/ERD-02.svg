@@ -1,130 +1,201 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 731" width="1290" height="731" role="img" aria-labelledby="fig-title fig-desc">
-  <title id="fig-title">Quan hệ dữ liệu của bản nháp bố cục</title>
-  <desc id="fig-desc">Mô hình logic đề xuất. Bản nháp tham chiếu đến chủ sở hữu, công ty và biểu mẫu. Trường hiển thị và trường nguồn của điều kiện thuộc cùng mô hình với biểu mẫu.</desc>
-  <rect width="1290" height="731" fill="#FFFFFF" />
-  <text id="v3" x="645.0" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#000000">Sơ đồ quan hệ dữ liệu</text>
-  <g transform="translate(0,-66)">
-    <rect id="v7" x="42" y="140" width="162" height="90" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <rect id="v8" x="42" y="140" width="162" height="44" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <text id="v9" x="123.0" y="169.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">res.users</text>
-    <text id="v10" x="56" y="212.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">PK</text>
-    <text id="v11" x="112" y="213.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">id</text>
-    <rect id="v13" x="42" y="256" width="162" height="90" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <rect id="v14" x="42" y="256" width="162" height="44" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <text id="v15" x="123.0" y="285.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">res.company</text>
-    <text id="v16" x="56" y="328.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">PK</text>
-    <text id="v17" x="112" y="329.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">id</text>
-    <rect id="v19" x="42" y="372" width="162" height="126" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <rect id="v20" x="42" y="372" width="162" height="44" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <text id="v21" x="123.0" y="401.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">ir.ui.view</text>
-    <text id="v22" x="56" y="444.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">PK</text>
-    <text id="v23" x="112" y="445.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">id</text>
-    <text id="v25" x="112" y="481.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">model</text>
-    <rect id="v27" x="305" y="140" width="254" height="362" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <rect id="v28" x="305" y="140" width="254" height="64" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <text id="v29" x="432.0" y="166.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">LayoutDraft</text>
-    <text id="v30" x="432.0" y="191.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#000000">erp.studio.layout.draft</text>
-    <text id="v31" x="319" y="232.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">PK</text>
-    <text id="v32" x="375" y="233.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">id</text>
-    <text id="v34" x="319" y="268.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">FK</text>
-    <text id="v35" x="375" y="269.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">owner_id</text>
-    <text id="v36" x="319" y="304.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">FK</text>
-    <text id="v37" x="375" y="305.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">company_id</text>
-    <text id="v39" x="319" y="340.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">FK</text>
-    <text id="v40" x="375" y="341.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">view_id</text>
-    <text id="v41" x="375" y="377.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">base_revision</text>
-    <text id="v43" x="375" y="413.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">version</text>
-    <text id="v44" x="375" y="449.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">impact</text>
-    <text id="v46" x="375" y="485.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">request_key</text>
-    <rect id="v48" x="660" y="140" width="240" height="326" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <rect id="v49" x="660" y="140" width="240" height="64" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <text id="v50" x="780.0" y="166.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">LayoutItem</text>
-    <text id="v51" x="780.0" y="191.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#000000">Thành phần bố cục</text>
-    <text id="v52" x="674" y="232.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">PK</text>
-    <text id="v53" x="730" y="233.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">id</text>
-    <text id="v55" x="674" y="268.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">FK</text>
-    <text id="v56" x="730" y="269.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">draft_id</text>
-    <text id="v57" x="674" y="304.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">FK</text>
-    <text id="v58" x="730" y="305.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">field_id</text>
-    <text id="v60" x="730" y="341.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">group_name</text>
-    <text id="v61" x="730" y="377.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">position</text>
-    <text id="v63" x="730" y="413.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">tab_order</text>
-    <text id="v64" x="730" y="449.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">widget</text>
-    <rect id="v66" x="1001" y="140" width="247" height="254" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <rect id="v67" x="1001" y="140" width="247" height="64" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <text id="v68" x="1124.5" y="166.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">VisibilityRule</text>
-    <text id="v69" x="1124.5" y="191.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#000000">Điều kiện hiển thị</text>
-    <text id="v70" x="1015" y="232.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">PK</text>
-    <text id="v71" x="1071" y="233.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">id</text>
-    <text id="v73" x="1015" y="268.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">FK UQ</text>
-    <text id="v74" x="1071" y="269.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">item_id</text>
-    <text id="v75" x="1015" y="304.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">FK</text>
-    <text id="v76" x="1071" y="305.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">source_field_id</text>
-    <text id="v78" x="1071" y="341.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">operator</text>
-    <text id="v79" x="1071" y="377.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">typed_value</text>
-    <rect id="v81" x="398" y="563" width="228" height="126" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <rect id="v82" x="398" y="563" width="228" height="44" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <text id="v83" x="512.0" y="592.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">ir.model</text>
-    <text id="v84" x="412" y="635.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">PK</text>
-    <text id="v85" x="468" y="636.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">id</text>
-    <text id="v87" x="468" y="672.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">model</text>
-    <rect id="v89" x="761" y="563" width="416" height="198" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <rect id="v90" x="761" y="563" width="416" height="44" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" />
-    <text id="v91" x="969.0" y="592.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">ir.model.fields</text>
-    <text id="v92" x="775" y="635.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">PK</text>
-    <text id="v93" x="831" y="636.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">id</text>
-    <text id="v95" x="775" y="671.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">FK</text>
-    <text id="v96" x="831" y="672.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">model_id</text>
-    <text id="v97" x="831" y="708.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">name</text>
-    <text id="v99" x="831" y="744.12" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">ttype</text>
-    <g id="e100">
-      <line x1="204" y1="203" x2="305" y2="203" stroke="#000000" stroke-width="1.4" stroke-dasharray="none" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2760 2050" width="2760" height="2050" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">ERD-02 - Dữ liệu bố cục nháp</title>
+  <desc id="fig-desc">Thiết kế logic đề xuất NIC-10: phân biệt bảng Odoo có sẵn và dữ liệu nháp. Sổ yêu cầu lưu cùng giao dịch giúp nhận ra yêu cầu gửi lại; xem trước không có bảng và không ghi dữ liệu nền.</desc>
+  <rect x="0" y="0" width="2760" height="2050" fill="#FFFFFF" />
+  <g id="relations" fill="none" stroke="#000000" stroke-width="1.6">
+    <path d="M 1100,265 L 1320,265" stroke-dasharray="8 5" />
+    <path d="M 1760,265 L 2020,265" />
+    <path d="M 875,435 L 875,630" />
+    <path d="M 380,696 L 650,696" />
+    <path d="M 380,1026 L 510,1026 L 510,927 L 650,927" />
+    <path d="M 1210,825 L 1450,825" />
+    <path d="M 2160,446 L 2080,446 L 2080,770 L 2010,770" />
+    <path d="M 2390,446 L 2390,630" />
+    <path d="M 2010,930 L 2170,930" />
+    <path d="M 940,1005 L 940,1350" />
+    <path d="M 430,1466 L 650,1466" />
+    <path d="M 430,1766 L 650,1766" />
+  </g>
+  <g id="entities">
+    <g id="ir_ui_view">
+      <rect x="650" y="170" width="450" height="265" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" />
+      <text x="875.0" y="203.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">ir.ui.view</text>
+      <text x="875.0" y="235.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Odoo có sẵn - chỉ đọc</text>
+      <line x1="650" y1="256" x2="1100" y2="256" stroke="#000000" stroke-width="1.6" />
+      <text x="668" y="286.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
+      <text x="668" y="319.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">model : Char (không phải FK)</text>
+      <text x="668" y="352.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">type : Selection (form)</text>
+      <text x="668" y="385.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  inherit_id : ir.ui.view [0..1]</text>
+      <text x="668" y="418.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">arch_db : Text</text>
     </g>
-    <text id="v101" x="213" y="188.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">1</text>
-    <text id="v102" x="296" y="188.44" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">0..*</text>
-    <text id="v103" x="254.5" y="221.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">owner_id</text>
-    <g id="e104">
-      <line x1="204" y1="319" x2="305" y2="319" stroke="#000000" stroke-width="1.4" stroke-dasharray="none" />
+    <g id="ir_model">
+      <rect x="1320" y="170" width="440" height="166" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" />
+      <text x="1540.0" y="203.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">ir.model</text>
+      <text x="1540.0" y="235.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Odoo có sẵn - chỉ đọc</text>
+      <line x1="1320" y1="256" x2="1760" y2="256" stroke="#000000" stroke-width="1.6" />
+      <text x="1338" y="286.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
+      <text x="1338" y="319.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">UQ  model : Char</text>
     </g>
-    <text id="v105" x="213" y="304.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">1</text>
-    <text id="v106" x="296" y="304.44" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">0..*</text>
-    <text id="v107" x="254.5" y="337.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">company_id</text>
-    <g id="e108">
-      <line x1="204" y1="435" x2="305" y2="435" stroke="#000000" stroke-width="1.4" stroke-dasharray="none" />
+    <g id="ir_model_fields">
+      <rect x="2020" y="170" width="440" height="276" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" />
+      <text x="2240.0" y="203.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">ir.model.fields</text>
+      <text x="2240.0" y="235.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Odoo có sẵn - chỉ đọc</text>
+      <line x1="2020" y1="256" x2="2460" y2="256" stroke="#000000" stroke-width="1.6" />
+      <text x="2038" y="286.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
+      <text x="2038" y="319.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  model_id : ir.model</text>
+      <text x="2038" y="352.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">name : Char</text>
+      <text x="2038" y="385.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">ttype : Selection</text>
+      <line x1="2020" y1="396" x2="2460" y2="396" stroke="#000000" stroke-width="1.6" />
+      <text x="2038" y="423.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Trường phải thuộc schema form.</text>
     </g>
-    <text id="v109" x="213" y="420.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">1</text>
-    <text id="v110" x="296" y="420.44" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">0..*</text>
-    <text id="v111" x="254.5" y="453.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">view_id</text>
-    <g id="e112">
-      <line x1="559" y1="251" x2="660" y2="251" stroke="#000000" stroke-width="1.4" stroke-dasharray="none" />
+    <g id="res_users">
+      <rect x="60" y="630" width="320" height="133" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" />
+      <text x="220.0" y="663.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">res.users</text>
+      <text x="220.0" y="695.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Odoo có sẵn</text>
+      <line x1="60" y1="716" x2="380" y2="716" stroke="#000000" stroke-width="1.6" />
+      <text x="78" y="746.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
     </g>
-    <text id="v113" x="568" y="236.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">1</text>
-    <text id="v114" x="651" y="236.44" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">0..*</text>
-    <g id="e115">
-      <line x1="900" y1="251" x2="1001" y2="251" stroke="#000000" stroke-width="1.4" stroke-dasharray="none" />
+    <g id="res_company">
+      <rect x="60" y="960" width="320" height="133" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" />
+      <text x="220.0" y="993.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">res.company</text>
+      <text x="220.0" y="1025.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Odoo có sẵn</text>
+      <line x1="60" y1="1046" x2="380" y2="1046" stroke="#000000" stroke-width="1.6" />
+      <text x="78" y="1076.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
     </g>
-    <text id="v116" x="909" y="236.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">1</text>
-    <text id="v117" x="992" y="236.44" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">0..1</text>
-    <text id="v118" x="609.5" y="269.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">draft_id</text>
-    <text id="v119" x="950.5" y="269.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">item_id</text>
-    <g id="e120">
-      <line x1="626" y1="630" x2="761" y2="630" stroke="#000000" stroke-width="1.4" stroke-dasharray="none" />
+    <g id="LayoutDraft">
+      <rect x="650" y="630" width="560" height="375" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" />
+      <text x="930.0" y="663.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">LayoutDraft</text>
+      <text x="930.0" y="695.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">erp.studio.layout.draft - đề xuất</text>
+      <line x1="650" y1="716" x2="1210" y2="716" stroke="#000000" stroke-width="1.6" />
+      <text x="668" y="746.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
+      <text x="668" y="779.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  owner_id : res.users</text>
+      <text x="668" y="812.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  company_id : res.company</text>
+      <text x="668" y="845.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  view_id : ir.ui.view</text>
+      <text x="668" y="878.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">base_revision : Char</text>
+      <text x="668" y="911.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">version : Integer &gt; 0</text>
+      <text x="668" y="944.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">impact : Text (không rỗng)</text>
+      <line x1="650" y1="955" x2="1210" y2="955" stroke="#000000" stroke-width="1.6" />
+      <text x="668" y="982.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Không lưu request_key tại đây.</text>
     </g>
-    <text id="v121" x="635" y="615.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">1</text>
-    <text id="v122" x="752" y="615.44" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">0..*</text>
-    <text id="v123" x="693.5" y="648.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">model_id</text>
-    <g id="e124">
-      <line x1="798" y1="466" x2="798" y2="563" stroke="#000000" stroke-width="1.4" stroke-dasharray="none" />
+    <g id="LayoutItem">
+      <rect x="1450" y="630" width="560" height="468" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" />
+      <text x="1730.0" y="663.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">LayoutItem</text>
+      <text x="1730.0" y="695.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Phần tử bố cục - đề xuất</text>
+      <line x1="1450" y1="716" x2="2010" y2="716" stroke="#000000" stroke-width="1.6" />
+      <text x="1468" y="746.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
+      <text x="1468" y="779.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  draft_id : LayoutDraft</text>
+      <text x="1468" y="812.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  field_id : ir.model.fields</text>
+      <text x="1468" y="845.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">group_name : Char</text>
+      <text x="1468" y="878.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">group_order : Integer &gt; 0</text>
+      <text x="1468" y="911.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">position : Integer &gt; 0</text>
+      <text x="1468" y="944.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">tab_order : Integer &gt; 0</text>
+      <text x="1468" y="977.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">widget : Char</text>
+      <line x1="1450" y1="988" x2="2010" y2="988" stroke="#000000" stroke-width="1.6" />
+      <text x="1468" y="1015.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">UQ (draft_id, field_id)</text>
+      <text x="1468" y="1045.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">UQ (draft_id, group_order, position)</text>
+      <text x="1468" y="1075.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">UQ (draft_id, tab_order)</text>
     </g>
-    <text id="v125" x="807" y="487.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">0..*</text>
-    <text id="v126" x="807" y="550.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">1</text>
-    <text id="v127" x="807" y="512.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">field_id</text>
-    <g id="e128">
-      <line x1="1074" y1="394" x2="1074" y2="563" stroke="#000000" stroke-width="1.4" stroke-dasharray="none" />
+    <g id="VisibilityRule">
+      <rect x="2170" y="630" width="530" height="309" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" />
+      <text x="2435.0" y="663.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">VisibilityRule</text>
+      <text x="2435.0" y="695.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Điều kiện hiển thị - đề xuất</text>
+      <line x1="2170" y1="716" x2="2700" y2="716" stroke="#000000" stroke-width="1.6" />
+      <text x="2188" y="746.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
+      <text x="2188" y="779.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK,UQ  item_id : LayoutItem</text>
+      <text x="2188" y="812.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  source_field_id : ir.model.fields</text>
+      <text x="2188" y="845.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">operator : Selection (eq)</text>
+      <text x="2188" y="878.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">typed_value : Json (Boolean)</text>
+      <line x1="2170" y1="889" x2="2700" y2="889" stroke="#000000" stroke-width="1.6" />
+      <text x="2188" y="916.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Mỗi mục có tối đa một điều kiện.</text>
     </g>
-    <text id="v129" x="1083" y="415.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">0..*</text>
-    <text id="v130" x="1083" y="550.44" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">1</text>
-    <text id="v131" x="1083" y="512.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">source_field_id</text>
+    <g id="SaveRequest">
+      <rect x="650" y="1350" width="620" height="471" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" />
+      <text x="960.0" y="1383.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">SaveRequest</text>
+      <text x="960.0" y="1415.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">erp.studio.save.request - đề xuất</text>
+      <line x1="650" y1="1436" x2="1270" y2="1436" stroke="#000000" stroke-width="1.6" />
+      <text x="668" y="1466.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
+      <text x="668" y="1499.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  owner_id : res.users</text>
+      <text x="668" y="1532.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  company_id : res.company</text>
+      <text x="668" y="1565.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">request_key : Char(128)</text>
+      <text x="668" y="1598.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">canonical_request : Json</text>
+      <text x="668" y="1631.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">FK  draft_id : LayoutDraft</text>
+      <text x="668" y="1664.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">result_version : Integer &gt; 0</text>
+      <text x="668" y="1697.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">result_warning_codes : Json</text>
+      <text x="668" y="1730.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">create_date : Datetime</text>
+      <line x1="650" y1="1741" x2="1270" y2="1741" stroke="#000000" stroke-width="1.6" />
+      <text x="668" y="1768.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">UQ (owner_id, company_id, request_key)</text>
+      <text x="668" y="1798.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Chỉ lưu kết quả thành công; bất biến.</text>
+    </g>
+    <g id="res_users_ref">
+      <rect x="60" y="1400" width="370" height="133" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" stroke-dasharray="8 5" />
+      <text x="245.0" y="1433.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">res.users [tham chiếu]</text>
+      <text x="245.0" y="1465.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Cùng bảng res.users ở trên</text>
+      <line x1="60" y1="1486" x2="430" y2="1486" stroke="#000000" stroke-width="1.6" />
+      <text x="78" y="1516.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
+    </g>
+    <g id="res_company_ref">
+      <rect x="60" y="1700" width="370" height="133" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" stroke-dasharray="8 5" />
+      <text x="245.0" y="1733.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">res.company [tham chiếu]</text>
+      <text x="245.0" y="1765.8" fill="#000000" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle">Cùng bảng res.company ở trên</text>
+      <line x1="60" y1="1786" x2="430" y2="1786" stroke="#000000" stroke-width="1.6" />
+      <text x="78" y="1816.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK  id : Integer</text>
+    </g>
+  </g>
+  <g id="labels">
+    <text x="1380.0" y="60.9" fill="#000000" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">ERD-02 - Dữ liệu bố cục nháp</text>
+    <text x="1380.0" y="105.55" fill="#000000" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">NIC-10 / STD-MF-02 - Mô hình logic đề xuất; chờ Thái và nhóm rà soát G0-5</text>
+    <text x="1120" y="294.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..*</text>
+    <text x="1260" y="294.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="1105" y="239.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">model = model (logic)</text>
+    <text x="1780" y="294.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="1940" y="294.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..*</text>
+    <text x="1800" y="239.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">model_id</text>
+    <text x="890" y="469.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="890" y="606.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..*</text>
+    <text x="890" y="531.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">view_id</text>
+    <text x="395" y="726.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="575" y="726.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..*</text>
+    <text x="440" y="672.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">owner_id</text>
+    <text x="395" y="1057.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="575" y="959.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..*</text>
+    <text x="385" y="986.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">company_id</text>
+    <text x="1227" y="857.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="1370" y="857.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..*</text>
+    <text x="1235" y="801.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">draft_id</text>
+    <text x="2120" y="478.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="2020" y="804.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..*</text>
+    <text x="2088" y="551.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">field_id</text>
+    <text x="2405" y="479.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="2405" y="606.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..*</text>
+    <text x="2410" y="551.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">source_field_id</text>
+    <text x="2020" y="961.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="2100" y="961.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..1</text>
+    <text x="2015" y="906.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">item_id</text>
+    <text x="955" y="1037.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="955" y="1327.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1..*</text>
+    <text x="955" y="1196.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">draft_id</text>
+    <text x="442" y="1499.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="575" y="1499.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..*</text>
+    <text x="460" y="1442.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">owner_id</text>
+    <text x="442" y="1799.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">1</text>
+    <text x="575" y="1799.35" fill="#000000" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">0..*</text>
+    <text x="445" y="1742.65" fill="#000000" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">company_id</text>
+    <text x="1450" y="1361.1" fill="#000000" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">Quy ước và ràng buộc đọc cùng Data-Dictionary.md</text>
+    <text x="1450" y="1413.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">PK: khóa chính; FK: tham chiếu; UQ: duy nhất; 0..*: không hoặc nhiều.</text>
+    <text x="1450" y="1447.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">Các FK custom là bắt buộc; không có bảng PreviewService.</text>
+    <text x="1450" y="1481.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">Hai ô [tham chiếu] biểu diễn lại cùng bảng native, không tạo bảng mới.</text>
+    <text x="1450" y="1515.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">Đường nét đứt là đối chiếu ir.ui.view.model = ir.model.model, không phải FK.</text>
+    <text x="1450" y="1549.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">inherit_id là FK native tùy chọn tới chính ir.ui.view; không tạo phiên bản nháp.</text>
+    <text x="1450" y="1617.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">Một giao dịch: kiểm tra version nguyên tử + ghi toàn bộ nháp + ghi SaveRequest.</text>
+    <text x="1450" y="1651.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">Cùng khóa/nội dung chuẩn hóa: trả kết quả cũ, kể cả đã có lần lưu sau.</text>
+    <text x="1450" y="1685.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">Cùng khóa/nội dung khác: KEY_CONFLICT; lỗi giữa chừng: rollback toàn bộ.</text>
+    <text x="1450" y="1719.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">base_revision nhận diện schema hiệu lực sau kế thừa; khác version của nháp.</text>
+    <text x="1450" y="1753.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">group_order xác định nhóm; position trong nhóm; tab_order trên toàn nháp.</text>
+    <text x="1450" y="1821.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">field_id và source_field_id phải thuộc model và schema form đã kiểm tra.</text>
+    <text x="1450" y="1855.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">Metadata Odoo chỉ đọc; xem trước/lưu nháp không ghi view hoặc dữ liệu nghiệp vụ.</text>
+    <text x="1450" y="1889.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">R1/R2, M1/M2 và dữ liệu xem trước chỉ sống trong lần gọi; không lưu ở ERD.</text>
+    <text x="1450" y="1923.7" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start">Chính sách giữ lịch sử và chi tiết kiểm tra nền là đề xuất chờ duyệt G0-5.</text>
+    <text x="1380.0" y="2005.2" fill="#000000" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Bản thiết kế logic, chưa tạo bảng/model hoặc xác nhận kiểm thử Odoo.</text>
   </g>
 </svg>
