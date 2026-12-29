@@ -1,189 +1,996 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1270 935" width="1270" height="935" role="img" aria-labelledby="fig-title fig-desc">
-  <title id="fig-title">Từ biểu mẫu liên hệ đến bản nháp</title>
-  <desc id="fig-desc">STD-MF-02. Luồng màn hình. Bản nháp đề xuất cho Odoo 19 Community.</desc>
-  <rect width="1270" height="935" fill="#FFFFFF" />
-  <g id="n2">
-    <text x="635.0" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#000000">Luồng màn hình</text>
-  </g>
-  <g transform="translate(0,-58)">
-    <g id="UI-01">
-      <rect x="42" y="132" width="534" height="354" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n4">
-      <text x="104.5" y="171.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">UI-01</text>
-    </g>
-    <g id="n5">
-      <text x="164" y="172.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#000000">Chọn biểu mẫu và phiên bản</text>
-    </g>
-    <g id="n6">
-      <rect x="62" y="197" width="494" height="1" rx="0" stroke="none" stroke-width="1.6" fill="#000000" />
-    </g>
-    <g id="n7">
-      <text x="65" y="249.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Biểu mẫu</text>
-    </g>
-    <g id="n8">
-      <rect x="213" y="224" width="337" height="40" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n9">
-      <text x="225" y="249.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Liên hệ  ·  res.partner</text>
-    </g>
-    <g id="n10">
-      <text x="65" y="305.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Mã khung nhìn</text>
-    </g>
-    <g id="n11">
-      <rect x="213" y="280" width="337" height="40" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n12">
-      <text x="225" y="305.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">base.view_partner_form</text>
-    </g>
-    <g id="n13">
-      <text x="65" y="361.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Phiên bản nền</text>
-    </g>
-    <g id="n14">
-      <rect x="213" y="336" width="337" height="40" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n15">
-      <text x="225" y="361.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">V1</text>
-    </g>
-    <g id="goLayout">
-      <rect x="357" y="417" width="193" height="42" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="453.5" y="443.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Thiết kế bố cục</text>
-    </g>
-    <g id="UI-02">
-      <rect x="694" y="132" width="534" height="354" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n16">
-      <text x="756.5" y="171.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">UI-02</text>
-    </g>
-    <g id="n17">
-      <text x="816" y="172.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#000000">Bố cục và điều kiện</text>
-    </g>
-    <g id="n18">
-      <rect x="714" y="197" width="494" height="1" rx="0" stroke="none" stroke-width="1.6" fill="#000000" />
-    </g>
-    <g id="n19">
-      <text x="718" y="232.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Nhóm liên hệ</text>
-    </g>
-    <g id="n20">
-      <rect x="718" y="250" width="484" height="45" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="960" y="278.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">1. Tên (char)     /     2. Điện thoại (phone)</text>
-    </g>
-    <g id="n21">
-      <rect x="718" y="304" width="484" height="38" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="960" y="328.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">3. Email (email)</text>
-    </g>
-    <g id="n22">
-      <text x="718" y="380.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Hiện Điện thoại khi is_company = true.</text>
-    </g>
-    <g id="goPreview">
-      <rect x="1009" y="417" width="193" height="42" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="1105.5" y="443.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Xem trước</text>
-    </g>
-    <g id="UI-03">
-      <rect x="694" y="603" width="534" height="354" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n23">
-      <text x="756.5" y="642.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">UI-03</text>
-    </g>
-    <g id="n24">
-      <text x="816" y="643.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#000000">Xem trước theo vai trò</text>
-    </g>
-    <g id="n25">
-      <rect x="714" y="668" width="494" height="1" rx="0" stroke="none" stroke-width="1.6" fill="#000000" />
-    </g>
-    <g id="n26">
-      <text x="717" y="711.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Vai trò mẫu</text>
-    </g>
-    <g id="n27">
-      <rect x="865" y="686" width="337" height="40" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n28">
-      <text x="877" y="711.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">R2 (hạn chế)</text>
-    </g>
-    <g id="n29">
-      <text x="717" y="764.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Tên</text>
-    </g>
-    <g id="n30">
-      <rect x="865" y="739" width="337" height="40" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n31">
-      <text x="877" y="764.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Công ty Mẫu</text>
-    </g>
-    <g id="n32">
-      <text x="717" y="817.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Điện thoại</text>
-    </g>
-    <g id="n33">
-      <rect x="865" y="792" width="337" height="40" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n34">
-      <text x="877" y="817.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">000 000 0000</text>
-    </g>
-    <g id="n35">
-      <text x="718" y="862.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Đã lọc dữ liệu theo vai trò.</text>
-    </g>
-    <g id="back">
-      <rect x="718" y="888" width="151" height="42" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="793.5" y="914.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Sửa bố cục</text>
-    </g>
-    <g id="goSave">
-      <rect x="993" y="888" width="209" height="42" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="1097.5" y="914.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Tiếp tục lưu nháp</text>
-    </g>
-    <g id="UI-04">
-      <rect x="42" y="603" width="534" height="354" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n36">
-      <text x="104.5" y="642.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">UI-04</text>
-    </g>
-    <g id="n37">
-      <text x="164" y="643.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#000000">Lưu nháp kèm tác động</text>
-    </g>
-    <g id="n38">
-      <rect x="62" y="668" width="494" height="1" rx="0" stroke="none" stroke-width="1.6" fill="#000000" />
-    </g>
-    <g id="n39">
-      <text x="67" y="708.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Mô tả tác động</text>
-    </g>
-    <g id="n40">
-      <rect x="66" y="733" width="484" height="89" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="308" y="772.82" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Đưa Tên lên đầu nhóm liên hệ. Chỉ hiển thị</text>
-      <text x="308" y="793.74" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Điện thoại với liên hệ doanh nghiệp.</text>
-    </g>
-    <g id="n41">
-      <text x="66" y="861.78" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#000000">Giữ nguyên biểu mẫu đang sử dụng.</text>
-    </g>
-    <g id="saveDraft">
-      <rect x="357" y="888" width="193" height="42" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="453.5" y="914.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Lưu bản nháp</text>
-    </g>
-    <g id="n42">
-      <polygon points="694,309.0 683.0,303.5 683.0,314.5" fill="#000000" />
-      <polyline points="576,309 686,309" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n43">
-      <text x="635" y="288.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">Thiết kế</text>
-    </g>
-    <g id="n44">
-      <polygon points="1094.5,603 1100.0,592.0 1089.0,592.0" fill="#000000" />
-      <polyline points="1094.5,486 1094.5,595" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n45">
-      <text x="1016.5" y="545.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">Xem trước</text>
-    </g>
-    <g id="n46">
-      <polygon points="800.8,486 795.3,497.0 806.3,497.0" fill="#000000" />
-      <polyline points="800.8,603 800.8,494" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n47">
-      <text x="872" y="545.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">Sửa lại</text>
-    </g>
-    <g id="n48">
-      <polygon points="576,780.0 587.0,785.5 587.0,774.5" fill="#000000" />
-      <polyline points="694,780 584,780" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n49">
-      <text x="635" y="761.44" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">Tiếp tục</text>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1718px" height="1457px" viewBox="0 0 1718 1457" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">Luồng màn hình thiết kế và xem trước</title>
+  <desc id="fig-desc">Chọn biểu mẫu ở UI-01, chỉnh bố cục và điều kiện ở UI-02, xem trước ở UI-03 rồi nhập tác động và lưu nháp ở UI-04. Tại UI-03 có thể đổi vai trò để tải lại hoặc trở về UI-02. Các khung nét đứt minh họa những ngoại lệ riêng.</desc>
+  <defs />
+  <rect fill="#FFFFFF" width="100%" height="100%" x="0" y="0" />
+  <g>
+    <g data-cell-id="0">
+      <g data-cell-id="1">
+        <g data-cell-id="v1">
+          <g>
+            <rect x="25" y="24" width="1080" height="48" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="34px">
+              <text x="25" y="64" fill="#000000">Luồng màn hình thiết kế và xem trước</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="v2">
+          <g>
+            <rect x="1161" y="24" width="506" height="48" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="end" font-size="23px">
+              <text x="1667" y="58.5" fill="#000000">FLOW-02    /    STD-MF-02</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="UI-01">
+          <g transform="translate(0.5,0.5)">
+            <rect x="25" y="98" width="732" height="566" fill="#ffffff" stroke="#000000" stroke-width="2.8" />
+          </g>
+          <g data-cell-id="v4">
+            <g>
+              <rect x="31" y="102" width="100" height="55" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+                <text x="81" y="139.5" fill="#000000">UI-01</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v5">
+            <g>
+              <rect x="137" y="112" width="2" height="34" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v6">
+            <g>
+              <rect x="163" y="102" width="576" height="55" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="26px">
+                <text x="163" y="141.5" fill="#000000">Chọn biểu mẫu và phiên bản nền</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v7">
+            <g>
+              <rect x="25" y="160" width="732" height="2" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v8">
+            <g>
+              <rect x="53" y="186" width="188" height="50" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
+                <text x="53" y="221" fill="#000000">Phân hệ</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v9">
+            <g>
+              <rect x="255" y="186" width="474" height="50" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
+                <text x="270" y="221" fill="#000000">Liên hệ</text>
+              </g>
+            </g>
+            <g data-cell-id="v10">
+              <g>
+                <path d="M 698 204 L 707 211.5 L 698 219 Z" fill="#000000" stroke="none" transform="rotate(90,702.5,211.5)" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v11">
+            <g>
+              <rect x="53" y="257" width="188" height="50" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
+                <text x="53" y="292" fill="#000000">Mô hình</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v12">
+            <g>
+              <rect x="255" y="257" width="474" height="50" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
+                <text x="270" y="292" fill="#000000">Liên hệ (res.partner)</text>
+              </g>
+            </g>
+            <g data-cell-id="v13">
+              <g>
+                <path d="M 698 275 L 707 282.5 L 698 290 Z" fill="#000000" stroke="none" transform="rotate(90,702.5,282.5)" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v14">
+            <g>
+              <rect x="53" y="328" width="188" height="50" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
+                <text x="53" y="363" fill="#000000">Biểu mẫu</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v15">
+            <g>
+              <rect x="255" y="328" width="474" height="50" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
+                <text x="270" y="363" fill="#000000">base.view_partner_form</text>
+              </g>
+            </g>
+            <g data-cell-id="v16">
+              <g>
+                <path d="M 698 346 L 707 353.5 L 698 361 Z" fill="#000000" stroke="none" transform="rotate(90,702.5,353.5)" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v17">
+            <g>
+              <rect x="53" y="399" width="188" height="50" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
+                <text x="53" y="434" fill="#000000">Phiên bản nền</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v18">
+            <g>
+              <rect x="255" y="399" width="474" height="50" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
+                <text x="270" y="434" fill="#000000">V1</text>
+              </g>
+            </g>
+            <g data-cell-id="v19">
+              <g>
+                <path d="M 698 417 L 707 424.5 L 698 432 Z" fill="#000000" stroke="none" transform="rotate(90,702.5,424.5)" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v20">
+            <g>
+              <rect x="53" y="481" width="676" height="82" fill="#ffffff" stroke="#000000" stroke-width="1.6" stroke-dasharray="8 6.4" />
+            </g>
+          </g>
+          <g data-cell-id="v21">
+            <g>
+              <ellipse cx="84" cy="522" rx="15" ry="15" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="84" y="531.5" fill="#000000">!</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v22">
+            <g>
+              <rect x="116" y="481" width="602" height="82" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="20px">
+                <text x="116" y="519" fill="#000000">Nếu thiếu quyền, hệ thống dừng tại đây và không trả</text>
+                <text x="116" y="543" fill="#000000">cấu trúc biểu mẫu. Liên hệ quản trị viên để kiểm tra quyền.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="design">
+            <g transform="translate(0.5,0.5)">
+              <rect x="527" y="590" width="202" height="50" rx="7" ry="7" fill="#ffffff" stroke="#000000" stroke-width="2.8" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+                <text x="628" y="625" fill="#000000">Thiết kế</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="UI-02">
+          <g transform="translate(0.5,0.5)">
+            <rect x="935" y="98" width="732" height="566" fill="#ffffff" stroke="#000000" stroke-width="2.8" />
+          </g>
+          <g data-cell-id="v25">
+            <g>
+              <rect x="941" y="102" width="100" height="55" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+                <text x="991" y="139.5" fill="#000000">UI-02</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v26">
+            <g>
+              <rect x="1047" y="112" width="2" height="34" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v27">
+            <g>
+              <rect x="1073" y="102" width="576" height="55" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="26px">
+                <text x="1073" y="141.5" fill="#000000">Chỉnh bố cục và điều kiện hiển thị</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v28">
+            <g>
+              <rect x="935" y="160" width="732" height="2" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v29">
+            <g>
+              <rect x="963" y="174" width="190" height="37" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
+                <text x="963" y="202" fill="#000000">Nhóm trường</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v30">
+            <g>
+              <rect x="1153" y="174" width="486" height="39" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="1168" y="203" fill="#000000">Liên hệ</text>
+              </g>
+            </g>
+            <g data-cell-id="v31">
+              <g>
+                <path d="M 1608 186.5 L 1617 194 L 1608 201.5 Z" fill="#000000" stroke="none" transform="rotate(90,1612.5,194)" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v32">
+            <g>
+              <rect x="963" y="228" width="676" height="164" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+          </g>
+          <g data-cell-id="v33">
+            <g>
+              <rect x="1062" y="228" width="1.4" height="164" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v34">
+            <g>
+              <rect x="1325" y="228" width="1.4" height="164" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v35">
+            <g>
+              <rect x="1447" y="228" width="1.4" height="164" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v36">
+            <g>
+              <rect x="963" y="269" width="676" height="1.5" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v37">
+            <g>
+              <rect x="963" y="310" width="676" height="1.5" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v38">
+            <g>
+              <rect x="963" y="351" width="676" height="1.5" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v39">
+            <g>
+              <rect x="964" y="228" width="98" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="1013" y="258" fill="#000000">Vị trí</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v40">
+            <g>
+              <rect x="1080" y="228" width="234" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
+                <text x="1080" y="258" fill="#000000">Trường</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v41">
+            <g>
+              <rect x="1327" y="228" width="118" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="1386" y="258" fill="#000000">Tab</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v42">
+            <g>
+              <rect x="1464" y="228" width="161" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
+                <text x="1464" y="258" fill="#000000">Widget</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v43">
+            <g>
+              <rect x="964" y="269" width="98" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="1013" y="299" fill="#000000">1</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v44">
+            <g>
+              <rect x="1080" y="269" width="234" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="1080" y="299" fill="#000000">Tên</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v45">
+            <g>
+              <rect x="1327" y="269" width="118" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="1386" y="299" fill="#000000">1</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v46">
+            <g>
+              <rect x="1464" y="269" width="161" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="1464" y="299" fill="#000000">Mặc định</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v47">
+            <g>
+              <path d="M 1608 283 L 1616 290 L 1608 297 Z" fill="#000000" stroke="none" transform="rotate(90,1612,290)" />
+            </g>
+          </g>
+          <g data-cell-id="v48">
+            <g>
+              <rect x="964" y="310" width="98" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="1013" y="340" fill="#000000">2</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v49">
+            <g>
+              <rect x="1080" y="310" width="234" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="1080" y="340" fill="#000000">Điện thoại</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v50">
+            <g>
+              <rect x="1327" y="310" width="118" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="1386" y="340" fill="#000000">2</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v51">
+            <g>
+              <rect x="1464" y="310" width="161" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="1464" y="340" fill="#000000">phone</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v52">
+            <g>
+              <path d="M 1608 324 L 1616 331 L 1608 338 Z" fill="#000000" stroke="none" transform="rotate(90,1612,331)" />
+            </g>
+          </g>
+          <g data-cell-id="v53">
+            <g>
+              <rect x="964" y="351" width="98" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="1013" y="381" fill="#000000">3</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v54">
+            <g>
+              <rect x="1080" y="351" width="234" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="1080" y="381" fill="#000000">Email</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v55">
+            <g>
+              <rect x="1327" y="351" width="118" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="1386" y="381" fill="#000000">3</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v56">
+            <g>
+              <rect x="1464" y="351" width="161" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="1464" y="381" fill="#000000">email</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v57">
+            <g>
+              <path d="M 1608 365 L 1616 372 L 1608 379 Z" fill="#000000" stroke="none" transform="rotate(90,1612,372)" />
+            </g>
+          </g>
+          <g data-cell-id="v58">
+            <g>
+              <rect x="963" y="401" width="670" height="36" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
+                <text x="963" y="428.5" fill="#000000">Hiện Điện thoại khi</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v59">
+            <g>
+              <rect x="963" y="444" width="264" height="44" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="978" y="475.5" fill="#000000">is_company</text>
+              </g>
+            </g>
+            <g data-cell-id="v60">
+              <g>
+                <path d="M 1196 459 L 1205 466.5 L 1196 474 Z" fill="#000000" stroke="none" transform="rotate(90,1200.5,466.5)" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v61">
+            <g>
+              <rect x="1241" y="444" width="126" height="44" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="1256" y="475.5" fill="#000000">=</text>
+              </g>
+            </g>
+            <g data-cell-id="v62">
+              <g>
+                <path d="M 1336 459 L 1345 466.5 L 1336 474 Z" fill="#000000" stroke="none" transform="rotate(90,1340.5,466.5)" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v63">
+            <g>
+              <rect x="1381" y="444" width="258" height="44" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="1396" y="475.5" fill="#000000">true (Boolean)</text>
+              </g>
+            </g>
+            <g data-cell-id="v64">
+              <g>
+                <path d="M 1608 459 L 1617 466.5 L 1608 474 Z" fill="#000000" stroke="none" transform="rotate(90,1612.5,466.5)" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v65">
+            <g>
+              <rect x="963" y="502" width="676" height="61" fill="#ffffff" stroke="#000000" stroke-width="1.6" stroke-dasharray="8 6.4" />
+            </g>
+          </g>
+          <g data-cell-id="v66">
+            <g>
+              <ellipse cx="994" cy="532.5" rx="15" ry="15" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="994" y="542" fill="#000000">!</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v67">
+            <g>
+              <rect x="1026" y="502" width="602" height="61" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="20px">
+                <text x="1026" y="529.5" fill="#000000">Sai kiểu dữ liệu. Hãy chọn true thay cho chuỗi “true”.</text>
+                <text x="1026" y="553.5" fill="#000000">Hệ thống giữ các phần hợp lệ để sửa ở UI-02.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="open-preview">
+            <g transform="translate(0.5,0.5)">
+              <rect x="1423" y="590" width="216" height="50" rx="7" ry="7" fill="#ffffff" stroke="#000000" stroke-width="2.8" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+                <text x="1531" y="625" fill="#000000">Xem trước</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="UI-03">
+          <g transform="translate(0.5,0.5)">
+            <rect x="935" y="786" width="732" height="566" fill="#ffffff" stroke="#000000" stroke-width="2.8" />
+          </g>
+          <g data-cell-id="v70">
+            <g>
+              <rect x="941" y="790" width="100" height="55" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+                <text x="991" y="827.5" fill="#000000">UI-03</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v71">
+            <g>
+              <rect x="1047" y="800" width="2" height="34" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v72">
+            <g>
+              <rect x="1073" y="790" width="576" height="55" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="26px">
+                <text x="1073" y="829.5" fill="#000000">Xem trước theo vai trò</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v73">
+            <g>
+              <rect x="935" y="848" width="732" height="2" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v74">
+            <g>
+              <rect x="963" y="864" width="303" height="32" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
+                <text x="963" y="889.5" fill="#000000">Vai trò mẫu</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v75">
+            <g>
+              <rect x="1299" y="864" width="330" height="32" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="21px">
+                <text x="1299" y="889.5" fill="#000000">Bản ghi mẫu</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v76">
+            <g>
+              <rect x="963" y="904" width="318" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
+                <text x="978" y="937" fill="#000000">R2 (hạn chế)</text>
+              </g>
+            </g>
+            <g data-cell-id="v77">
+              <g>
+                <path d="M 1250 920 L 1259 927.5 L 1250 935 Z" fill="#000000" stroke="none" transform="rotate(90,1254.5,927.5)" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v78">
+            <g>
+              <rect x="1299" y="904" width="340" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
+                <text x="1314" y="937" fill="#000000">M1 (doanh nghiệp)</text>
+              </g>
+            </g>
+            <g data-cell-id="v79">
+              <g>
+                <path d="M 1608 920 L 1617 927.5 L 1608 935 Z" fill="#000000" stroke="none" transform="rotate(90,1612.5,927.5)" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v80">
+            <g>
+              <rect x="963" y="970" width="676" height="143" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+          </g>
+          <g data-cell-id="v81">
+            <g>
+              <rect x="983" y="977" width="630" height="38" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
+                <text x="983" y="1006" fill="#000000">Bản xem trước</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v82">
+            <g>
+              <rect x="983" y="1019" width="636" height="1.5" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v83">
+            <g>
+              <rect x="983" y="1025" width="191" height="39" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
+                <text x="983" y="1054.5" fill="#000000">Tên</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v84">
+            <g>
+              <rect x="1184" y="1025" width="401" height="39" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
+                <text x="1184" y="1054.5" fill="#000000">Công ty Mẫu</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v85">
+            <g>
+              <rect x="983" y="1065" width="191" height="39" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
+                <text x="983" y="1094.5" fill="#000000">Điện thoại</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v86">
+            <g>
+              <rect x="1184" y="1065" width="401" height="39" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
+                <text x="1184" y="1094.5" fill="#000000">000 000 0000</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v87">
+            <g>
+              <rect x="963" y="1122" width="676" height="56" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="963" y="1147" fill="#000000">Khi đổi từ R1 sang R2, xóa kết quả cũ và tải lại dữ liệu M1</text>
+                <text x="963" y="1172" fill="#000000">đã lọc tại máy chủ. Bỏ qua phản hồi cũ đến muộn.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v88">
+            <g>
+              <rect x="963" y="1188" width="676" height="70" fill="#ffffff" stroke="#000000" stroke-width="1.6" stroke-dasharray="8 6.4" />
+            </g>
+          </g>
+          <g data-cell-id="v89">
+            <g>
+              <ellipse cx="994" cy="1223" rx="15" ry="15" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="994" y="1232.5" fill="#000000">!</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v90">
+            <g>
+              <rect x="1026" y="1188" width="602" height="70" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="20px">
+                <text x="1026" y="1220" fill="#000000">Mẫu riêng có trường bắt buộc bị ẩn và chưa có giá trị.</text>
+                <text x="1026" y="1244" fill="#000000">Chặn duyệt. Chọn Sửa bố cục hoặc Tiếp tục để lưu nháp.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="back">
+            <g>
+              <rect x="963" y="1278" width="214" height="50" rx="7" ry="7" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+                <text x="1070" y="1313" fill="#000000">Sửa bố cục</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="continue">
+            <g transform="translate(0.5,0.5)">
+              <rect x="1437" y="1278" width="202" height="50" rx="7" ry="7" fill="#ffffff" stroke="#000000" stroke-width="2.8" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+                <text x="1538" y="1313" fill="#000000">Tiếp tục</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="UI-04">
+          <g transform="translate(0.5,0.5)">
+            <rect x="25" y="786" width="732" height="566" fill="#ffffff" stroke="#000000" stroke-width="2.8" />
+          </g>
+          <g data-cell-id="v94">
+            <g>
+              <rect x="31" y="790" width="100" height="55" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+                <text x="81" y="827.5" fill="#000000">UI-04</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v95">
+            <g>
+              <rect x="137" y="800" width="2" height="34" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v96">
+            <g>
+              <rect x="163" y="790" width="576" height="55" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="26px">
+                <text x="163" y="829.5" fill="#000000">Lưu bản nháp kèm mô tả tác động</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v97">
+            <g>
+              <rect x="25" y="848" width="732" height="2" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v98">
+            <g>
+              <rect x="53" y="864" width="674" height="41" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
+                <text x="53" y="894.5" fill="#000000">Mô tả tác động (bắt buộc)</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v99">
+            <g>
+              <rect x="53" y="915" width="676" height="101" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="22px">
+                <text x="69" y="962.5" fill="#000000">Đưa Tên lên đầu nhóm Liên hệ. Chỉ hiện Điện thoại</text>
+                <text x="69" y="988.5" fill="#000000">khi người dùng mở liên hệ doanh nghiệp.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v100">
+            <g>
+              <rect x="53" y="1029" width="676" height="60" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="53" y="1056" fill="#000000">Lưu cấu hình đang chỉnh và mô tả tác động. Dữ liệu mẫu và</text>
+                <text x="53" y="1081" fill="#000000">kết quả đã lọc theo vai trò chỉ dùng để xem trước.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v101">
+            <g>
+              <rect x="53" y="1103" width="676" height="1.5" fill="#000000" stroke="none" />
+            </g>
+          </g>
+          <g data-cell-id="v102">
+            <g>
+              <rect x="53" y="1116" width="675" height="34" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
+                <text x="53" y="1143" fill="#000000">Ví dụ sau khi lưu</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v103">
+            <g>
+              <rect x="53" y="1155" width="678" height="32" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="21px">
+                <text x="53" y="1180.5" fill="#000000">Nháp số 24, phiên bản 1. Giữ cảnh báo chặn duyệt nếu có.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v104">
+            <g>
+              <rect x="53" y="1197" width="676" height="64" fill="#ffffff" stroke="#000000" stroke-width="1.6" stroke-dasharray="8 6.4" />
+            </g>
+          </g>
+          <g data-cell-id="v105">
+            <g>
+              <ellipse cx="84" cy="1229" rx="15" ry="15" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="84" y="1238.5" fill="#000000">!</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="v106">
+            <g>
+              <rect x="116" y="1197" width="602" height="64" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="20px">
+                <text x="116" y="1226" fill="#000000">Nếu phiên bản nền hoặc nháp đã đổi, hệ thống không ghi đè.</text>
+                <text x="116" y="1250" fill="#000000">Giữ bản đang sửa và tải lại phiên bản mới để đối chiếu.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="save-draft">
+            <g transform="translate(0.5,0.5)">
+              <rect x="483" y="1278" width="246" height="50" rx="7" ry="7" fill="#ffffff" stroke="#000000" stroke-width="2.8" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+                <text x="606" y="1313" fill="#000000">Lưu bản nháp</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="go-design">
+          <g transform="translate(0.5,0.5)">
+            <path d="M 757 615 L 928.29 615" fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" />
+            <path d="M 918.65 621.5 L 931.65 615 L 918.65 608.5" fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="v108">
+          <g>
+            <rect x="759" y="559" width="174" height="38" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+              <text x="846" y="588" fill="#000000">Thiết kế</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="go-preview">
+          <g transform="translate(0.5,0.5)">
+            <path d="M 1531 664 L 1531 779.29" fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" />
+            <path d="M 1524.5 769.65 L 1531 782.65 L 1537.5 769.65" fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="v109">
+          <g>
+            <rect x="1348" y="703" width="167" height="44" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="end" font-size="22px">
+              <text x="1515" y="735" fill="#000000">Xem trước</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="go-back">
+          <g transform="translate(0.5,0.5)">
+            <path d="M 1070 786 L 1070 669.59" fill="none" stroke="#000000" stroke-width="2.5" stroke-miterlimit="10" stroke-dasharray="12.5 7.5" />
+            <path d="M 1076.25 679.29 L 1070 666.79 L 1063.75 679.29" fill="none" stroke="#000000" stroke-width="2.5" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="v110">
+          <g>
+            <rect x="1083" y="703" width="175" height="44" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="22px">
+              <text x="1083" y="735" fill="#000000">Sửa bố cục</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="reload-preview">
+          <g transform="translate(0.5,0.5)">
+            <path d="M 935 927 L 808 927 L 808 1043 L 929.41 1043" fill="none" stroke="#000000" stroke-width="2.5" stroke-miterlimit="10" />
+            <path d="M 919.71 1049.25 L 932.21 1043 L 919.71 1036.75" fill="none" stroke="#000000" stroke-width="2.5" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="v111">
+          <g>
+            <rect x="759" y="847" width="174" height="66" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+              <text x="846" y="877" fill="#000000">Đổi vai trò</text>
+              <text x="846" y="902" fill="#000000">hoặc mẫu</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="v112">
+          <g>
+            <rect x="759" y="1050" width="174" height="40" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+              <text x="846" y="1079.5" fill="#000000">Tải lại</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="go-impact">
+          <g transform="translate(0.5,0.5)">
+            <path d="M 935 1303 L 763.71 1303" fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" />
+            <path d="M 773.35 1296.5 L 760.35 1303 L 773.35 1309.5" fill="none" stroke="#000000" stroke-width="3" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="v113">
+          <g>
+            <rect x="759" y="1247" width="174" height="38" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="22px">
+              <text x="846" y="1276" fill="#000000">Tiếp tục</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="v114">
+          <g>
+            <rect x="25" y="1368" width="1642" height="40" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+              <text x="846" y="1398" fill="#000000">Khung nét đứt minh họa các ngoại lệ riêng. Xem trước và lưu nháp đều giữ nguyên biểu mẫu đang dùng.</text>
+            </g>
+          </g>
+        </g>
+      </g>
     </g>
   </g>
 </svg>

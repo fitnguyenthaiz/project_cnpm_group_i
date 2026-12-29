@@ -1,222 +1,1378 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1382" width="1180" height="1382" role="img" aria-labelledby="fig-title fig-desc">
-  <title id="fig-title">Luồng hoạt động từ chọn biểu mẫu đến lưu nháp</title>
-  <desc id="fig-desc">STD-MF-02. Hoạt động. Bản nháp đề xuất cho Odoo 19 Community.</desc>
-  <rect width="1180" height="1382" fill="#FFFFFF" />
-  <g id="n2">
-    <text x="590.0" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#000000">Sơ đồ hoạt động</text>
-  </g>
-  <g transform="translate(0,-35)">
-    <g id="n4">
-      <rect x="39" y="109" width="509" height="1272" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n5">
-      <rect x="548" y="109" width="593" height="1272" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n6">
-      <rect x="39" y="109" width="509" height="49" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="293.5" y="140.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#000000">Người thiết kế</text>
-    </g>
-    <g id="n7">
-      <rect x="548" y="109" width="593" height="49" rx="0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="844.5" y="140.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#000000">Hệ thống Odoo</text>
-    </g>
-    <g id="start">
-      <ellipse cx="291.0" cy="190.0" rx="11.0" ry="11.0" stroke="none" stroke-width="1.6" fill="#000000" />
-    </g>
-    <g id="form">
-      <rect x="129" y="226" width="324" height="62" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="291" y="252.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Chọn biểu mẫu</text>
-      <text x="291" y="274.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">và phiên bản nền</text>
-    </g>
-    <g id="acl">
-      <rect x="610" y="226" width="324" height="62" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="772" y="252.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Kiểm tra quyền thiết kế</text>
-      <text x="772" y="274.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">và phạm vi biểu mẫu</text>
-    </g>
-    <g id="access">
-      <polygon points="772.0,322 895,370.0 772.0,418 649,370.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="772" y="375.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Có quyền?</text>
-    </g>
-    <g id="deny">
-      <rect x="926" y="339" width="176" height="62" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="1014" y="365.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Từ chối</text>
-      <text x="1014" y="387.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">truy cập</text>
-    </g>
-    <g id="stop">
-      <ellipse cx="1014.0" cy="451.0" rx="14.0" ry="14.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n8">
-      <ellipse cx="1014.0" cy="451.0" rx="8.0" ry="8.0" stroke="none" stroke-width="1.6" fill="#000000" />
-    </g>
-    <g id="editMerge">
-      <polygon points="291.0,350 311,370.0 291.0,390 271,370.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="layout">
-      <rect x="116" y="424" width="350" height="78" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="291" y="446.98" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Sắp xếp trường và nhóm, chọn</text>
-      <text x="291" y="469.12" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">widget, thứ tự nhập và thiết lập</text>
-      <text x="291" y="491.26" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">điều kiện hiển thị</text>
-    </g>
-    <g id="sample">
-      <rect x="116" y="543" width="350" height="68" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="291" y="572.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Chọn vai trò và bản ghi mẫu</text>
-      <text x="291" y="594.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">để xem trước</text>
-    </g>
-    <g id="check">
-      <rect x="601" y="543" width="342" height="68" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="772" y="572.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Kiểm tra quyền, kiểu dữ liệu,</text>
-      <text x="772" y="594.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">trường phụ thuộc và widget</text>
-    </g>
-    <g id="valid">
-      <polygon points="772.0,644 883,691.0 772.0,738 661,691.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="772" y="696.78" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Hợp lệ?</text>
-    </g>
-    <g id="reject">
-      <rect x="128" y="660" width="326" height="62" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="291" y="686.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Đọc lỗi cấu hình</text>
-      <text x="291" y="708.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">và trở lại màn hình sửa</text>
-    </g>
-    <g id="filter">
-      <rect x="600" y="781" width="344" height="68" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="772" y="810.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Lọc trường và dữ liệu theo quyền</text>
-      <text x="772" y="832.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">ngay tại máy chủ</text>
-    </g>
-    <g id="hidden">
-      <polygon points="772.0,881 924,948.0 772.0,1015 620,948.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="772" y="943.32" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">Trường bắt buộc bị</text>
-      <text x="772" y="964.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#000000">ẩn và thiếu giá trị?</text>
-    </g>
-    <g id="warn">
-      <rect x="941" y="911" width="176" height="74" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="1029" y="943.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Cảnh báo và</text>
-      <text x="1029" y="965.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">chặn duyệt</text>
-    </g>
-    <g id="merge">
-      <polygon points="772.0,1057 792,1077.0 772.0,1097 752,1077.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="preview">
-      <rect x="111" y="1043" width="360" height="68" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="291" y="1072.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Xem bố cục theo vai trò</text>
-      <text x="291" y="1094.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">và đọc cảnh báo nếu có</text>
-    </g>
-    <g id="impact">
-      <rect x="111" y="1175" width="360" height="68" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="291" y="1204.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Nhập mô tả tác động</text>
-      <text x="291" y="1226.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">và yêu cầu lưu nháp</text>
-    </g>
-    <g id="save">
-      <rect x="566" y="1175" width="412" height="68" rx="12" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-      <text x="772" y="1204.05" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">Lưu bản nháp kèm mô tả tác động,</text>
-      <text x="772" y="1226.19" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#000000">giữ nguyên biểu mẫu đang dùng</text>
-    </g>
-    <g id="finish">
-      <ellipse cx="772.0" cy="1320.0" rx="14.0" ry="14.0" stroke="#000000" stroke-width="1.4" fill="#FFFFFF" />
-    </g>
-    <g id="n9">
-      <ellipse cx="772.0" cy="1320.0" rx="8.0" ry="8.0" stroke="none" stroke-width="1.6" fill="#000000" />
-    </g>
-    <g id="n10">
-      <polygon points="291.0,226 296.5,215.0 285.5,215.0" fill="#000000" />
-      <polyline points="291,201 291,218" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n11">
-      <polygon points="610,257.0 599.0,251.5 599.0,262.5" fill="#000000" />
-      <polyline points="453,257 602,257" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n12">
-      <polygon points="772.0,322 777.5,311.0 766.5,311.0" fill="#000000" />
-      <polyline points="772,288 772,314" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n13">
-      <polygon points="926,370.0 915.0,364.5 915.0,375.5" fill="#000000" />
-      <polyline points="895,370 918,370" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n14">
-      <text x="913.5" y="325.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">[Không]</text>
-    </g>
-    <g id="n15">
-      <polygon points="1014.0,437 1019.5,426.0 1008.5,426.0" fill="#000000" />
-      <polyline points="1014,401 1014,429" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n16">
-      <polygon points="311,370.0 322.0,375.5 322.0,364.5" fill="#000000" />
-      <polyline points="649,370 319,370" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n17">
-      <text x="581" y="358.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">[Có]</text>
-    </g>
-    <g id="n18">
-      <polygon points="291.0,424 296.5,413.0 285.5,413.0" fill="#000000" />
-      <polyline points="291,390 291,416" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n19">
-      <polygon points="291.0,543 296.5,532.0 285.5,532.0" fill="#000000" />
-      <polyline points="291,502 291,535" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n20">
-      <polygon points="601,577.0 590.0,571.5 590.0,582.5" fill="#000000" />
-      <polyline points="466,577 593,577" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n21">
-      <polygon points="772.0,644 777.5,633.0 766.5,633.0" fill="#000000" />
-      <polyline points="772,611 772,636" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n22">
-      <polygon points="454,691.0 465.0,696.5 465.0,685.5" fill="#000000" />
-      <polyline points="661,691 462,691" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n23">
-      <text x="603.5" y="678.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">[Không]</text>
-    </g>
-    <g id="n24">
-      <polygon points="271,370.0 260.0,364.5 260.0,375.5" fill="#000000" />
-      <polyline points="128,691 82,691 82,370 263,370" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n25">
-      <polygon points="772.0,781 777.5,770.0 766.5,770.0" fill="#000000" />
-      <polyline points="772,738 772,773" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n26">
-      <text x="822.5" y="764.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">[Có]</text>
-    </g>
-    <g id="n27">
-      <polygon points="772.0,881 777.5,870.0 766.5,870.0" fill="#000000" />
-      <polyline points="772,849 772,873" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n28">
-      <polygon points="941,948.0 930.0,942.5 930.0,953.5" fill="#000000" />
-      <polyline points="924,948 933,948" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n29">
-      <text x="921.5" y="905.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">[Có]</text>
-    </g>
-    <g id="n30">
-      <polygon points="772.0,1057 777.5,1046.0 766.5,1046.0" fill="#000000" />
-      <polyline points="772,1015 772,1049" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n31">
-      <text x="826.5" y="1041.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#000000">[Không]</text>
-    </g>
-    <g id="n32">
-      <polygon points="792,1077.0 803.0,1082.5 803.0,1071.5" fill="#000000" />
-      <polyline points="1029,985 1029,1077 800,1077" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n33">
-      <polygon points="471,1077.0 482.0,1082.5 482.0,1071.5" fill="#000000" />
-      <polyline points="752,1077 479,1077" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n34">
-      <polygon points="291.0,1175 296.5,1164.0 285.5,1164.0" fill="#000000" />
-      <polyline points="291,1111 291,1167" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n35">
-      <polygon points="566,1209.0 555.0,1203.5 555.0,1214.5" fill="#000000" />
-      <polyline points="471,1209 558,1209" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
-    </g>
-    <g id="n36">
-      <polygon points="772.0,1306 777.5,1295.0 766.5,1295.0" fill="#000000" />
-      <polyline points="772,1243 772,1298" stroke="#000000" stroke-width="1.4" fill="none" stroke-linejoin="round" />
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1437px" height="3761px" viewBox="0 0 1437 3761" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">Hoạt động thiết kế bố cục và xem trước</title>
+  <desc id="fig-desc">Hai làn Người thiết kế và Hệ thống thể hiện năm bước STD-MF-02. Máy chủ loại mục phụ thuộc trường nguồn ngoài quyền trước khi xét điều kiện. Yêu cầu lặp trả kết quả cũ, cùng khóa khác nội dung báo KEY_CONFLICT. Khi lưu thiếu dữ liệu hoặc xung đột phiên bản, giữ phần đang sửa và quay lại bổ sung, đối chiếu rồi thử lại.</desc>
+  <defs />
+  <rect fill="#FFFFFF" width="100%" height="100%" x="0" y="0" />
+  <g>
+    <g data-cell-id="0">
+      <g data-cell-id="1">
+        <g data-cell-id="v1">
+          <g>
+            <rect x="25" y="24" width="940" height="48" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="start" font-size="32px">
+              <text x="25" y="63" fill="#000000">Hoạt động thiết kế bố cục và xem trước</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="v2">
+          <g>
+            <rect x="979" y="24" width="408" height="48" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="end" font-size="22px">
+              <text x="1387" y="58" fill="#000000">ACT-02    /    STD-MF-02</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="designer">
+          <g>
+            <path d="M 25 140 L 25 88 L 609 88 L 609 140" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 25 140 L 25 3648 L 609 3648 L 609 140" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 25 140 L 609 140" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="25px">
+              <text x="317" y="125.5" fill="#000000">Người thiết kế</text>
+            </g>
+          </g>
+          <g data-cell-id="start">
+            <g>
+              <ellipse cx="347" cy="174" rx="12.5" ry="12.5" fill="#000000" stroke="#000000" stroke-width="2" />
+            </g>
+          </g>
+          <g data-cell-id="choose">
+            <g>
+              <rect x="142" y="208" width="410" height="72" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="347" y="241" fill="#000000">1. Chọn biểu mẫu và bản nền</text>
+                <text x="347" y="267" fill="#000000">ở UI-01. Bấm Thiết kế.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="edit">
+            <g>
+              <path d="M 347 486 L 365 504 L 347 522 L 329 504 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="layout">
+            <g>
+              <rect x="142" y="544" width="410" height="74" rx="18.5" ry="18.5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="347" y="578" fill="#000000">2. Xếp trường vào nhóm ở UI-02.</text>
+                <text x="347" y="604" fill="#000000">Chọn widget và thứ tự nhập.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="rule">
+            <g>
+              <rect x="142" y="641" width="410" height="74" rx="18.5" ry="18.5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="347" y="675" fill="#000000">3. Đặt điều kiện hiển thị.</text>
+                <text x="347" y="701" fill="#000000">Bấm Xem trước.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="select">
+            <g>
+              <path d="M 347 735 L 365 753 L 347 771 L 329 753 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="role">
+            <g>
+              <rect x="142" y="791" width="410" height="74" rx="18.5" ry="18.5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="347" y="825" fill="#000000">4. Chọn vai trò và bản ghi mẫu</text>
+                <text x="347" y="851" fill="#000000">ở UI-03.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="revoked">
+            <g>
+              <rect x="132" y="994" width="330" height="76" rx="19" ry="19" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="297" y="1029" fill="#000000">Nhận thông báo từ chối.</text>
+                <text x="297" y="1054" fill="#000000">Không có bản xem trước.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="end-preview">
+            <g>
+              <ellipse cx="297" cy="1120" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+            </g>
+            <g data-cell-id="end-preview-dot">
+              <g>
+                <ellipse cx="297" cy="1120" rx="11" ry="11" fill="#000000" stroke="none" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="review">
+            <g>
+              <rect x="141" y="1530" width="412" height="84" rx="21" ry="21" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="347" y="1569" fill="#000000">Xem bố cục theo vai trò và đọc</text>
+                <text x="347" y="1595" fill="#000000">cảnh báo nếu có.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="again">
+            <g>
+              <path d="M 347 1639 L 516 1686 L 347 1733 L 178 1686 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="20px">
+                <text x="347" y="1683" fill="#000000">Đổi vai trò</text>
+                <text x="347" y="1707" fill="#000000">hoặc mẫu?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="revise">
+            <g>
+              <path d="M 347 1765 L 493 1807 L 347 1849 L 201 1807 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="20px">
+                <text x="347" y="1816" fill="#000000">Sửa bố cục?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="edit-return">
+            <g>
+              <path d="M 126 489 L 141 504 L 126 519 L 111 504 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="impact">
+            <g>
+              <rect x="142" y="1872" width="410" height="76" rx="19" ry="19" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="347" y="1907" fill="#000000">5. Nhập mô tả tác động ở UI-04.</text>
+                <text x="347" y="1933" fill="#000000">Chuẩn bị khóa cho yêu cầu mới.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="submit">
+            <g>
+              <path d="M 347 1974 L 365 1992 L 347 2010 L 329 1992 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="send">
+            <g>
+              <rect x="142" y="2028" width="410" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="347" y="2069" fill="#000000">Bấm Lưu bản nháp. Gửi cấu hình</text>
+                <text x="347" y="2095" fill="#000000">gốc, tác động và khóa yêu cầu.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="missing">
+            <g>
+              <rect x="142" y="2254" width="410" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="347" y="2282.5" fill="#000000">UI-04 giữ nội dung đã nhập.</text>
+                <text x="347" y="2307.5" fill="#000000">Bổ sung tác động hoặc khóa bị thiếu,</text>
+                <text x="347" y="2332.5" fill="#000000">rồi lưu lại.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="invalid-save">
+            <g>
+              <rect x="142" y="2628" width="410" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="347" y="2656.5" fill="#000000">Nhận INVALID_LAYOUT.</text>
+                <text x="347" y="2681.5" fill="#000000">Giữ phần đang sửa và quay UI-02</text>
+                <text x="347" y="2706.5" fill="#000000">để sửa cấu hình, xem trước lại.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="version-error">
+            <g>
+              <rect x="142" y="2988" width="410" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="347" y="3016.5" fill="#000000">Nhận VERSION_CONFLICT.</text>
+                <text x="347" y="3041.5" fill="#000000">UI-04 giữ phần đang sửa.</text>
+                <text x="347" y="3066.5" fill="#000000">Không ghi đè bản mới.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="reconcile">
+            <g>
+              <rect x="142" y="3098" width="410" height="108" rx="27" ry="27" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="347" y="3124" fill="#000000">Tải bản nền/nháp mới để đối chiếu.</text>
+                <text x="347" y="3149" fill="#000000">Áp lại phần sửa ở UI-02, cập nhật</text>
+                <text x="347" y="3174" fill="#000000">phiên bản và xem trước lại</text>
+                <text x="347" y="3199" fill="#000000">trước khi lưu bằng yêu cầu mới.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="received">
+            <g>
+              <path d="M 347 3345 L 498 3392 L 347 3439 L 196 3392 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="347" y="3389" fill="#000000">Nhận được</text>
+                <text x="347" y="3414" fill="#000000">phản hồi?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="end-ok">
+            <g>
+              <ellipse cx="347" cy="3622" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+            </g>
+            <g data-cell-id="end-ok-dot">
+              <g>
+                <ellipse cx="347" cy="3622" rx="11" ry="11" fill="#000000" stroke="none" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="retry">
+            <g>
+              <rect x="142" y="3468" width="410" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="347" y="3496.5" fill="#000000">Mất phản hồi. Giữ nguyên khóa</text>
+                <text x="347" y="3521.5" fill="#000000">và nội dung của yêu cầu trước,</text>
+                <text x="347" y="3546.5" fill="#000000">rồi gửi lại ở UI-04.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="start-to-choose">
+            <g>
+              <path d="M 347 186.5 L 347 203.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 193.76 L 347 205.76 L 353 193.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="edit-to-layout">
+            <g>
+              <path d="M 347 522 L 347 539.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 529.76 L 347 541.76 L 353 529.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="layout-to-rule">
+            <g>
+              <path d="M 347 618 L 347 636.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 626.76 L 347 638.76 L 353 626.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="rule-to-select">
+            <g>
+              <path d="M 347 715 L 347 730.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 720.76 L 347 732.76 L 353 720.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="select-to-role">
+            <g>
+              <path d="M 347 771 L 347 786.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 776.76 L 347 788.76 L 353 776.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v76">
+            <g>
+              <rect x="464" y="993" width="142" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="535" y="1016.5" fill="#000000">[Thiếu quyền]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="revoked-to-end-preview">
+            <g>
+              <path d="M 297 1070 L 297 1097.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 291 1087.76 L 297 1099.76 L 303 1087.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="review-to-again">
+            <g>
+              <path d="M 347 1614 L 347 1634.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 1624.76 L 347 1636.76 L 353 1624.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="again-to-select">
+            <g>
+              <path d="M 178 1686 L 112 1686 L 112 753 L 324.53 753" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 314.76 759 L 326.76 753 L 314.76 747" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v80">
+            <g>
+              <rect x="145.0" y="1647" width="62" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="176.0" y="1670.5" fill="#000000">[Có]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="again-to-revise">
+            <g>
+              <path d="M 347 1733 L 347 1760.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 1750.76 L 347 1762.76 L 353 1750.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v81">
+            <g>
+              <rect x="362" y="1735" width="110" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="417" y="1758.5" fill="#000000">[Không]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="revise-to-edit-return">
+            <g>
+              <path d="M 201 1807 L 66 1807 L 66 504 L 106.53 504" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 96.76 510 L 108.76 504 L 96.76 498" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="edit-return-to-edit">
+            <g>
+              <path d="M 141 504 L 324.53 504" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 314.76 510 L 326.76 504 L 314.76 498" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v82">
+            <g>
+              <rect x="135.0" y="1769" width="80" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="175.0" y="1792.5" fill="#000000">[Có]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="revise-to-impact">
+            <g>
+              <path d="M 347 1849 L 347 1867.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 1857.76 L 347 1869.76 L 353 1857.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v83">
+            <g>
+              <rect x="362" y="1837" width="110" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="417" y="1860.5" fill="#000000">[Không]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="impact-to-submit">
+            <g>
+              <path d="M 347 1948 L 347 1969.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 1959.76 L 347 1971.76 L 353 1959.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="submit-to-send">
+            <g>
+              <path d="M 347 2010 L 347 2023.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 2013.76 L 347 2025.76 L 353 2013.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v85">
+            <g>
+              <rect x="407" y="2217" width="160" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="487" y="2240.5" fill="#000000">[Thiếu dữ liệu]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="missing-to-impact">
+            <g>
+              <path d="M 142 2298 L 66 2298 L 66 1910 L 137.53 1910" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 127.76 1916 L 139.76 1910 L 127.76 1904" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="invalid-save-to-edit-return">
+            <g>
+              <path d="M 142 2672 L 126 2672 L 126 523.47" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 132 533.24 L 126 521.24 L 120 533.24" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="version-error-to-reconcile">
+            <g>
+              <path d="M 347 3076 L 347 3093.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 3083.76 L 347 3095.76 L 353 3083.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="reconcile-to-edit-return">
+            <g>
+              <path d="M 142 3152 L 46 3152 L 46 504 L 106.53 504" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 96.76 510 L 108.76 504 L 96.76 498" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="received-to-end-ok">
+            <g>
+              <path d="M 498 3392 L 563 3392 L 563 3622 L 369.47 3622" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 379.24 3616 L 367.24 3622 L 379.24 3628" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v97">
+            <g>
+              <rect x="498" y="3399" width="60" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="528" y="3422.5" fill="#000000">[Có]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="received-to-retry">
+            <g>
+              <path d="M 347 3439 L 347 3463.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 341 3453.76 L 347 3465.76 L 353 3453.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v98">
+            <g>
+              <rect x="362" y="3435" width="110" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="417" y="3458.5" fill="#000000">[Không]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="retry-to-submit">
+            <g>
+              <path d="M 142 3512 L 112 3512 L 112 1992 L 324.53 1992" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 314.76 1998 L 326.76 1992 L 314.76 1986" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="system">
+          <g>
+            <path d="M 609 140 L 609 88 L 1387 88 L 1387 140" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 609 140 L 609 3648 L 1387 3648 L 1387 140" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 609 140 L 1387 140" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="25px">
+              <text x="998" y="125.5" fill="#000000">Hệ thống</text>
+            </g>
+          </g>
+          <g data-cell-id="auth">
+            <g>
+              <rect x="643" y="208" width="390" height="72" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="838" y="241" fill="#000000">Kiểm tra quyền thiết kế, công ty</text>
+                <text x="838" y="267" fill="#000000">và phạm vi biểu mẫu.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="allowed">
+            <g>
+              <path d="M 838 295 L 963 336 L 838 377 L 713 336 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="838" y="345.5" fill="#000000">Có quyền?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="denied">
+            <g>
+              <rect x="1079" y="297" width="260" height="78" rx="19.5" ry="19.5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="1209" y="333" fill="#000000">Từ chối truy cập.</text>
+                <text x="1209" y="359" fill="#000000">Không trả cấu trúc.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="end-access">
+            <g>
+              <ellipse cx="1209" cy="430" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+            </g>
+            <g data-cell-id="end-access-dot">
+              <g>
+                <ellipse cx="1209" cy="430" rx="11" ry="11" fill="#000000" stroke="none" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="schema">
+            <g>
+              <rect x="643" y="414" width="390" height="68" rx="17" ry="17" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="838" y="445" fill="#000000">Đọc phiên bản nền và trả</text>
+                <text x="838" y="471" fill="#000000">các trường được phép dùng.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="rule-note">
+            <g>
+              <path d="M 684 579 L 1164 579 L 1182 597 L 1182 711 L 684 711 L 684 579 Z" fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-miterlimit="10" />
+              <path d="M 1164 579 L 1164 597 L 1182 597" fill="none" stroke="#000000" stroke-width="1.5" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="933" y="617" fill="#000000">Ví dụ ở UI-02</text>
+                <text x="933" y="642" fill="#000000">Chỉ hiện Điện thoại khi is_company = true.</text>
+                <text x="933" y="667" fill="#000000">Nếu dùng chuỗi “true”, hãy chọn lại</text>
+                <text x="933" y="692" fill="#000000">giá trị Boolean trong danh sách.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="reload">
+            <g>
+              <rect x="640" y="791" width="396" height="74" rx="18.5" ry="18.5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="838" y="825" fill="#000000">Xóa kết quả cũ. Gửi yêu cầu mới</text>
+                <text x="838" y="851" fill="#000000">với vai trò và mẫu đã chọn.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="validate">
+            <g>
+              <rect x="640" y="889" width="396" height="74" rx="18.5" ry="18.5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="838" y="923" fill="#000000">Máy chủ kiểm tra lại quyền, trường,</text>
+                <text x="838" y="949" fill="#000000">kiểu, widget và toán tử.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="valid">
+            <g>
+              <path d="M 838 988 L 961 1032 L 838 1076 L 715 1032 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="838" y="1041.5" fill="#000000">Kết quả?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="invalid">
+            <g>
+              <rect x="1081" y="982" width="256" height="100" rx="25" ry="25" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="1209" y="1016" fill="#000000">Báo lỗi ở UI-02.</text>
+                <text x="1209" y="1042" fill="#000000">Giữ phần hợp lệ</text>
+                <text x="1209" y="1068" fill="#000000">để sửa.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="filter">
+            <g>
+              <rect x="640" y="1110" width="396" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="838" y="1151" fill="#000000">Máy chủ lọc trường và giá trị</text>
+                <text x="838" y="1177" fill="#000000">theo cả quyền thật lẫn vai trò.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="dependencies">
+            <g>
+              <rect x="630" y="1237" width="416" height="110" rx="27.5" ry="27.5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="838" y="1264" fill="#000000">Loại mục phụ thuộc trường nguồn</text>
+                <text x="838" y="1289" fill="#000000">ngoài quyền trước khi xét điều kiện.</text>
+                <text x="838" y="1314" fill="#000000">Chỉ áp dụng các điều kiện còn lại,</text>
+                <text x="838" y="1339" fill="#000000">không tiết lộ qua bố cục, nhãn, lỗi.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="dependency-note">
+            <g>
+              <path d="M 1086 1215 L 1346 1215 L 1364 1233 L 1364 1369 L 1086 1369 L 1086 1215 Z" fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-miterlimit="10" />
+              <path d="M 1346 1215 L 1346 1233 L 1364 1233" fill="none" stroke="#000000" stroke-width="1.5" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="20px">
+                <text x="1225" y="1253" fill="#000000">TC-18</text>
+                <text x="1225" y="1277" fill="#000000">Được xem Điện thoại,</text>
+                <text x="1225" y="1301" fill="#000000">không đọc is_company</text>
+                <text x="1225" y="1325" fill="#000000">thì loại Điện thoại</text>
+                <text x="1225" y="1349" fill="#000000">ở cả M1 và M2.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="hidden">
+            <g>
+              <path d="M 838 1393 L 1020 1456 L 838 1519 L 656 1456 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="838" y="1453" fill="#000000">Trường bắt buộc</text>
+                <text x="838" y="1478" fill="#000000">bị ẩn và trống?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="warn">
+            <g>
+              <rect x="1090" y="1406" width="270" height="100" rx="25" ry="25" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="1225" y="1440" fill="#000000">Cảnh báo chặn duyệt.</text>
+                <text x="1225" y="1466" fill="#000000">Vẫn cho lưu nháp</text>
+                <text x="1225" y="1492" fill="#000000">để sửa.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="join">
+            <g>
+              <path d="M 838 1554 L 856 1572 L 838 1590 L 820 1572 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="preview-note">
+            <g>
+              <path d="M 708 1631 L 1274 1631 L 1292 1649 L 1292 1741 L 708 1741 L 708 1631 Z" fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-miterlimit="10" />
+              <path d="M 1274 1631 L 1274 1649 L 1292 1649" fill="none" stroke="#000000" stroke-width="1.5" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="1000" y="1670.5" fill="#000000">Khi đổi vai trò hoặc mẫu, chỉ hiện kết quả</text>
+                <text x="1000" y="1695.5" fill="#000000">khớp với yêu cầu mới nhất. Bỏ qua mọi</text>
+                <text x="1000" y="1720.5" fill="#000000">phản hồi cũ đến muộn.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="precheck">
+            <g>
+              <rect x="640" y="2028" width="396" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="838" y="2069" fill="#000000">Kiểm tra lại quyền, mô tả tác động</text>
+                <text x="838" y="2095" fill="#000000">và khóa yêu cầu bắt buộc.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="input-result">
+            <g>
+              <path d="M 838 2141 L 965 2182 L 838 2223 L 711 2182 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="838" y="2191.5" fill="#000000">Kết quả?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="access-save">
+            <g>
+              <rect x="1066" y="2139" width="286" height="86" rx="21.5" ry="21.5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="20px">
+                <text x="1209" y="2167" fill="#000000">ACCESS_DENIED</text>
+                <text x="1209" y="2191" fill="#000000">Từ chối lưu.</text>
+                <text x="1209" y="2215" fill="#000000">Không trả dữ liệu ngoài quyền.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="end-save-access">
+            <g>
+              <ellipse cx="1209" cy="2270" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+            </g>
+            <g data-cell-id="end-save-access-dot">
+              <g>
+                <ellipse cx="1209" cy="2270" rx="11" ry="11" fill="#000000" stroke="none" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="lookup">
+            <g>
+              <rect x="640" y="2258" width="396" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="838" y="2299" fill="#000000">Tra lịch sử yêu cầu theo</text>
+                <text x="838" y="2325" fill="#000000">người gọi, công ty và khóa.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="key-used">
+            <g>
+              <path d="M 838 2368 L 965 2412 L 838 2456 L 711 2412 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="838" y="2421.5" fill="#000000">Khóa đã dùng?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="same">
+            <g>
+              <path d="M 1209 2358 L 1354 2412 L 1209 2466 L 1064 2412 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="20px">
+                <text x="1209" y="2421" fill="#000000">Cùng nội dung?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="replay">
+            <g>
+              <rect x="1066" y="2498" width="286" height="112" rx="28" ry="28" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="20px">
+                <text x="1209" y="2527" fill="#000000">Trả mã nháp, phiên bản</text>
+                <text x="1209" y="2551" fill="#000000">và cảnh báo đã lưu.</text>
+                <text x="1209" y="2575" fill="#000000">Không ghi thêm hoặc</text>
+                <text x="1209" y="2599" fill="#000000">tăng phiên bản.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="end-replay">
+            <g>
+              <ellipse cx="1209" cy="2656" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+            </g>
+            <g data-cell-id="end-replay-dot">
+              <g>
+                <ellipse cx="1209" cy="2656" rx="11" ry="11" fill="#000000" stroke="none" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="key-conflict">
+            <g>
+              <rect x="1066" y="2751" width="286" height="122" rx="30.5" ry="30.5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="20px">
+                <text x="1209" y="2785" fill="#000000">KEY_CONFLICT</text>
+                <text x="1209" y="2809" fill="#000000">Không ghi. UI-04 giữ nội dung.</text>
+                <text x="1209" y="2833" fill="#000000">Đối chiếu trước khi tạo</text>
+                <text x="1209" y="2857" fill="#000000">khóa cho nội dung mới.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="end-key-conflict">
+            <g>
+              <ellipse cx="1209" cy="2914" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+            </g>
+            <g data-cell-id="end-key-conflict-dot">
+              <g>
+                <ellipse cx="1209" cy="2914" rx="11" ry="11" fill="#000000" stroke="none" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="check-layout">
+            <g>
+              <rect x="640" y="2510" width="396" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="838" y="2551" fill="#000000">Kiểm tra trường, kiểu, widget</text>
+                <text x="838" y="2577" fill="#000000">và điều kiện của cấu hình gốc.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="layout-ok">
+            <g>
+              <path d="M 838 2628 L 965 2672 L 838 2716 L 711 2672 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21px">
+                <text x="838" y="2681.5" fill="#000000">Cấu hình đúng?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="warning-save">
+            <g>
+              <rect x="640" y="2753" width="396" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="838" y="2781.5" fill="#000000">Kiểm tra lại cảnh báo chặn duyệt.</text>
+                <text x="838" y="2806.5" fill="#000000">Vẫn cho lưu nháp nếu chỉ có</text>
+                <text x="838" y="2831.5" fill="#000000">trường bắt buộc bị ẩn và trống.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="versions">
+            <g>
+              <rect x="640" y="2873" width="396" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="838" y="2914" fill="#000000">Trong cùng giao dịch, đối chiếu</text>
+                <text x="838" y="2940" fill="#000000">phiên bản nền và phiên bản nháp.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="version-ok">
+            <g>
+              <path d="M 838 2988 L 965 3032 L 838 3076 L 711 3032 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="20px">
+                <text x="838" y="3041" fill="#000000">Phiên bản khớp?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="save">
+            <g>
+              <rect x="640" y="3108" width="396" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="838" y="3136.5" fill="#000000">Ghi cấu hình gốc và tác động vào</text>
+                <text x="838" y="3161.5" fill="#000000">nháp trong một giao dịch. Lưu kết</text>
+                <text x="838" y="3186.5" fill="#000000">quả theo khóa để xử lý gửi lại.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="transaction-ok">
+            <g>
+              <path d="M 838 3228 L 965 3272 L 838 3316 L 711 3272 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="20px">
+                <text x="838" y="3281" fill="#000000">Giao dịch xong?</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="rollback">
+            <g>
+              <rect x="1066" y="3222" width="286" height="100" rx="25" ry="25" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
+                <text x="1209" y="3256.5" fill="#000000">Hủy toàn bộ giao dịch.</text>
+                <text x="1209" y="3281.5" fill="#000000">UI-04 giữ nội dung</text>
+                <text x="1209" y="3306.5" fill="#000000">và thông báo lỗi.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="end-rollback">
+            <g>
+              <ellipse cx="1209" cy="3368" rx="18" ry="18" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+            </g>
+            <g data-cell-id="end-rollback-dot">
+              <g>
+                <ellipse cx="1209" cy="3368" rx="11" ry="11" fill="#000000" stroke="none" />
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="result">
+            <g>
+              <rect x="640" y="3348" width="396" height="88" rx="22" ry="22" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+                <text x="838" y="3389" fill="#000000">Trả mã nháp, phiên bản</text>
+                <text x="838" y="3415" fill="#000000">và cảnh báo đã lưu.</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="auth-to-allowed">
+            <g>
+              <path d="M 838 280 L 838 290.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 280.76 L 838 292.76 L 844 280.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="allowed-to-denied">
+            <g>
+              <path d="M 963 336 L 1074.53 336" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1064.76 342 L 1076.76 336 L 1064.76 330" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v73">
+            <g>
+              <rect x="966" y="299" width="106" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="1019" y="322.5" fill="#000000">[Không]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="denied-to-end-access">
+            <g>
+              <path d="M 1209 375 L 1209 407.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1203 397.76 L 1209 409.76 L 1215 397.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="allowed-to-schema">
+            <g>
+              <path d="M 838 377 L 838 409.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 399.76 L 838 411.76 L 844 399.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v74">
+            <g>
+              <rect x="853" y="378" width="76" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="891" y="401.5" fill="#000000">[Có]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="reload-to-validate">
+            <g>
+              <path d="M 838 865 L 838 884.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 874.76 L 838 886.76 L 844 874.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="validate-to-valid">
+            <g>
+              <path d="M 838 963 L 838 983.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 973.76 L 838 985.76 L 844 973.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="valid-to-invalid">
+            <g>
+              <path d="M 961 1032 L 1076.53 1032" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1066.76 1038 L 1078.76 1032 L 1066.76 1026" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v75">
+            <g>
+              <rect x="930" y="981" width="148" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="1004" y="1004.5" fill="#000000">[Lỗi cấu hình]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="valid-to-filter">
+            <g>
+              <path d="M 838 1076 L 838 1105.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 1095.76 L 838 1107.76 L 844 1095.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v77">
+            <g>
+              <rect x="853" y="1077" width="112" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="909" y="1100.5" fill="#000000">[Hợp lệ]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="filter-to-dependencies">
+            <g>
+              <path d="M 838 1198 L 838 1232.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 1222.76 L 838 1234.76 L 844 1222.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="dependencies-to-hidden">
+            <g>
+              <path d="M 838 1347 L 838 1388.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 1378.76 L 838 1390.76 L 844 1378.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="dependencies-to-dependency-note">
+            <g>
+              <path d="M 1046 1292 L 1086 1292" fill="none" stroke="#000000" stroke-width="1.6" stroke-miterlimit="10" stroke-dasharray="4.8 4.8" />
+            </g>
+          </g>
+          <g data-cell-id="hidden-to-warn">
+            <g>
+              <path d="M 1020 1456 L 1085.53 1456" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1075.76 1462 L 1087.76 1456 L 1075.76 1450" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v78">
+            <g>
+              <rect x="1022" y="1416" width="58" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="1051" y="1439.5" fill="#000000">[Có]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="warn-to-join">
+            <g>
+              <path d="M 1225 1506 L 1225 1572 L 860.47 1572" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 870.24 1566 L 858.24 1572 L 870.24 1578" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="hidden-to-join">
+            <g>
+              <path d="M 838 1519 L 838 1549.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 1539.76 L 838 1551.76 L 844 1539.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v79">
+            <g>
+              <rect x="848" y="1522" width="106" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="901" y="1545.5" fill="#000000">[Không]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="precheck-to-input-result">
+            <g>
+              <path d="M 838 2116 L 838 2136.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 2126.76 L 838 2138.76 L 844 2126.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="input-result-to-access-save">
+            <g>
+              <path d="M 965 2182 L 1061.53 2182" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1051.76 2188 L 1063.76 2182 L 1051.76 2176" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v84">
+            <g>
+              <rect x="1073" y="2109" width="152" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="1149" y="2132.5" fill="#000000">[Thiếu quyền]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="access-save-to-end-save-access">
+            <g>
+              <path d="M 1209 2225 L 1209 2247.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1203 2237.76 L 1209 2249.76 L 1215 2237.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="input-result-to-lookup">
+            <g>
+              <path d="M 838 2223 L 838 2253.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 2243.76 L 838 2255.76 L 844 2243.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v86">
+            <g>
+              <rect x="839" y="2227" width="144" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="911" y="2250.5" fill="#000000">[Đủ dữ liệu]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="lookup-to-key-used">
+            <g>
+              <path d="M 838 2346 L 838 2363.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 2353.76 L 838 2365.76 L 844 2353.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="key-used-to-same">
+            <g>
+              <path d="M 965 2412 L 1059.53 2412" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1049.76 2418 L 1061.76 2412 L 1049.76 2406" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v87">
+            <g>
+              <rect x="983" y="2373" width="70" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="1018" y="2396.5" fill="#000000">[Có]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="same-to-replay">
+            <g>
+              <path d="M 1209 2466 L 1209 2493.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1203 2483.76 L 1209 2495.76 L 1215 2483.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v88">
+            <g>
+              <rect x="1226" y="2467" width="70" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="1261" y="2490.5" fill="#000000">[Có]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="replay-to-end-replay">
+            <g>
+              <path d="M 1209 2610 L 1209 2633.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1203 2623.76 L 1209 2635.76 L 1215 2623.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="same-to-key-conflict">
+            <g>
+              <path d="M 1354 2412 L 1371 2412 L 1371 2812 L 1356.47 2812" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1366.24 2806 L 1354.24 2812 L 1366.24 2818" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v89">
+            <g>
+              <rect x="1246" y="2695" width="110" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="1301" y="2718.5" fill="#000000">[Không]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="key-conflict-to-end-key-conflict">
+            <g>
+              <path d="M 1209 2873 L 1209 2891.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1203 2881.76 L 1209 2893.76 L 1215 2881.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="key-used-to-check-layout">
+            <g>
+              <path d="M 838 2456 L 838 2505.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 2495.76 L 838 2507.76 L 844 2495.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v90">
+            <g>
+              <rect x="849" y="2457" width="140" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="919" y="2480.5" fill="#000000">[Chưa dùng]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="check-layout-to-layout-ok">
+            <g>
+              <path d="M 838 2598 L 838 2623.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 2613.76 L 838 2625.76 L 844 2613.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v91">
+            <g>
+              <rect x="611" y="2631" width="100" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="661" y="2654.5" fill="#000000">[Không]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="layout-ok-to-warning-save">
+            <g>
+              <path d="M 838 2716 L 838 2748.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 2738.76 L 838 2750.76 L 844 2738.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v92">
+            <g>
+              <rect x="860" y="2721" width="70" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="895" y="2744.5" fill="#000000">[Có]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="warning-save-to-versions">
+            <g>
+              <path d="M 838 2841 L 838 2868.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 2858.76 L 838 2870.76 L 844 2858.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="versions-to-version-ok">
+            <g>
+              <path d="M 838 2961 L 838 2983.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 2973.76 L 838 2985.76 L 844 2973.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v93">
+            <g>
+              <rect x="611" y="2991" width="100" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="661" y="3014.5" fill="#000000">[Không]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="version-ok-to-save">
+            <g>
+              <path d="M 838 3076 L 838 3103.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 3093.76 L 838 3105.76 L 844 3093.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v94">
+            <g>
+              <rect x="860" y="3077" width="70" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="895" y="3100.5" fill="#000000">[Có]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="save-to-transaction-ok">
+            <g>
+              <path d="M 838 3196 L 838 3223.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 3213.76 L 838 3225.76 L 844 3213.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="transaction-ok-to-rollback">
+            <g>
+              <path d="M 965 3272 L 1061.53 3272" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1051.76 3278 L 1063.76 3272 L 1051.76 3266" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v95">
+            <g>
+              <rect x="983" y="3231" width="70" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="1018" y="3254.5" fill="#000000">[Lỗi]</text>
+              </g>
+            </g>
+          </g>
+          <g data-cell-id="rollback-to-end-rollback">
+            <g>
+              <path d="M 1209 3322 L 1209 3345.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 1203 3335.76 L 1209 3347.76 L 1215 3335.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="transaction-ok-to-result">
+            <g>
+              <path d="M 838 3316 L 838 3343.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+              <path d="M 832 3333.76 L 838 3345.76 L 844 3333.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            </g>
+          </g>
+          <g data-cell-id="v96">
+            <g>
+              <rect x="860" y="3319" width="70" height="30" fill="none" stroke="none" />
+            </g>
+            <g>
+              <g fill="#000000" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="19px">
+                <text x="895" y="3342.5" fill="#000000">[Có]</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="choose-to-auth">
+          <g>
+            <path d="M 552 244 L 638.53 244" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 628.76 250 L 640.76 244 L 628.76 238" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="schema-to-edit">
+          <g>
+            <path d="M 643 448 L 347 448 L 347 481.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 341 471.76 L 347 483.76 L 353 471.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="role-to-reload">
+          <g>
+            <path d="M 552 828 L 635.53 828" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 625.76 834 L 637.76 828 L 625.76 822" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="rule-to-rule-note">
+          <g>
+            <path d="M 552 678 L 684 678" fill="none" stroke="#000000" stroke-width="1.6" stroke-miterlimit="10" stroke-dasharray="4.8 4.8" />
+          </g>
+        </g>
+        <g data-cell-id="invalid-to-edit">
+          <g>
+            <path d="M 1209 982 L 1209 504 L 369.47 504" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 379.24 498 L 367.24 504 L 379.24 510" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="valid-to-revoked">
+          <g>
+            <path d="M 715 1032 L 466.47 1032" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 476.24 1026 L 464.24 1032 L 476.24 1038" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="join-to-review">
+          <g>
+            <path d="M 820 1572 L 557.47 1572" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 567.24 1566 L 555.24 1572 L 567.24 1578" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="again-to-preview-note">
+          <g>
+            <path d="M 516 1686 L 708 1686" fill="none" stroke="#000000" stroke-width="1.6" stroke-miterlimit="10" stroke-dasharray="4.8 4.8" />
+          </g>
+        </g>
+        <g data-cell-id="send-to-precheck">
+          <g>
+            <path d="M 552 2072 L 635.53 2072" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 625.76 2078 L 637.76 2072 L 625.76 2066" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="input-result-to-missing">
+          <g>
+            <path d="M 711 2182 L 581 2182 L 581 2298 L 556.47 2298" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 566.24 2292 L 554.24 2298 L 566.24 2304" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="layout-ok-to-invalid-save">
+          <g>
+            <path d="M 711 2672 L 556.47 2672" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 566.24 2666 L 554.24 2672 L 566.24 2678" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="version-ok-to-version-error">
+          <g>
+            <path d="M 711 3032 L 556.47 3032" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 566.24 3026 L 554.24 3032 L 566.24 3038" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="result-to-received">
+          <g>
+            <path d="M 640 3392 L 581 3392 L 581 3317 L 347 3317 L 347 3340.53" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 341 3330.76 L 347 3342.76 L 353 3330.76" fill="none" stroke="#000000" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="v99">
+          <g>
+            <rect x="25" y="3672" width="1362" height="40" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
+              <text x="706" y="3702" fill="#000000">Xem trước chỉ đọc dữ liệu mẫu. Lưu và gửi lại yêu cầu chỉ tác động dữ liệu nháp.</text>
+            </g>
+          </g>
+        </g>
+      </g>
     </g>
   </g>
 </svg>
