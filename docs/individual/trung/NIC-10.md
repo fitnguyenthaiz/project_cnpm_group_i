@@ -51,3 +51,7 @@ Nhánh `docs/trung/NIC-10-class-erd` từ fork của Trung về main của fitng
 Việc tiếp theo: Thái rà soát thiết kế; Trung và Thịnh đối chiếu SaveRequest/phát lại/đồng thời/rollback với TC-15 đến TC-17 và Sequence lưu; Tuấn/Thanh thống nhất schema nhóm/allowlist. Chỉ triển khai ghi sau khi xác nhận các quyết định liên quan và có chiến lược runtime cụ thể.
 
 [Quay lại danh sách nhóm](../README.md)
+
+## Đồng bộ sau rà soát
+
+Đã làm rõ view của yêu cầu lưu và cách máy chủ chuẩn hóa phiên bản tạo mới để hai bộ thiết kế dùng cùng cách hiểu. Căn cứ kiểm tra trường bắt buộc và hiệu lực preview tiếp tục chờ G0-5. PDF tổng hợp tạm giữ theo main để hai PR không xung đột tệp nhị phân. Bản nguồn và SVG của phần việc vẫn được cập nhật. Sau khi cả NIC-10 và NIC-11 được gộp, cần xuất lại PDF chung đủ các sơ đồ mới. Chưa chạy kiểm thử add-on.

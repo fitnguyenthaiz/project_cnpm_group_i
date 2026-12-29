@@ -87,7 +87,7 @@ Thực thể **mới đề xuất ở NIC-10** lưu lịch sử yêu cầu thàn
 
 UQ(`owner_id, company_id, request_key`) tại cơ sở dữ liệu, trong đó owner_id của SaveRequest là người gọi lần lưu; không bắt buộc bằng LayoutDraft.owner_id. company_id phải bằng công ty nháp. Khóa, canonical_request và kết quả đã ghi bất biến; không dùng lại cho ý định mới. MF-02 không có TTL hoặc thao tác xóa lịch sử; giữ toàn bộ lịch sử khi nháp tồn tại. FK draft_id restrict ngăn xóa nháp còn lịch sử. Chính sách lưu trữ/xóa sau MF-02 phải thiết kế riêng, không tự dọn bằng tác vụ nền.
 
-canonical_request chỉ chứa cấu hình gốc UI-02. Chuẩn hóa impact/tên nhóm/JSON bằng quy tắc xác định; giữ thứ tự items, kiểu JSON và expected version đã gửi. Tạo mới dùng requested draft_id=null, expected version=0; cập nhật dùng draft_id và version đã đọc. Không thay expected version bằng version hiện tại khi phát lại. Thứ tự khóa đối tượng JSON không có ý nghĩa, nhưng Boolean true khác chuỗi "true". Loại vai trò, mã mẫu, giá trị liên hệ, response preview, dữ liệu phiên và timestamp khỏi nội dung so sánh.
+canonical_request chỉ chứa cấu hình gốc UI-02. Chuẩn hóa impact/tên nhóm/JSON bằng quy tắc xác định; giữ thứ tự items, kiểu JSON và expected version đã gửi. Tạo mới UI có thể bỏ draft_id/version, máy chủ chuẩn hóa thành requested draft_id=null, expected version=0; cập nhật dùng draft_id và version đã đọc. Không thay expected version bằng version hiện tại khi phát lại. Thứ tự khóa đối tượng JSON không có ý nghĩa, nhưng Boolean true khác chuỗi "true". Loại vai trò, mã mẫu, giá trị liên hệ, response preview, dữ liệu phiên và timestamp khỏi nội dung so sánh.
 
 ## 3. Số lượng đối tượng và vòng đời tham chiếu
 
@@ -124,7 +124,7 @@ ir.ui.view.model đối chiếu tên kỹ thuật với ir.model.model ở máy 
 `base_revision` theo dõi form nền; `version` theo dõi nháp custom. LayoutDraft.owner_id giữ nguyên người tạo/chủ sở hữu. Quyền sở hữu không thay thế kiểm tra quyền thiết kế: người thứ hai chỉ được sửa nếu ACL/Record Rule và chính sách studio editor phía máy chủ cho phép trong phạm vi công ty; nếu không thì ACCESS_DENIED. Ma trận quyền này còn chờ G0-3, NIC-10 không cấp thêm quyền. Cơ chế version áp dụng cho hai người được phép sửa hoặc hai phiên của cùng người dùng:
 
 - Máy chủ cấp base_revision từ form hiệu lực sau kế thừa và metadata field/widget/chính sách liên quan. write_date riêng của root view không đủ: view con, kiểu trường hoặc allowlist có thể đổi.
-- Tạo mới expected version=0, kết quả v1. Cập nhật nháp v3 gửi expected version=3, chỉ giao dịch còn khớp được ghi v4.
+- Tạo mới UI có thể bỏ version, máy chủ chuẩn hóa expected version=0, kết quả v1. Cập nhật bắt buộc có version đã đọc, không quy đổi version bị thiếu thành 0. Cập nhật nháp v3 gửi expected version=3, chỉ giao dịch còn khớp được ghi v4.
 - So sánh version và ghi nháp/mục/điều kiện/SaveRequest nguyên tử trong một giao dịch. Dùng compare-and-write hoặc khóa bản ghi và kiểm tra lại; không tách đọc version và ghi vô điều kiện.
 - Hai khóa khác nhau cùng sửa v3: chỉ một yêu cầu thành công v4, yêu cầu còn lại nhận `VERSION_CONFLICT`; không giữ SaveRequest thành công giả. UI giữ nội dung để đối chiếu.
 - Nền đổi trả VERSION_CONFLICT; không ghi đè revision mới hoặc tự coi cấu hình cũ tương thích.
@@ -150,7 +150,7 @@ SaveRequest không lưu snapshot response hoặc dữ liệu bản ghi mẫu. M�
 | `get_form_schema` | Đọc model/schema hiệu lực/base_revision/allowlist theo quyền; có thể thể hiện như trách nhiệm trên lớp dịch vụ. | Không ghi. | UI-01, TC-01/02; phần đọc schema trong SEQ-Preview. |
 | `PreviewService.validate` / `validate` | Kiểm tra trường/model/form, kiểu/widget/điều kiện/thứ tự; dùng lại cho lưu. | Không ghi. | SEQ-Preview kiểm tra cấu hình; SEQ-Save bước 7. |
 | `PreviewService.preview` | Nhận cấu hình đang sửa, revision, vai trò và mã mẫu được cấp; trả kết quả lọc quyền. | Không ghi native/nháp, không tự tạo SaveRequest. | SEQ-Preview; TC-08 đến TC-12, TC-18. |
-| `LayoutDraft.save_draft` | Nhận cấu hình gốc, impact, version, base_revision, request_key, mã nháp nếu có; kiểm tra quyền, phát lại hoặc lưu nguyên tử. | Chỉ LayoutDraft/LayoutItem/VisibilityRule/SaveRequest. | SEQ-Save bước 2, 5-7, 9-11; TC-13 đến TC-17. |
+| `LayoutDraft.save_draft` | Nhận view, cấu hình gốc, impact, version khi cập nhật, base_revision, request_key, mã nháp nếu có; kiểm tra quyền, phát lại hoặc lưu nguyên tử. | Chỉ LayoutDraft/LayoutItem/VisibilityRule/SaveRequest. | SEQ-Save bước 2, 5-7, 9-11; TC-13 đến TC-17. |
 
 PreviewService là lớp dịch vụ, **không phải bảng**. SaveRequest làm rõ chỗ ORM tra lịch sử ở SEQ-Save bước 5-6 và ghi kết quả ở bước 9; không đổi lời gọi save_draft hoặc tạo API công khai mới. NIC-10 không sửa sơ đồ của Thịnh; cần Thịnh rà soát chi tiết lịch sử/giao dịch trong NIC-11.
 
@@ -172,3 +172,9 @@ Preview và lưu nháp không ghi ir.model, ir.model.fields, ir.ui.view hoặc d
 | Version/chống trùng/rollback | API Contract, SEQ-Save; TC-13 đến TC-17 | SaveRequest và chiến lược giao dịch thuộc phương án G0-5 cần Thái/Thịnh rà soát trước code. |
 
 [Ma trận kiểm thử](../testing/README.md) là kế hoạch runtime, không phải kết quả đạt. Kết quả kiểm tra XML, nhãn drawio/SVG, hình render, PDF và git diff --check được ghi trong [báo cáo NIC-10](../individual/trung/NIC-10.md).
+
+## Đối chiếu đầu vào và căn cứ preview
+
+Mỗi lần lưu phải nhận diện view được phép. Khi tạo mới chưa có mã nháp, máy chủ lấy view từ đầu vào đã xác minh cùng cấu hình và căn cứ nền. Khi cập nhật, view phải khớp LayoutDraft.view_id. Không chuyển nháp sang biểu mẫu khác bằng lời gọi lưu thông thường. View tiếp tục là một phần của canonical_request.
+
+Nguồn dữ liệu để S-06 biết trường bắt buộc bị ẩn đã có giá trị hợp lệ hay chưa cần nhóm chốt tại G0-5, cùng hiệu lực preview theo cấu hình và căn cứ nền. SaveRequest và dữ liệu nháp không lưu bản sao giá trị mẫu hoặc tin cờ hợp lệ do UI gửi. Đây là điểm phối hợp với NIC-11, chưa được giải quyết chỉ bằng thêm bảng lịch sử.

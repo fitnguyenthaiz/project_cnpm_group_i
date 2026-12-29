@@ -28,7 +28,7 @@
 
 Trung đã hoàn thiện phương án CLASS-02, ERD-02 và từ điển dữ liệu trên nhánh `docs/trung/NIC-10-class-erd`. Thiết kế bổ sung SaveRequest để nhận ra yêu cầu gửi lại sau những lần lưu khác, quy định thứ tự nhóm và tách phiên bản nền khỏi phiên bản nháp. Xem [báo cáo cá nhân](../individual/trung/NIC-10.md) để đối chiếu phạm vi, cách kiểm tra và các mục chờ Thái/Thịnh rà soát. Đây là thiết kế đề xuất chờ duyệt, chưa thay trạng thái các quyết định G0.
 
-PDF sơ đồ chung được đồng bộ trang 7 (Class) và 8 (ERD); nội dung tám trang khác và kích thước cả 10 trang được đối chiếu giữ nguyên từ main. Đã kiểm tra XML, nhãn giữa nguồn/SVG và hình render; chưa chạy TC-01 đến TC-18 hoặc viết model Odoo.
+Ở bản nộp ban đầu, PDF sơ đồ chung đã được đồng bộ trang 7 (Class) và 8 (ERD). Lượt đồng bộ PR tạm giữ PDF theo main để tránh xung đột với phần Sequence. PDF chung sẽ xuất lại sau khi hai PR được gộp. Đã kiểm tra XML, nhãn giữa nguồn/SVG và hình render; chưa chạy TC-01 đến TC-18 hoặc viết model Odoo.
 
 ## Phối hợp tiếp theo
 
