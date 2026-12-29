@@ -99,7 +99,7 @@ TC-01/TC-03 thuộc UC-01/UC-02 và FLOW-02. Hai Sequence bắt đầu tại UI-
 
 Đề xuất để Trung/Thịnh/Thái duyệt tại G0-5: so sánh khóa theo thao tác, view, draft_id, cấu hình gốc chuẩn hóa, impact và các phiên bản đã gửi; không gồm lượt UI, role/sample hay giá trị preview. Phân vùng khóa theo owner/company; giữ kết quả cũ qua các lần lưu khác. Thời hạn giữ, cơ chế đồng thời, cách xác định revision và bằng chứng preview cùng bố cục chưa chốt. Class/ERD cần cập nhật sau khi nhóm thống nhất; NIC-11 không tự xác nhận quyết định này.
 
-Bản .drawio và .svg dùng cùng nội dung; hai trang Sequence trong PDF tổng hợp được đồng bộ. Các sơ đồ khác lấy từ main mới nhất.
+Bản .drawio và .svg dùng cùng nội dung, chữ đen và nhãn không nền. PDF tổng hợp tạm giữ theo main để tránh xung đột với PR Class/ERD. Sẽ xuất một bản chung sau khi hai PR được gộp.
 
 ## Cách ghi kết quả từng lần chạy
 
@@ -108,3 +108,7 @@ Bản .drawio và .svg dùng cùng nội dung; hai trang Sequence trong PDF tổ
 | Chưa chạy | — | — | — | — |
 
 Ghi riêng từng biến thể khi một ca có nhiều lần thử. So sánh với [truy vết](../SRS/Traceability.md). Khi có lỗi, mô tả bước tái hiện và giữ bằng chứng trước và sau khi sửa.
+
+### Bổ sung đối chiếu hợp đồng lưu
+
+Khi tạo mới, gửi view được phép cùng cấu hình và căn cứ nền, bỏ draft_id/version hoặc để máy chủ quy đổi thành null/0 trong nội dung chuẩn hóa. Khi cập nhật, view phải khớp nháp và version bắt buộc có giá trị đã đọc. Bổ sung biến thể view ngoài phạm vi hoặc không khớp nháp vào TC-02, biến thể thiếu version cập nhật vào TC-13. S-06/TC-12/TC-12b còn phụ thuộc nguồn giá trị hoặc bằng chứng preview được máy chủ xác minh tại G0-5. Không dùng cờ của UI làm kết quả kiểm tra. Tất cả các biến thể vẫn chưa chạy.

@@ -1,260 +1,378 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg aria-labelledby="title desc" font-family="Arial, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1700" height="3101" viewBox="0 0 1700 3101" role="img">
-  <title id="title">STD-MF-02 | XEM TRƯỚC THEO VAI TRÒ - CHỈ ĐỌC</title>
-  <desc id="desc">NIC-11: thiết kế đề xuất, các ca kiểm thử chưa chạy. Nét liền: lời gọi; nét đứt: phản hồi. break kết thúc phần còn lại nếu điều kiện đúng.</desc>
-  <rect width="1700" height="3101" fill="white" />
-  <path d="M 100 135 L 100 3076" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5" />
-  <path d="M 445 135 L 445 3076" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5" />
-  <path d="M 850 135 L 850 3076" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5" />
-  <path d="M 1255 135 L 1255 3076" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5" />
-  <path d="M 1580 135 L 1580 3076" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5" />
-  <rect x="15.0" y="45" width="170" height="80" fill="#dbeafe" stroke="#475569" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="100.0" y="79" fill="#000">
-    <tspan x="100.0" dy="0">«actor»</tspan>
-    <tspan x="100.0" dy="21">Người thiết kế</tspan>
-  </text>
-  <rect x="305.0" y="45" width="280" height="80" fill="#e0f2fe" stroke="#475569" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="445.0" y="79" fill="#000">
-    <tspan x="445.0" dy="0">«boundary»</tspan>
-    <tspan x="445.0" dy="21">:XemTruocUI (UI-03)</tspan>
-  </text>
-  <rect x="710.0" y="45" width="280" height="80" fill="#fef3c7" stroke="#475569" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="850.0" y="79" fill="#000">
-    <tspan x="850.0" dy="0">«control»</tspan>
-    <tspan x="850.0" dy="21">:PreviewService</tspan>
-  </text>
-  <rect x="1115.0" y="45" width="280" height="80" fill="#dcfce7" stroke="#475569" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="1255.0" y="79" fill="#000">
-    <tspan x="1255.0" dy="0">«framework»</tspan>
-    <tspan x="1255.0" dy="21">:OdooORM</tspan>
-  </text>
-  <rect x="1470.0" y="45" width="220" height="80" fill="#e2e8f0" stroke="#475569" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="1580.0" y="79" fill="#000">
-    <tspan x="1580.0" dy="0">«database»</tspan>
-    <tspan x="1580.0" dy="21">:PostgreSQL</tspan>
-  </text>
-  <text font-size="20" font-weight="700" text-anchor="middle" x="850.0" y="187" fill="#000">
-    <tspan x="850.0" dy="0">STD-MF-02 | XEM TRƯỚC THEO VAI TRÒ - CHỈ ĐỌC</tspan>
-  </text>
-  <rect x="438" y="240" width="14" height="2816" fill="#fff7ed" stroke="#c2410c" />
-  <rect x="843" y="400" width="14" height="2656" fill="#fff7ed" stroke="#c2410c" />
-  <rect x="25" y="220" width="1650" height="48" fill="#f8fafc" stroke="#94a3b8" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="850.0" y="245" fill="#000">
-    <tspan x="850.0" dy="0">Thiết kế đề xuất, chưa triển khai. UI-02 giữ cấu hình gốc. Role/sample do máy chủ cấp. Quyền xem trước = quyền thật ∩ vai trò mẫu; không sudo().</tspan>
-  </text>
-  <text font-size="15" font-weight="400" text-anchor="middle" x="272.5" y="305" fill="#000">
-    <tspan x="272.5" dy="0">Chọn R1/R2 và M1/M2</tspan>
-  </text>
-  <path d="M 107 319 L 438 319" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="429,314 438,319 429,324" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="673.5" y="365" fill="#000">
-    <tspan x="673.5" dy="0">Xóa kết quả cũ; tạo mã lượt xem. Đổi vai</tspan>
-    <tspan x="673.5" dy="21">trò/mẫu/bố cục làm lượt cũ hết hiệu lực (P-08;</tspan>
-    <tspan x="673.5" dy="21">TC-09).</tspan>
-  </text>
-  <path d="M 452 421 L 488 421 L 488 451 L 452 451" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="461,446 452,451 461,456" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="486" fill="#000">
-    <tspan x="647.5" dy="0">preview(view, base_revision, cấu hình gốc, role,</tspan>
-    <tspan x="647.5" dy="21">sample)</tspan>
-  </text>
-  <path d="M 452 521 L 843 521" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="834,516 843,521 834,526" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="567" fill="#000">
-    <tspan x="1052.5" dy="0">Kiểm tra quyền người gọi, công ty, view và role/sample</tspan>
-    <tspan x="1052.5" dy="21">được cấp</tspan>
-  </text>
-  <path d="M 857 602 L 1248 602" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="1239,597 1248,602 1239,607" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="648" fill="#000">
-    <tspan x="1417.5" dy="0">Đọc quyền và phạm vi qua ORM</tspan>
-  </text>
-  <path d="M 1262 662 L 1573 662" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="1564,657 1573,662 1564,667" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="708" fill="#000">
-    <tspan x="1417.5" dy="0">Quyền/phạm vi thực tế</tspan>
-  </text>
-  <path d="M 1573 722 L 1262 722" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="1271,717 1262,722 1271,727" fill="none" stroke="#475569" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="768" fill="#000">
-    <tspan x="1052.5" dy="0">Cho phép hoặc từ chối</tspan>
-  </text>
-  <path d="M 1248 782 L 857 782" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="866,777 857,782 866,787" fill="none" stroke="#475569" />
-  <rect x="20" y="811" width="1655" height="172" fill="none" stroke="#b45309" />
-  <rect x="20" y="811" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="831" fill="#000">
-    <tspan x="59.0" dy="0">break</tspan>
-  </text>
-  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="833" fill="#000">
-    <tspan x="885.5" dy="0">[P-01: Thiếu quyền, khác công ty hoặc role/sample ngoài phạm vi] · TC-02</tspan>
-  </text>
-  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="876" fill="#000">
-    <tspan x="647.5" dy="0">ACCESS_DENIED; không trả dữ liệu mẫu</tspan>
-  </text>
-  <path d="M 843 890 L 452 890" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="461,885 452,890 461,895" fill="none" stroke="#b91c1c" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="272.5" y="936" fill="#000">
-    <tspan x="272.5" dy="0">Báo thiếu quyền; giữ phần đang sửa</tspan>
-  </text>
-  <path d="M 438 950 L 107 950" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="116,945 107,950 116,955" fill="none" stroke="#475569" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="1020" fill="#000">
-    <tspan x="1052.5" dy="0">Đọc schema sau kế thừa, base_revision và</tspan>
-    <tspan x="1052.5" dy="21">trường/widget được phép</tspan>
-  </text>
-  <path d="M 857 1055 L 1248 1055" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="1239,1050 1248,1055 1239,1060" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="1101" fill="#000">
-    <tspan x="1417.5" dy="0">Đọc metadata biểu mẫu; không ghi</tspan>
-  </text>
-  <path d="M 1262 1115 L 1573 1115" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="1564,1110 1573,1115 1564,1120" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="1161" fill="#000">
-    <tspan x="1417.5" dy="0">Schema và phiên bản nền hiện tại</tspan>
-  </text>
-  <path d="M 1573 1175 L 1262 1175" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="1271,1170 1262,1175 1271,1180" fill="none" stroke="#475569" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="1221" fill="#000">
-    <tspan x="1052.5" dy="0">Schema, quyền trường và base_revision</tspan>
-  </text>
-  <path d="M 1248 1235 L 857 1235" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="866,1230 857,1235 866,1240" fill="none" stroke="#475569" />
-  <rect x="20" y="1264" width="1655" height="112" fill="none" stroke="#b45309" />
-  <rect x="20" y="1264" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="1284" fill="#000">
-    <tspan x="59.0" dy="0">break</tspan>
-  </text>
-  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="1286" fill="#000">
-    <tspan x="885.5" dy="0">[P-02: base_revision đã đổi] · TC-11b</tspan>
-  </text>
-  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="1329" fill="#000">
-    <tspan x="647.5" dy="0">Hủy lượt xem; yêu cầu tải lại nền</tspan>
-  </text>
-  <path d="M 843 1343 L 452 1343" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="461,1338 452,1343 461,1348" fill="none" stroke="#b91c1c" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1078.5" y="1413" fill="#000">
-    <tspan x="1078.5" dy="0">validate(): trường tồn tại/cùng model; widget/toán</tspan>
-    <tspan x="1078.5" dy="21">tử allowlist; giá trị đúng kiểu; không eval</tspan>
-  </text>
-  <path d="M 857 1448 L 893 1448 L 893 1478 L 857 1478" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="866,1473 857,1478 866,1483" fill="#1e293b" stroke="#1e293b" />
-  <rect x="20" y="1496" width="1655" height="193" fill="none" stroke="#b45309" />
-  <rect x="20" y="1496" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="1516" fill="#000">
-    <tspan x="59.0" dy="0">break</tspan>
-  </text>
-  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="1518" fill="#000">
-    <tspan x="885.5" dy="0">[P-03: Trường đã xóa/sai model, sai kiểu, widget hoặc toán tử không hợp lệ] · TC-04, TC-06, TC-07</tspan>
-  </text>
-  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="1561" fill="#000">
-    <tspan x="647.5" dy="0">INVALID_LAYOUT; chỉ vị trí có quyền sửa, không lộ</tspan>
-    <tspan x="647.5" dy="21">metadata bị cấm</tspan>
-  </text>
-  <path d="M 843 1596 L 452 1596" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="461,1591 452,1596 461,1601" fill="none" stroke="#b91c1c" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="272.5" y="1642" fill="#000">
-    <tspan x="272.5" dy="0">Quay về UI-02 để sửa</tspan>
-  </text>
-  <path d="M 438 1656 L 107 1656" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="116,1651 107,1656 116,1661" fill="none" stroke="#475569" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1078.5" y="1726" fill="#000">
-    <tspan x="1078.5" dy="0">Lấy giao quyền thật ∩ role để tính allowed_fields.</tspan>
-    <tspan x="1078.5" dy="21">P-04: loại mục phụ thuộc nguồn bị cấm trước khi</tspan>
-    <tspan x="1078.5" dy="21">xét điều kiện (TC-18).</tspan>
-  </text>
-  <path d="M 857 1782 L 893 1782 L 893 1812 L 857 1812" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="866,1807 857,1812 866,1817" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="1847" fill="#000">
-    <tspan x="1052.5" dy="0">Đọc mẫu giả; chỉ allowed_fields và nguồn điều kiện</tspan>
-    <tspan x="1052.5" dy="21">được phép</tspan>
-  </text>
-  <path d="M 857 1882 L 1248 1882" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="1239,1877 1248,1882 1239,1887" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="1928" fill="#000">
-    <tspan x="1417.5" dy="0">Đọc trường được phép của M1/M2; áp</tspan>
-    <tspan x="1417.5" dy="21">ACL, record rules và quyền trường</tspan>
-  </text>
-  <path d="M 1262 1963 L 1573 1963" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="1564,1958 1573,1963 1564,1968" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="2009" fill="#000">
-    <tspan x="1417.5" dy="0">Giá trị mẫu được phép</tspan>
-  </text>
-  <path d="M 1573 2023 L 1262 2023" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="1271,2018 1262,2023 1271,2028" fill="none" stroke="#475569" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="2069" fill="#000">
-    <tspan x="1052.5" dy="0">Dữ liệu đã giới hạn quyền</tspan>
-  </text>
-  <path d="M 1248 2083 L 857 2083" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="866,2078 857,2083 866,2088" fill="none" stroke="#475569" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1078.5" y="2129" fill="#000">
-    <tspan x="1078.5" dy="0">Áp điều kiện; dựng phản hồi chỉ chứa</tspan>
-    <tspan x="1078.5" dy="21">trường/nhãn/giá trị/cảnh báo được phép. Loại</tspan>
-    <tspan x="1078.5" dy="21">Email ngoài quyền trước khi gửi.</tspan>
-  </text>
-  <path d="M 857 2185 L 893 2185 L 893 2215 L 857 2215" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="866,2210 857,2215 866,2220" fill="#1e293b" stroke="#1e293b" />
-  <rect x="20" y="2233" width="1655" height="173" fill="none" stroke="#b45309" />
-  <rect x="20" y="2233" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="2253" fill="#000">
-    <tspan x="59.0" dy="0">opt</tspan>
-  </text>
-  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="2255" fill="#000">
-    <tspan x="885.5" dy="0">[P-05: Trường bắt buộc bị ẩn và chưa có giá trị hợp lệ] · TC-12</tspan>
-  </text>
-  <text font-size="15" font-weight="400" text-anchor="middle" x="1078.5" y="2298" fill="#000">
-    <tspan x="1078.5" dy="0">Gắn BLOCK_APPROVAL; cảnh báo không lộ</tspan>
-    <tspan x="1078.5" dy="21">trường ngoài quyền. Chính sách cho lưu Draft chờ</tspan>
-    <tspan x="1078.5" dy="21">G0-5.</tspan>
-  </text>
-  <path d="M 857 2354 L 893 2354 L 893 2384 L 857 2384" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="866,2379 857,2384 866,2389" fill="#1e293b" stroke="#1e293b" />
-  <rect x="20" y="2426" width="1655" height="382" fill="none" stroke="#b45309" />
-  <rect x="20" y="2426" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="2446" fill="#000">
-    <tspan x="59.0" dy="0">alt</tspan>
-  </text>
-  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="2448" fill="#000">
-    <tspan x="885.5" dy="0">[P-06: R1 và người gọi đọc được Email + nguồn is_company] · TC-05, TC-08</tspan>
-  </text>
-  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="2491" fill="#000">
-    <tspan x="647.5" dy="0">M1: Tên, Điện thoại, Email; M2: Tên, Email</tspan>
-  </text>
-  <path d="M 843 2505 L 452 2505" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="461,2500 452,2505 461,2510" fill="none" stroke="#475569" />
-  <path d="M 20 2534 L 1675 2534" fill="none" stroke="#b45309" stroke-width="1.5" stroke-dasharray="7 5" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="847.5" y="2559" fill="#000">
-    <tspan x="847.5" dy="0">[P-07: R2 hoặc người gọi bị giới hạn Email; nguồn is_company được đọc] · TC-09, TC-10</tspan>
-  </text>
-  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="2605" fill="#000">
-    <tspan x="647.5" dy="0">M1: Tên, Điện thoại; M2: Tên. Không gửi tên/nhãn/giá</tspan>
-    <tspan x="647.5" dy="21">trị Email.</tspan>
-  </text>
-  <path d="M 843 2640 L 452 2640" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="461,2635 452,2640 461,2645" fill="none" stroke="#475569" />
-  <path d="M 20 2669 L 1675 2669" fill="none" stroke="#b45309" stroke-width="1.5" stroke-dasharray="7 5" />
-  <text font-size="15" font-weight="700" text-anchor="middle" x="847.5" y="2694" fill="#000">
-    <tspan x="847.5" dy="0">[P-04: Người gọi hoặc role không đọc được nguồn is_company] · TC-18</tspan>
-  </text>
-  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="2740" fill="#000">
-    <tspan x="647.5" dy="0">Cả M1/M2: loại Điện thoại; chỉ trả Tên và Email nếu</tspan>
-    <tspan x="647.5" dy="21">Email được phép.</tspan>
-  </text>
-  <path d="M 843 2775 L 452 2775" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="461,2770 452,2775 461,2780" fill="none" stroke="#475569" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="673.5" y="2845" fill="#000">
-    <tspan x="673.5" dy="0">P-08: Chỉ nhận lượt hiện tại; bỏ phản hồi muộn</tspan>
-    <tspan x="673.5" dy="21">hoặc khi cấu hình/nền đã đổi (TC-09, TC-11b).</tspan>
-  </text>
-  <path d="M 452 2880 L 488 2880 L 488 2910 L 452 2910" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <polyline stroke-width="1.5" points="461,2905 452,2910 461,2915" fill="#1e293b" stroke="#1e293b" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="272.5" y="2945" fill="#000">
-    <tspan x="272.5" dy="0">Hiển thị kết quả và cảnh báo đúng quyền</tspan>
-  </text>
-  <path d="M 438 2959 L 107 2959" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
-  <polyline stroke-width="1.5" points="116,2954 107,2959 116,2964" fill="none" stroke="#475569" />
-  <rect x="25" y="2988" width="1650" height="48" fill="#f8fafc" stroke="#94a3b8" />
-  <text font-size="15" font-weight="400" text-anchor="middle" x="850.0" y="3013" fill="#000">
-    <tspan x="850.0" dy="0">TC-11: Chỉ đọc, không tạo nháp, không ghi res.partner/ir.ui.view. P-04/TC-18: nếu nguồn is_company bị cấm thì loại Điện thoại trên cả M1 và M2. Tên hàm là trách nhiệm dự kiến, chưa phải API đã có. Mọi TC chưa chạy.</tspan>
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="3253" viewBox="0 0 1700 3253" role="img" aria-labelledby="diagram-title diagram-desc">
+  <title id="diagram-title">STD-MF-02 | XEM TRƯỚC THEO VAI TRÒ - CHỈ ĐỌC</title>
+  <desc id="diagram-desc">Thiết kế STD-MF-02. Chữ đen, nhãn luồng không nền. Các chính sách G0 chưa chốt và ca kiểm thử chưa chạy.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF" />
+  <g id="n1">
+    <polyline points="100.0,135.0 100.0,3227.4" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+  </g>
+  <g id="n2">
+    <polyline points="445.0,135.0 445.0,3227.4" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+  </g>
+  <g id="n3">
+    <polyline points="850.0,135.0 850.0,3227.4" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+  </g>
+  <g id="n4">
+    <polyline points="1255.0,135.0 1255.0,3227.4" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+  </g>
+  <g id="n5">
+    <polyline points="1580.0,135.0 1580.0,3227.4" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+  </g>
+  <g id="n6">
+    <rect x="15.0" y="45.0" width="170.0" height="80.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n7">
+    <text x="100.0" y="80.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">«actor»</text>
+    <text x="100.0" y="101.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">Người thiết kế</text>
+  </g>
+  <g id="n8">
+    <rect x="305.0" y="45.0" width="280.0" height="80.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n9">
+    <text x="445.0" y="80.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">«boundary»</text>
+    <text x="445.0" y="101.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">:XemTruocUI (UI-03)</text>
+  </g>
+  <g id="n10">
+    <rect x="710.0" y="45.0" width="280.0" height="80.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n11">
+    <text x="850.0" y="80.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">«control»</text>
+    <text x="850.0" y="101.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">:PreviewService</text>
+  </g>
+  <g id="n12">
+    <rect x="1115.0" y="45.0" width="280.0" height="80.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n13">
+    <text x="1255.0" y="80.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">«framework»</text>
+    <text x="1255.0" y="101.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">:OdooORM</text>
+  </g>
+  <g id="n14">
+    <rect x="1470.0" y="45.0" width="220.0" height="80.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n15">
+    <text x="1580.0" y="80.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">«database»</text>
+    <text x="1580.0" y="101.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">:PostgreSQL</text>
+  </g>
+  <g id="n16">
+    <text x="850.0" y="31.0" font-family="Arial, sans-serif" font-size="20.0" font-weight="700" text-anchor="middle" fill="#000000">STD-MF-02 | XEM TRƯỚC THEO VAI TRÒ - CHỈ ĐỌC</text>
+  </g>
+  <g id="n17">
+    <rect x="438.0" y="240.0" width="14.0" height="2967.4" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n18">
+    <rect x="843.0" y="400.0" width="14.0" height="2807.4" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n19">
+    <rect x="25.0" y="220.0" width="1650.0" height="48.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n20">
+    <text x="850.0" y="246.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Thiết kế đề xuất, chưa triển khai. UI-02 giữ cấu hình gốc. Role/sample do máy chủ cấp. Quyền xem trước = quyền thật ∩ vai trò mẫu; không sudo().</text>
+  </g>
+  <g id="n21">
+    <text x="272.5" y="306.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Chọn R1/R2 và M1/M2</text>
+  </g>
+  <g id="n22">
+    <polyline points="107.0,319.0 438.0,319.0" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="429.0,314.5 438.0,319.0 429.0,323.5" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n23">
+    <text x="673.5" y="366.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Xóa kết quả cũ; tạo mã lượt xem. Đổi vai</text>
+    <text x="673.5" y="387.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">trò/mẫu/bố cục làm lượt cũ hết hiệu lực (P-08;</text>
+    <text x="673.5" y="408.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">TC-09).</text>
+  </g>
+  <g id="n24">
+    <polyline points="452.0,421.0 488.0,421.0 488.0,451.0 452.0,451.0" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="461.0,455.5 452.0,451.0 461.0,446.5" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n25">
+    <text x="647.5" y="487.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">preview(view, base_revision, cấu hình gốc, role,</text>
+    <text x="647.5" y="508.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">sample)</text>
+  </g>
+  <g id="n26">
+    <polyline points="452.0,521.0 843.0,521.0" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="834.0,516.5 843.0,521.0 834.0,525.5" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n27">
+    <text x="1052.5" y="568.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Kiểm tra quyền người gọi, công ty, view và role/sample</text>
+    <text x="1052.5" y="589.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">được cấp</text>
+  </g>
+  <g id="n28">
+    <polyline points="857.0,602.0 1248.0,602.0" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="1239.0,597.5 1248.0,602.0 1239.0,606.5" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n29">
+    <text x="1417.5" y="649.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Đọc quyền và phạm vi qua ORM</text>
+  </g>
+  <g id="n30">
+    <polyline points="1262.0,662.0 1573.0,662.0" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="1564.0,657.5 1573.0,662.0 1564.0,666.5" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n31">
+    <text x="1417.5" y="709.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Quyền/phạm vi thực tế</text>
+  </g>
+  <g id="n32">
+    <polyline points="1573.0,722.0 1262.0,722.0" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="1271.0,726.5 1262.0,722.0 1271.0,717.5" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n33">
+    <text x="1052.5" y="769.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Cho phép hoặc từ chối</text>
+  </g>
+  <g id="n34">
+    <polyline points="1248.0,782.0 857.0,782.0" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="866.0,786.5 857.0,782.0 866.0,777.5" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n35">
+    <rect x="20.0" y="811.0" width="1655.0" height="191.2" fill="none" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n36">
+    <rect x="20.0" y="811.0" width="78.0" height="33.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n37">
+    <text x="59.0" y="832.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">break</text>
+  </g>
+  <g id="n38">
+    <text x="124.0" y="833.0" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">[P-01: Thiếu quyền, khác công ty hoặc</text>
+    <text x="124.0" y="852.6" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">role/sample ngoài phạm vi] · TC-02</text>
+  </g>
+  <g id="n39">
+    <text x="647.5" y="896.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">ACCESS_DENIED; không trả dữ liệu mẫu</text>
+  </g>
+  <g id="n40">
+    <polyline points="843.0,909.2 452.0,909.2" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="461.0,913.7 452.0,909.2 461.0,904.7" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n41">
+    <text x="272.5" y="956.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Báo thiếu quyền; giữ phần đang sửa</text>
+  </g>
+  <g id="n42">
+    <polyline points="438.0,969.2 107.0,969.2" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="116.0,973.7 107.0,969.2 116.0,964.7" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n43">
+    <text x="1052.5" y="1040.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Đọc schema sau kế thừa, base_revision và</text>
+    <text x="1052.5" y="1061.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">trường/widget được phép</text>
+  </g>
+  <g id="n44">
+    <polyline points="857.0,1074.2 1248.0,1074.2" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="1239.0,1069.7 1248.0,1074.2 1239.0,1078.7" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n45">
+    <text x="1417.5" y="1121.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Đọc metadata biểu mẫu; không ghi</text>
+  </g>
+  <g id="n46">
+    <polyline points="1262.0,1134.2 1573.0,1134.2" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="1564.0,1129.7 1573.0,1134.2 1564.0,1138.7" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n47">
+    <text x="1417.5" y="1181.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Schema và phiên bản nền hiện tại</text>
+  </g>
+  <g id="n48">
+    <polyline points="1573.0,1194.2 1262.0,1194.2" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="1271.0,1198.7 1262.0,1194.2 1271.0,1189.7" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n49">
+    <text x="1052.5" y="1241.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Schema, quyền trường và base_revision</text>
+  </g>
+  <g id="n50">
+    <polyline points="1248.0,1254.2 857.0,1254.2" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="866.0,1258.7 857.0,1254.2 866.0,1249.7" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n51">
+    <rect x="20.0" y="1283.2" width="1655.0" height="115.0" fill="none" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n52">
+    <rect x="20.0" y="1283.2" width="78.0" height="33.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n53">
+    <text x="59.0" y="1304.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">break</text>
+  </g>
+  <g id="n54">
+    <text x="124.0" y="1305.2" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">[P-02: base_revision đã đổi] · TC-11b</text>
+  </g>
+  <g id="n55">
+    <text x="647.5" y="1352.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Hủy lượt xem; yêu cầu tải lại nền</text>
+  </g>
+  <g id="n56">
+    <polyline points="843.0,1365.2 452.0,1365.2" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="461.0,1369.7 452.0,1365.2 461.0,1360.7" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n57">
+    <text x="1078.5" y="1436.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">validate(): trường tồn tại/cùng model; widget/toán</text>
+    <text x="1078.5" y="1457.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">tử allowlist; giá trị đúng kiểu; không eval</text>
+  </g>
+  <g id="n58">
+    <polyline points="857.0,1470.2 893.0,1470.2 893.0,1500.2 857.0,1500.2" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="866.0,1504.7 857.0,1500.2 866.0,1495.7" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n59">
+    <rect x="20.0" y="1518.2" width="1655.0" height="231.8" fill="none" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n60">
+    <rect x="20.0" y="1518.2" width="78.0" height="33.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n61">
+    <text x="59.0" y="1539.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">break</text>
+  </g>
+  <g id="n62">
+    <text x="124.0" y="1540.2" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">[P-03: Trường đã xóa/sai model, sai kiểu,</text>
+    <text x="124.0" y="1559.8" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">widget hoặc toán tử không hợp lệ] ·</text>
+    <text x="124.0" y="1579.4" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">TC-04, TC-06, TC-07</text>
+  </g>
+  <g id="n63">
+    <text x="647.5" y="1623.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">INVALID_LAYOUT; chỉ vị trí có quyền sửa, không lộ</text>
+    <text x="647.5" y="1644.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">metadata bị cấm</text>
+  </g>
+  <g id="n64">
+    <polyline points="843.0,1657.0 452.0,1657.0" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="461.0,1661.5 452.0,1657.0 461.0,1652.5" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n65">
+    <text x="272.5" y="1704.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Quay về UI-02 để sửa</text>
+  </g>
+  <g id="n66">
+    <polyline points="438.0,1717.0 107.0,1717.0" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="116.0,1721.5 107.0,1717.0 116.0,1712.5" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n67">
+    <text x="1078.5" y="1788.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Lấy giao quyền thật ∩ role để tính allowed_fields.</text>
+    <text x="1078.5" y="1809.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">P-04: loại mục phụ thuộc nguồn bị cấm trước khi</text>
+    <text x="1078.5" y="1830.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">xét điều kiện (TC-18).</text>
+  </g>
+  <g id="n68">
+    <polyline points="857.0,1843.0 893.0,1843.0 893.0,1873.0 857.0,1873.0" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="866.0,1877.5 857.0,1873.0 866.0,1868.5" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n69">
+    <text x="1052.5" y="1909.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Đọc mẫu giả; chỉ allowed_fields và nguồn điều kiện</text>
+    <text x="1052.5" y="1930.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">được phép</text>
+  </g>
+  <g id="n70">
+    <polyline points="857.0,1943.0 1248.0,1943.0" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="1239.0,1938.5 1248.0,1943.0 1239.0,1947.5" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n71">
+    <text x="1417.5" y="1990.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Đọc trường được phép của M1/M2; áp</text>
+    <text x="1417.5" y="2011.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">ACL, record rules và quyền trường</text>
+  </g>
+  <g id="n72">
+    <polyline points="1262.0,2024.0 1573.0,2024.0" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="1564.0,2019.5 1573.0,2024.0 1564.0,2028.5" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n73">
+    <text x="1417.5" y="2071.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Giá trị mẫu được phép</text>
+  </g>
+  <g id="n74">
+    <polyline points="1573.0,2084.0 1262.0,2084.0" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="1271.0,2088.5 1262.0,2084.0 1271.0,2079.5" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n75">
+    <text x="1052.5" y="2131.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Dữ liệu đã giới hạn quyền</text>
+  </g>
+  <g id="n76">
+    <polyline points="1248.0,2144.0 857.0,2144.0" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="866.0,2148.5 857.0,2144.0 866.0,2139.5" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n77">
+    <text x="1078.5" y="2191.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Áp điều kiện; dựng phản hồi chỉ chứa</text>
+    <text x="1078.5" y="2212.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">trường/nhãn/giá trị/cảnh báo được phép. Loại</text>
+    <text x="1078.5" y="2233.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Email ngoài quyền trước khi gửi.</text>
+  </g>
+  <g id="n78">
+    <polyline points="857.0,2246.0 893.0,2246.0 893.0,2276.0 857.0,2276.0" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="866.0,2280.5 857.0,2276.0 866.0,2271.5" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n79">
+    <rect x="20.0" y="2294.0" width="1655.0" height="192.2" fill="none" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n80">
+    <rect x="20.0" y="2294.0" width="78.0" height="33.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n81">
+    <text x="59.0" y="2315.0" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">opt</text>
+  </g>
+  <g id="n82">
+    <text x="124.0" y="2316.0" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">[P-05: Trường bắt buộc bị ẩn và chưa có</text>
+    <text x="124.0" y="2335.6" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">giá trị hợp lệ] · TC-12</text>
+  </g>
+  <g id="n83">
+    <text x="1078.5" y="2379.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Gắn BLOCK_APPROVAL; cảnh báo không lộ</text>
+    <text x="1078.5" y="2400.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">trường ngoài quyền. Chính sách cho lưu Draft chờ</text>
+    <text x="1078.5" y="2421.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">G0-5.</text>
+  </g>
+  <g id="n84">
+    <polyline points="857.0,2434.2 893.0,2434.2 893.0,2464.2 857.0,2464.2" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="866.0,2468.7 857.0,2464.2 866.0,2459.7" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n85">
+    <rect x="20.0" y="2506.2" width="1655.0" height="453.2" fill="none" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n86">
+    <rect x="20.0" y="2506.2" width="78.0" height="33.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n87">
+    <text x="59.0" y="2527.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="700" text-anchor="middle" fill="#000000">alt</text>
+  </g>
+  <g id="n88">
+    <text x="124.0" y="2528.2" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">[P-06: R1 và người gọi đọc được Email +</text>
+    <text x="124.0" y="2547.8" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">nguồn is_company] · TC-05, TC-08</text>
+  </g>
+  <g id="n89">
+    <text x="647.5" y="2591.4" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">M1: Tên, Điện thoại, Email; M2: Tên, Email</text>
+  </g>
+  <g id="n90">
+    <polyline points="843.0,2604.4 452.0,2604.4" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="461.0,2608.9 452.0,2604.4 461.0,2599.9" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n91">
+    <polyline points="20.0,2633.4 1675.0,2633.4" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+  </g>
+  <g id="n92">
+    <text x="124.0" y="2658.4" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">[P-07: R2 hoặc người gọi bị giới hạn</text>
+    <text x="124.0" y="2678.0" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">Email; nguồn is_company được đọc] ·</text>
+    <text x="124.0" y="2697.6" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">TC-09, TC-10</text>
+  </g>
+  <g id="n93">
+    <text x="647.5" y="2741.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">M1: Tên, Điện thoại; M2: Tên. Không gửi tên/nhãn/giá</text>
+    <text x="647.5" y="2762.2" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">trị Email.</text>
+  </g>
+  <g id="n94">
+    <polyline points="843.0,2775.2 452.0,2775.2" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="461.0,2779.7 452.0,2775.2 461.0,2770.7" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n95">
+    <polyline points="20.0,2804.2 1675.0,2804.2" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+  </g>
+  <g id="n96">
+    <text x="124.0" y="2829.2" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">[P-04: Người gọi hoặc role không đọc</text>
+    <text x="124.0" y="2848.8" font-family="Arial, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" fill="#000000">được nguồn is_company] · TC-18</text>
+  </g>
+  <g id="n97">
+    <text x="647.5" y="2892.4" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Cả M1/M2: loại Điện thoại; chỉ trả Tên và Email nếu</text>
+    <text x="647.5" y="2913.4" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Email được phép.</text>
+  </g>
+  <g id="n98">
+    <polyline points="843.0,2926.4 452.0,2926.4" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="461.0,2930.9 452.0,2926.4 461.0,2921.9" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n99">
+    <text x="673.5" y="2997.4" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">P-08: Chỉ nhận lượt hiện tại; bỏ phản hồi muộn</text>
+    <text x="673.5" y="3018.4" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">hoặc khi cấu hình/nền đã đổi (TC-09, TC-11b).</text>
+  </g>
+  <g id="n100">
+    <polyline points="452.0,3031.4 488.0,3031.4 488.0,3061.4 452.0,3061.4" fill="none" stroke="#000000" stroke-width="1.5" />
+    <polygon points="461.0,3065.9 452.0,3061.4 461.0,3056.9" fill="#000000" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n101">
+    <text x="272.5" y="3097.4" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">Hiển thị kết quả và cảnh báo đúng quyền</text>
+  </g>
+  <g id="n102">
+    <polyline points="438.0,3110.4 107.0,3110.4" fill="none" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5" />
+    <polyline points="116.0,3114.9 107.0,3110.4 116.0,3105.9" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="n103">
+    <rect x="25.0" y="3139.4" width="1650.0" height="48.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.2" />
+  </g>
+  <g id="n104">
+    <text x="850.0" y="3165.4" font-family="Arial, sans-serif" font-size="15.0" font-weight="normal" text-anchor="middle" fill="#000000">TC-11: Chỉ đọc, không tạo nháp, không ghi res.partner/ir.ui.view. P-04/TC-18: nếu nguồn is_company bị cấm thì loại Điện thoại trên cả M1 và M2. Tên hàm là trách nhiệm dự kiến, chưa phải API đã có. Mọi TC chưa chạy.</text>
+  </g>
 </svg>

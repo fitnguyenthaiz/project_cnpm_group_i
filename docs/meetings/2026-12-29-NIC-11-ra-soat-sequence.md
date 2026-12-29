@@ -52,3 +52,7 @@ State Machine có thể hữu ích khi nhóm thiết kế vòng đời nháp/ch�
 - Xuất PDF vector từ cùng mô hình sơ đồ, render để kiểm bố cục; PDF chung giữ 10 trang, thay đúng trang 9/10 bằng Sequence mới và giữ các trang 1-8 của main.
 - Những bước trên kiểm tra tài liệu. **Cả 18 TC và mọi biến thể chưa chạy** cho erp_studio_student; không ghi đạt chức năng, bảo mật hoặc đồng thời khi chưa có môi trường và bằng chứng.
 - PR giữ trên fork qthjnhhh, cùng nhánh docs/thinh/NIC-11-sequence. Chờ Thái duyệt; không merge vào main hoặc chuyển Jira sang Done thay Leader.
+
+## Cập nhật khi đồng bộ hai PR
+
+Đã bổ sung view trong lời gọi lưu, quy đổi phiên bản tạo mới tại máy chủ và ghi rõ căn cứ S-06 còn chờ G0-5. Hai Sequence chuyển về trắng đen, các nhãn điều kiện được dời khỏi đường dọc. PDF tổng hợp tạm giữ theo main và sẽ xuất lại sau khi cả phần Class/ERD và Sequence được gộp. Các kết quả xuất PDF ở trên ghi nhận bản nộp ban đầu.

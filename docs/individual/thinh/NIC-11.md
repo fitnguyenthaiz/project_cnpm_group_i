@@ -18,3 +18,7 @@
 **Hai phiên lưu đồng thời:** với hai khóa khác nhau cùng nháp v3, chỉ một ghi v4, phiên kia nhận VERSION_CONFLICT. Cùng khóa/cùng nội dung chỉ một hiệu ứng và trả kết quả cũ; cùng khóa/khác nội dung là KEY_CONFLICT. Kiểm tra và ghi phải nguyên tử. Lỗi ghi hủy nháp, mục, điều kiện, version và lịch sử cùng lúc. Cơ chế cụ thể vẫn chờ G0-5.
 
 [Xem trước](../../SWD/diagrams/SEQ-Preview.svg) · [Lưu nháp](../../SWD/diagrams/SEQ-Save.svg) · [Danh sách nhóm](../README.md)
+
+## Đồng bộ sau rà soát
+
+Đã làm rõ view của yêu cầu lưu và cách máy chủ chuẩn hóa phiên bản tạo mới để hai bộ thiết kế dùng cùng cách hiểu. Căn cứ kiểm tra trường bắt buộc và hiệu lực preview tiếp tục chờ G0-5. PDF tổng hợp tạm giữ theo main để hai PR không xung đột tệp nhị phân. Bản nguồn và SVG của phần việc vẫn được cập nhật. Sau khi cả NIC-10 và NIC-11 được gộp, cần xuất lại PDF chung đủ các sơ đồ mới. Chưa chạy kiểm thử add-on.
