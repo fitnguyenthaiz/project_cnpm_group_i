@@ -58,11 +58,8 @@ Trong Lab đang chạy, Email giả của M1 là `demo@example.invalid`, của M
 
 Quyền ẩn Email của Lab chỉ giới hạn dữ liệu do Lab trả về. Ứng dụng Liên hệ gốc tiếp tục dùng quyền Odoo của tài khoản. Lab chưa phải trình thiết kế Studio hoàn chỉnh. **18 ca kiểm thử chính thức và các biến thể vẫn chưa chạy trên add-on đồ án.**
 
-## Cách trình bày khi giảng viên hỏi
 
-> Nhóm đã dựng môi trường Odoo Community bằng Docker và khảo sát biểu mẫu Liên hệ. Trên Odoo đã có bản minh họa xem trước với hai mẫu doanh nghiệp, cá nhân và hai vai trò. Khi đổi vai trò hạn chế, Email được loại khỏi kết quả. Khi chọn mẫu cá nhân, Điện thoại được ẩn theo điều kiện minh họa. Bài kiểm máy chủ đã đạt tám tổ hợp và một trường hợp từ chối quyền. Trong tuần này nhóm đã hoàn thành, rà soát và gộp bộ sơ đồ cùng thiết kế dữ liệu. Phần chỉnh bố cục và lưu nháp của add-on chính sẽ được triển khai sau khi chốt các chính sách còn mở.
-
-## Trình diễn trong vài phút
+## Trình bày
 
 1. Mở Odoo đang chạy tại `http://localhost:8069`, chọn **Studio Lab → Xem trước Liên hệ**.
 2. Chọn R1 và M1 để thấy Tên, Điện thoại, Email.
