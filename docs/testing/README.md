@@ -29,6 +29,24 @@ Dùng [hai liên hệ giả M1, M2](../SRS/STD-MF-02.md), vai trò R1 và R2, m�
 | TC-17 | Mô phỏng lỗi kiểm thử sau khi tạo phần đầu bản nháp nhưng trước khi ghi hết các trường. | Hủy toàn bộ giao dịch, số lượng và phiên bản trở về trạng thái trước lần lưu. |
 | TC-18 | Chọn vai trò không được đọc trường nguồn của một điều kiện. | Không suy ra dữ liệu ẩn qua bố cục hoặc lỗi. Theo đề xuất, loại cả mục phụ thuộc khỏi phản hồi. |
 
+## Đối chiếu nhánh Sequence với ca kiểm tra · NIC-11
+
+Đối chiếu **STD-AC-02** (không lộ Email: TC-08, TC-09, TC-10, TC-18) và **STD-RQ-CORE-02** (không chạy mã tùy ý, điều kiện phải đúng kiểu và trường còn tồn tại: TC-06, TC-07). Xem trước chỉ đọc; lưu nháp chỉ ghi dữ liệu nháp. Dữ liệu dưới đây là giả.
+
+| Sơ đồ | Nhánh | Ca | Dữ liệu giả | Kết quả mong đợi | Trạng thái |
+|---|---|---|---|---|---|
+| SEQ-Preview | Không đủ quyền | TC-02 | Tài khoản thường, gọi preview trực tiếp | Từ chối, không trả dữ liệu mẫu | Chưa chạy |
+| SEQ-Preview | Trường đã xóa | TC-07 | Điều kiện của Điện thoại trỏ tới trường giả `x_da_xoa` | Dừng xem trước, chỉ ra trường lỗi | Chưa chạy |
+| SEQ-Preview | Sai kiểu | TC-06 | `is_company = "abc"` | Máy chủ từ chối, chỉ chỗ sửa | Chưa chạy |
+| SEQ-Preview | R1 được xem Email | TC-08 | M1, R1, Email `demo@example.invalid` | Nhận Tên, Điện thoại, Email | Chưa chạy |
+| SEQ-Preview | R2 bị giới hạn | TC-09 | M1, R2 | Phản hồi không có tên trường, nhãn hay giá trị Email | Chưa chạy |
+| SEQ-Preview | Trường bắt buộc bị ẩn | TC-12 | Một trường bắt buộc giả, bị ẩn, để trống | Cảnh báo chặn duyệt | Chưa chạy |
+| SEQ-Save | Thiếu dữ liệu yêu cầu | TC-13 | `impact` rỗng, sau đó thiếu `request_key` | Không ghi, giữ phần đang sửa | Chưa chạy |
+| SEQ-Save | Gửi lại yêu cầu | TC-16 | Khóa `K1` gửi lại cùng và khác nội dung | Trả kết quả cũ, hoặc `KEY_CONFLICT` | Chưa chạy |
+| SEQ-Save | Trường đã xóa hoặc sai kiểu | TC-06, TC-07 | Như hai dòng trên, gửi vào `save_draft` | `INVALID_LAYOUT`, không ghi | Chưa chạy |
+| SEQ-Save | Xung đột phiên bản | TC-15 | Hai phiên cùng đọc v3, lưu lần lượt | Phiên sau nhận `VERSION_CONFLICT` | Chưa chạy |
+| SEQ-Save | Ghi thành công | TC-14 | `impact` = "Đưa Tên lên đầu", khóa `K2` | Lưu nháp, biểu mẫu đang dùng không đổi | Chưa chạy |
+
 ## Cách ghi kết quả từng lần chạy
 
 | Ca và phiên bản mã | Ngày, người thử, vai trò | Kết quả thực tế và bằng chứng đã che dữ liệu riêng | Đạt, lỗi hoặc bị chặn | Jira liên quan |
