@@ -1,1 +1,287 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1772" viewBox="0 0 1460 1772" font-family="Arial" role="img" aria-labelledby="fig-title fig-desc"><title id="fig-title">Lưu bản nháp và xử lý xung đột phiên bản</title><desc id="fig-desc">Sơ đồ tuần tự đề xuất. Giao diện chuyển yêu cầu lưu đến LayoutDraft. Máy chủ kiểm tra quyền, gửi lại yêu cầu, phiên bản và ghi nguyên tử qua ORM.</desc><rect width="100%" height="100%" fill="#fff"/><rect x="10" y="190" width="1440" height="34" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.4"/><text x="730.0" y="211" font-size="13" fill="#000000" text-anchor="middle" font-weight="700">STD-MF-02 — LƯU BẢN NHÁP KÈM MÔ TẢ TÁC ĐỘNG</text><polyline points="80,150 80,1752" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="380,150 380,1752" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="700,150 700,1752" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="1020,150 1020,1752" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="1320,150 1320,1752" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6 4"/><g fill="#dbeafe" stroke="#1e40af" stroke-width="2"><circle cx="80" cy="80" r="10"/><path fill="none" d="M80 90v22M62 98h36M80 112l-18 20M80 112l18 20"/></g><text x="80" y="150" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">Người thiết kế</text><g fill="#e0f2fe" stroke="#0369a1" stroke-width="2"><path fill="none" d="M350.0 80v34M350.0 97h14"/><circle cx="389.0" cy="97" r="25"/></g><text x="380" y="142" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">:LuuNhapUI</text><text x="380" y="157" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">(UI-04)</text><g fill="#fef3c7" stroke="#b45309" stroke-width="2"><circle cx="700" cy="104" r="27"/><path fill="none" d="M706 70l-10 7 10 7"/></g><text x="700" y="150" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">:LayoutDraft</text><g fill="#dcfce7" stroke="#15803d" stroke-width="2"><circle cx="1020" cy="97" r="26"/><path fill="none" d="M991.0 126h58"/></g><text x="1020" y="146" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">:OdooORM</text><text x="1020" y="161" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">(giao dịch)</text><g fill="#e2e8f0" stroke="#334155" stroke-width="2"><path d="M1290.0 80a30 10 0 0 1 60 0v42a30 10 0 0 1 -60 0z"/><path fill="none" d="M1290.0 80a30 10 0 0 0 60 0"/></g><text x="1320" y="150" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">:PostgreSQL</text><rect x="16" y="510" width="1428" height="132" fill="none" stroke="#b45309" stroke-width="1.4"/><rect x="16" y="802" width="1428" height="132" fill="none" stroke="#b45309" stroke-width="1.4"/><rect x="16" y="1012" width="1428" height="116" fill="none" stroke="#b45309" stroke-width="1.4"/><rect x="16" y="1152" width="1428" height="98" fill="none" stroke="#b45309" stroke-width="1.4"/><rect x="16" y="1426" width="1428" height="232" fill="none" stroke="#b45309" stroke-width="1.4"/><rect x="1313" y="382" width="14" height="106" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/><rect x="1013" y="332" width="14" height="156" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/><rect x="1313" y="674" width="14" height="106" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/><rect x="1013" y="640" width="14" height="140" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/><rect x="1313" y="1298" width="14" height="106" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/><rect x="1013" y="1248" width="14" height="156" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/><rect x="693" y="282" width="14" height="1432" fill="#ffedd5" stroke="#9a3412" stroke-width="1.4"/><rect x="373" y="248" width="14" height="1466" fill="#ffedd5" stroke="#9a3412" stroke-width="1.4"/><polyline points="87,284 373,284" fill="none" stroke="#1e293b" stroke-width="1.6"/><polygon points="363,279 373,284 363,289" fill="#1e293b"/><text x="230.0" y="274" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">nhapMoTaTacDong() và bấm Lưu bản nháp</text><polyline points="387,334 693,334" fill="none" stroke="#1e293b" stroke-width="1.6"/><polygon points="683,329 693,334 683,339" fill="#1e293b"/><text x="540.0" y="308" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">save_draft(boCuc, impact, version,</text><text x="540.0" y="324" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">base_revision, request_key)</text><polyline points="707,384 1013,384" fill="none" stroke="#1e293b" stroke-width="1.6"/><polygon points="1003,379 1013,384 1003,389" fill="#1e293b"/><text x="860.0" y="358" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">kiemTraQuyen(nguoiDung, congTy, bieuMau,</text><text x="860.0" y="374" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">banNhap)</text><polyline points="1027,418 1313,418" fill="none" stroke="#1e293b" stroke-width="1.6"/><polygon points="1303,413 1313,418 1303,423" fill="#1e293b"/><text x="1170.0" y="408" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">SELECT quyền</text><polyline points="1313,452 1027,452" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="1037,447 1027,452 1037,457" fill="none" stroke="#1e293b" stroke-width="1.6"/><text x="1170.0" y="442" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">cho phép hoặc từ chối</text><polyline points="1013,486 707,486" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="717,481 707,486 717,491" fill="none" stroke="#1e293b" stroke-width="1.6"/><text x="860.0" y="476" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">cho phép hoặc từ chối</text><rect x="16" y="510" width="60" height="26" fill="#fffbeb" stroke="#b45309" stroke-width="1.4"/><text x="46.0" y="527" font-size="12" fill="#000000" text-anchor="middle" font-weight="700">break</text><text x="88" y="528" font-size="12" fill="#000000" text-anchor="start" font-weight="700">[Thiếu quyền, thiếu mô tả tác động hoặc khóa yêu cầu] · TC-02, TC-13</text><polyline points="693,590 387,590" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="397,585 387,590 397,595" fill="none" stroke="#b91c1c" stroke-width="1.6"/><text x="540.0" y="564" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">tuChoi(ACCESS_DENIED hoặc thiếu dữ liệu),</text><text x="540.0" y="580" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">không ghi</text><polyline points="373,624 87,624" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="97,619 87,624 97,629" fill="none" stroke="#b91c1c" stroke-width="1.6"/><text x="230.0" y="614" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">hienThiLoiVaGiuPhanDangSua()</text><polyline points="707,676 1013,676" fill="none" stroke="#1e293b" stroke-width="1.6"/><polygon points="1003,671 1013,676 1003,681" fill="#1e293b"/><text x="860.0" y="666" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">timYeuCau(owner_id, company_id, request_key)</text><polyline points="1027,710 1313,710" fill="none" stroke="#1e293b" stroke-width="1.6"/><polygon points="1303,705 1313,710 1303,715" fill="#1e293b"/><text x="1170.0" y="700" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">SELECT theo khóa</text><polyline points="1313,744 1027,744" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="1037,739 1027,744 1037,749" fill="none" stroke="#1e293b" stroke-width="1.6"/><text x="1170.0" y="734" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">kết quả đã lưu (nếu có)</text><polyline points="1013,778 707,778" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="717,773 707,778 717,783" fill="none" stroke="#1e293b" stroke-width="1.6"/><text x="860.0" y="768" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">kết quả đã lưu (nếu có)</text><rect x="16" y="802" width="60" height="26" fill="#fffbeb" stroke="#b45309" stroke-width="1.4"/><text x="46.0" y="819" font-size="12" fill="#000000" text-anchor="middle" font-weight="700">break</text><text x="88" y="820" font-size="12" fill="#000000" text-anchor="start" font-weight="700">[Khóa yêu cầu đã được sử dụng] · TC-16</text><polyline points="693,882 387,882" fill="none" stroke="#b45309" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="397,877 387,882 397,887" fill="none" stroke="#b45309" stroke-width="1.6"/><text x="540.0" y="856" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">cùng nội dung: kết quả cũ; khác nội dung:</text><text x="540.0" y="872" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">KEY_CONFLICT</text><polyline points="373,916 87,916" fill="none" stroke="#b45309" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="97,911 87,916 97,921" fill="none" stroke="#b45309" stroke-width="1.6"/><text x="230.0" y="906" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">hienThiKetQuaHoacYeuCauKhoaMoi()</text><polyline points="707,950 745,950 745,988 707,988" fill="none" stroke="#0369a1" stroke-width="1.6"/><polygon points="717,983 707,988 717,993" fill="#0369a1"/><text x="756" y="965.0" font-size="12" fill="#000000" text-anchor="start" font-weight="400">validate(): trường, kiểu, widget, điều kiện;</text><text x="756" y="981.0" font-size="12" fill="#000000" text-anchor="start" font-weight="400">kiểm tra version và base_revision</text><rect x="16" y="1012" width="60" height="26" fill="#fffbeb" stroke="#b45309" stroke-width="1.4"/><text x="46.0" y="1029" font-size="12" fill="#000000" text-anchor="middle" font-weight="700">break</text><text x="88" y="1030" font-size="12" fill="#000000" text-anchor="start" font-weight="700">[Cấu hình không hợp lệ: trường đã xóa, sai kiểu, widget hoặc toán tử] · TC-04, TC-06, TC-07</text><polyline points="693,1076 387,1076" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="397,1071 387,1076 397,1081" fill="none" stroke="#b91c1c" stroke-width="1.6"/><text x="540.0" y="1066" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">INVALID_LAYOUT(chỗ sai), không ghi</text><polyline points="373,1110 87,1110" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="97,1105 87,1110 97,1115" fill="none" stroke="#b91c1c" stroke-width="1.6"/><text x="230.0" y="1100" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">hienThiLoiVaGiuPhanDangSua()</text><rect x="16" y="1152" width="60" height="26" fill="#fffbeb" stroke="#b45309" stroke-width="1.4"/><text x="46.0" y="1169" font-size="12" fill="#000000" text-anchor="middle" font-weight="700">opt</text><text x="88" y="1170" font-size="12" fill="#000000" text-anchor="start" font-weight="700">[Trường bắt buộc bị ẩn và chưa có giá trị hợp lệ] · TC-12</text><polyline points="707,1198 745,1198 745,1232 707,1232" fill="none" stroke="#b45309" stroke-width="1.6"/><polygon points="717,1227 707,1232 717,1237" fill="#b45309"/><text x="756" y="1219.0" font-size="12" fill="#000000" text-anchor="start" font-weight="400">themCanhBaoChanDuyet()</text><polyline points="707,1300 1013,1300" fill="none" stroke="#1e293b" stroke-width="1.6"/><polygon points="1003,1295 1013,1300 1003,1305" fill="#1e293b"/><text x="860.0" y="1274" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">ghiNhap(boCuc, impact, request_key) nếu</text><text x="860.0" y="1290" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">phiên bản còn khớp</text><polyline points="1027,1334 1313,1334" fill="none" stroke="#1e293b" stroke-width="1.6"/><polygon points="1303,1329 1313,1334 1303,1339" fill="#1e293b"/><text x="1170.0" y="1324" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">INSERT/UPDATE bản nháp</text><polyline points="1313,1368 1027,1368" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="1037,1363 1027,1368 1037,1373" fill="none" stroke="#1e293b" stroke-width="1.6"/><text x="1170.0" y="1358" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">kết quả giao dịch</text><polyline points="1013,1402 707,1402" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="717,1397 707,1402 717,1407" fill="none" stroke="#1e293b" stroke-width="1.6"/><text x="860.0" y="1392" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">kết quả giao dịch</text><rect x="16" y="1426" width="60" height="26" fill="#fffbeb" stroke="#b45309" stroke-width="1.4"/><text x="46.0" y="1443" font-size="12" fill="#000000" text-anchor="middle" font-weight="700">alt</text><text x="88" y="1444" font-size="12" fill="#000000" text-anchor="start" font-weight="700">[VERSION_CONFLICT hoặc lỗi giao dịch] · TC-15, TC-17</text><polyline points="693,1490 387,1490" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="397,1485 387,1490 397,1495" fill="none" stroke="#b91c1c" stroke-width="1.6"/><text x="540.0" y="1480" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">huyGhi(VERSION_CONFLICT hoặc lỗi)</text><polyline points="373,1524 87,1524" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="97,1519 87,1524 97,1529" fill="none" stroke="#b91c1c" stroke-width="1.6"/><text x="230.0" y="1514" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">giuNoiDungVaDeNghiTaiLai()</text><polyline points="16,1546 1444,1546" fill="none" stroke="#b45309" stroke-width="1.6" stroke-dasharray="6 4"/><text x="28" y="1568" font-size="12" fill="#000000" text-anchor="start" font-weight="700">[Ghi thành công] · TC-11, TC-14</text><polyline points="693,1606 387,1606" fill="none" stroke="#15803d" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="397,1601 387,1606 397,1611" fill="none" stroke="#15803d" stroke-width="1.6"/><text x="540.0" y="1596" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">ketQua(maNhap, phienBanMoi, canhBao)</text><polyline points="373,1640 87,1640" fill="none" stroke="#15803d" stroke-width="1.6" stroke-dasharray="6 4"/><polyline points="97,1635 87,1640 97,1645" fill="none" stroke="#15803d" stroke-width="1.6"/><text x="230.0" y="1630" font-size="12" fill="#000000" text-anchor="middle" font-weight="400">xacNhanDaLuuNhap()</text><polyline points="707,1674 745,1674 745,1712 707,1712" fill="none" stroke="#0369a1" stroke-width="1.6"/><polygon points="717,1707 707,1712 717,1717" fill="#0369a1"/><text x="756" y="1689.0" font-size="12" fill="#000000" text-anchor="start" font-weight="400">Chỉ ghi dữ liệu nháp. Không sửa view đang</text><text x="756" y="1705.0" font-size="12" fill="#000000" text-anchor="start" font-weight="400">dùng, không tự công bố (TC-11)</text></svg>
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" font-family="Arial, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1700" height="3273" viewBox="0 0 1700 3273" role="img">
+  <title id="title">STD-MF-02 | LƯU BẢN NHÁP KÈM MÔ TẢ TÁC ĐỘNG</title>
+  <desc id="desc">NIC-11: thiết kế đề xuất, các ca kiểm thử chưa chạy. Nét liền: lời gọi; nét đứt: phản hồi. break kết thúc phần còn lại nếu điều kiện đúng.</desc>
+  <rect width="1700" height="3273" fill="white" />
+  <path d="M 100 135 L 100 3248" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5" />
+  <path d="M 445 135 L 445 3248" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5" />
+  <path d="M 850 135 L 850 3248" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5" />
+  <path d="M 1255 135 L 1255 3248" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5" />
+  <path d="M 1580 135 L 1580 3248" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5" />
+  <rect x="15.0" y="45" width="170" height="80" fill="#dbeafe" stroke="#475569" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="100.0" y="79" fill="#000">
+    <tspan x="100.0" dy="0">«actor»</tspan>
+    <tspan x="100.0" dy="21">Người thiết kế</tspan>
+  </text>
+  <rect x="305.0" y="45" width="280" height="80" fill="#e0f2fe" stroke="#475569" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="445.0" y="79" fill="#000">
+    <tspan x="445.0" dy="0">«boundary»</tspan>
+    <tspan x="445.0" dy="21">:LuuNhapUI (UI-04)</tspan>
+  </text>
+  <rect x="710.0" y="45" width="280" height="80" fill="#fef3c7" stroke="#475569" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="850.0" y="79" fill="#000">
+    <tspan x="850.0" dy="0">«entity»</tspan>
+    <tspan x="850.0" dy="21">:LayoutDraft</tspan>
+  </text>
+  <rect x="1115.0" y="45" width="280" height="80" fill="#dcfce7" stroke="#475569" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="1255.0" y="79" fill="#000">
+    <tspan x="1255.0" dy="0">«framework»</tspan>
+    <tspan x="1255.0" dy="21">:OdooORM</tspan>
+  </text>
+  <rect x="1470.0" y="45" width="220" height="80" fill="#e2e8f0" stroke="#475569" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="1580.0" y="79" fill="#000">
+    <tspan x="1580.0" dy="0">«database»</tspan>
+    <tspan x="1580.0" dy="21">:PostgreSQL</tspan>
+  </text>
+  <text font-size="20" font-weight="700" text-anchor="middle" x="850.0" y="187" fill="#000">
+    <tspan x="850.0" dy="0">STD-MF-02 | LƯU BẢN NHÁP KÈM MÔ TẢ TÁC ĐỘNG</tspan>
+  </text>
+  <rect x="438" y="240" width="14" height="2988" fill="#fff7ed" stroke="#c2410c" />
+  <rect x="843" y="400" width="14" height="2828" fill="#fff7ed" stroke="#c2410c" />
+  <rect x="25" y="220" width="1650" height="48" fill="#f8fafc" stroke="#94a3b8" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="850.0" y="245" fill="#000">
+    <tspan x="850.0" dy="0">Thiết kế đề xuất, chưa triển khai. UI-04 lấy cấu hình gốc từ UI-02, không lấy phản hồi R2. Tạo mới: chưa có draft_id/version; cập nhật: phải gửi draft_id và version đã đọc (TC-14).</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="272.5" y="305" fill="#000">
+    <tspan x="272.5" dy="0">Nhập impact, bấm Lưu nháp</tspan>
+  </text>
+  <path d="M 107 319 L 438 319" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="429,314 438,319 429,324" fill="#1e293b" stroke="#1e293b" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="365" fill="#000">
+    <tspan x="647.5" dy="0">save_draft(draft_id?, cấu hình gốc, impact, version?,</tspan>
+    <tspan x="647.5" dy="21">base_revision, request_key)</tspan>
+  </text>
+  <path d="M 452 400 L 843 400" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="834,395 843,400 834,405" fill="#1e293b" stroke="#1e293b" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="446" fill="#000">
+    <tspan x="1052.5" dy="0">Kiểm tra quyền người gọi, công ty, view và nháp nếu</tspan>
+    <tspan x="1052.5" dy="21">có</tspan>
+  </text>
+  <path d="M 857 481 L 1248 481" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="1239,476 1248,481 1239,486" fill="#1e293b" stroke="#1e293b" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="527" fill="#000">
+    <tspan x="1417.5" dy="0">Đọc quyền/phạm vi qua ORM</tspan>
+  </text>
+  <path d="M 1262 541 L 1573 541" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="1564,536 1573,541 1564,546" fill="#1e293b" stroke="#1e293b" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="587" fill="#000">
+    <tspan x="1417.5" dy="0">Phạm vi truy cập thực tế</tspan>
+  </text>
+  <path d="M 1573 601 L 1262 601" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="1271,596 1262,601 1271,606" fill="none" stroke="#475569" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="647" fill="#000">
+    <tspan x="1052.5" dy="0">Cho phép hoặc từ chối</tspan>
+  </text>
+  <path d="M 1248 661 L 857 661" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="866,656 857,661 866,666" fill="none" stroke="#475569" />
+  <rect x="20" y="690" width="1655" height="112" fill="none" stroke="#b45309" />
+  <rect x="20" y="690" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="710" fill="#000">
+    <tspan x="59.0" dy="0">break</tspan>
+  </text>
+  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="712" fill="#000">
+    <tspan x="885.5" dy="0">[S-01: Thiếu quyền hoặc ngoài công ty/phạm vi] · TC-02</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="755" fill="#000">
+    <tspan x="647.5" dy="0">ACCESS_DENIED; không đọc/ghi nháp ngoài quyền</tspan>
+  </text>
+  <path d="M 843 769 L 452 769" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="461,764 452,769 461,774" fill="none" stroke="#b91c1c" />
+  <rect x="20" y="822" width="1655" height="112" fill="none" stroke="#b45309" />
+  <rect x="20" y="822" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="842" fill="#000">
+    <tspan x="59.0" dy="0">break</tspan>
+  </text>
+  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="844" fill="#000">
+    <tspan x="885.5" dy="0">[S-02: impact rỗng hoặc thiếu request_key] · TC-13</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="887" fill="#000">
+    <tspan x="647.5" dy="0">Báo dữ liệu cần bổ sung; không ghi</tspan>
+  </text>
+  <path d="M 843 901 L 452 901" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="461,896 452,901 461,906" fill="none" stroke="#b91c1c" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="971" fill="#000">
+    <tspan x="1052.5" dy="0">Tra lịch sử theo owner_id, company_id, request_key</tspan>
+  </text>
+  <path d="M 857 985 L 1248 985" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="1239,980 1248,985 1239,990" fill="#1e293b" stroke="#1e293b" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="1031" fill="#000">
+    <tspan x="1417.5" dy="0">Đọc yêu cầu và nội dung chuẩn hóa</tspan>
+  </text>
+  <path d="M 1262 1045 L 1573 1045" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="1564,1040 1573,1045 1564,1050" fill="#1e293b" stroke="#1e293b" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="1091" fill="#000">
+    <tspan x="1417.5" dy="0">Không có hoặc kết quả cũ</tspan>
+  </text>
+  <path d="M 1573 1105 L 1262 1105" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="1271,1100 1262,1105 1271,1110" fill="none" stroke="#475569" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="1151" fill="#000">
+    <tspan x="1052.5" dy="0">Lịch sử yêu cầu nếu có</tspan>
+  </text>
+  <path d="M 1248 1165 L 857 1165" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="866,1160 857,1165 866,1170" fill="none" stroke="#475569" />
+  <rect x="20" y="1194" width="1655" height="319" fill="none" stroke="#b45309" />
+  <rect x="20" y="1194" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="1214" fill="#000">
+    <tspan x="59.0" dy="0">break</tspan>
+  </text>
+  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="1216" fill="#000">
+    <tspan x="885.5" dy="0">[Khóa đã xử lý; tra trước khi xét phiên bản của lần ghi mới] · TC-16</tspan>
+  </text>
+  <rect x="20" y="1242" width="1655" height="247" fill="none" stroke="#b45309" />
+  <rect x="20" y="1242" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="1262" fill="#000">
+    <tspan x="59.0" dy="0">alt</tspan>
+  </text>
+  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="1264" fill="#000">
+    <tspan x="885.5" dy="0">[S-03: Cùng khóa, cùng nội dung chuẩn hóa] · TC-16a/b</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="1307" fill="#000">
+    <tspan x="647.5" dy="0">Trả kết quả cũ; không tăng version, không ghi lại</tspan>
+  </text>
+  <path d="M 843 1321 L 452 1321" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="461,1316 452,1321 461,1326" fill="none" stroke="#475569" />
+  <path d="M 20 1350 L 1675 1350" fill="none" stroke="#b45309" stroke-width="1.5" stroke-dasharray="7 5" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="847.5" y="1375" fill="#000">
+    <tspan x="847.5" dy="0">[S-04: Cùng khóa, khác nội dung] · TC-16c</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="1421" fill="#000">
+    <tspan x="647.5" dy="0">KEY_CONFLICT; giữ nội dung, dùng khóa mới cho</tspan>
+    <tspan x="647.5" dy="21">thao tác mới</tspan>
+  </text>
+  <path d="M 843 1456 L 452 1456" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="461,1451 452,1456 461,1461" fill="none" stroke="#b91c1c" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1078.5" y="1550" fill="#000">
+    <tspan x="1078.5" dy="0">validate(): trường tồn tại/cùng model, widget/toán</tspan>
+    <tspan x="1078.5" dy="21">tử allowlist, điều kiện đúng kiểu; không nhận mã</tspan>
+    <tspan x="1078.5" dy="21">tùy ý</tspan>
+  </text>
+  <path d="M 857 1606 L 893 1606 L 893 1636 L 857 1636" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="866,1631 857,1636 866,1641" fill="#1e293b" stroke="#1e293b" />
+  <rect x="20" y="1654" width="1655" height="133" fill="none" stroke="#b45309" />
+  <rect x="20" y="1654" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="1674" fill="#000">
+    <tspan x="59.0" dy="0">break</tspan>
+  </text>
+  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="1676" fill="#000">
+    <tspan x="885.5" dy="0">[S-05: Cấu hình sai, gồm trường đã xóa hoặc giá trị sai kiểu] · TC-04, TC-06, TC-07</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="1719" fill="#000">
+    <tspan x="647.5" dy="0">INVALID_LAYOUT; không ghi, chỉ vị trí được phép</tspan>
+    <tspan x="647.5" dy="21">sửa</tspan>
+  </text>
+  <path d="M 843 1754 L 452 1754" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="461,1749 452,1754 461,1759" fill="none" stroke="#b91c1c" />
+  <rect x="20" y="1807" width="1655" height="152" fill="none" stroke="#b45309" />
+  <rect x="20" y="1807" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="59.0" y="1827" fill="#000">
+    <tspan x="59.0" dy="0">opt</tspan>
+  </text>
+  <text font-size="15" font-weight="700" text-anchor="middle" x="885.5" y="1829" fill="#000">
+    <tspan x="885.5" dy="0">[S-06: Trường bắt buộc bị ẩn và chưa có giá trị] · TC-12</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1078.5" y="1872" fill="#000">
+    <tspan x="1078.5" dy="0">Gắn BLOCK_APPROVAL. Đề xuất vẫn lưu Draft</tspan>
+    <tspan x="1078.5" dy="21">để sửa; chờ chốt G0-5.</tspan>
+  </text>
+  <path d="M 857 1907 L 893 1907 L 893 1937 L 857 1937" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="866,1932 857,1937 866,1942" fill="#1e293b" stroke="#1e293b" />
+  <rect x="25" y="1979" width="1650" height="48" fill="#f8fafc" stroke="#94a3b8" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="850.0" y="2004" fill="#000">
+    <tspan x="850.0" dy="0">G0-5 đang chờ chốt cơ chế khóa/lịch sử, chuẩn hóa nội dung và hiệu lực preview. Hợp đồng bắt buộc: kiểm tra khóa + phiên bản và ghi phải nguyên tử; chỉ tra trước rồi tạo chưa đủ. Không tự commit giữa các bước.</tspan>
+  </text>
+  <rect x="815" y="2047" width="860" height="931" fill="none" stroke="#b45309" />
+  <rect x="815" y="2047" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="854.0" y="2067" fill="#000">
+    <tspan x="854.0" dy="0">critical</tspan>
+  </text>
+  <text font-size="15" font-weight="700" text-anchor="middle" x="1283.0" y="2069" fill="#000">
+    <tspan x="1283.0" dy="0">[Một giao dịch ORM: dữ liệu nháp cùng thành công hoặc cùng hủy]</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="2112" fill="#000">
+    <tspan x="1052.5" dy="0">Lưu nguyên tử với draft_id, version, base_revision,</tspan>
+    <tspan x="1052.5" dy="21">request_key và cấu hình gốc</tspan>
+  </text>
+  <path d="M 857 2147 L 1248 2147" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="1239,2142 1248,2147 1239,2152" fill="#1e293b" stroke="#1e293b" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="2193" fill="#000">
+    <tspan x="1417.5" dy="0">Kiểm tra lại khóa + hai phiên bản; ghi Draft,</tspan>
+    <tspan x="1417.5" dy="21">Items, Rules và lịch sử nếu hợp lệ</tspan>
+  </text>
+  <path d="M 1262 2228 L 1573 2228" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="1564,2223 1573,2228 1564,2233" fill="#1e293b" stroke="#1e293b" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="2274" fill="#000">
+    <tspan x="1417.5" dy="0">Kết quả kiểm tra/ghi hoặc lỗi</tspan>
+  </text>
+  <path d="M 1573 2288 L 1262 2288" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="1271,2283 1262,2288 1271,2293" fill="none" stroke="#475569" />
+  <rect x="815" y="2317" width="860" height="637" fill="none" stroke="#b45309" />
+  <rect x="815" y="2317" width="78" height="30" fill="#fffbeb" stroke="#b45309" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="854.0" y="2337" fill="#000">
+    <tspan x="854.0" dy="0">alt</tspan>
+  </text>
+  <text font-size="15" font-weight="700" text-anchor="middle" x="1283.0" y="2339" fill="#000">
+    <tspan x="1283.0" dy="0">[S-07: Khóa vừa được yêu cầu khác xử lý] · TC-16d</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="2382" fill="#000">
+    <tspan x="1052.5" dy="0">Cùng nội dung: kết quả cũ; khác: KEY_CONFLICT.</tspan>
+    <tspan x="1052.5" dy="21">Không ghi thêm hiệu ứng.</tspan>
+  </text>
+  <path d="M 1248 2417 L 857 2417" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="866,2412 857,2417 866,2422" fill="none" stroke="#475569" />
+  <path d="M 815 2446 L 1675 2446" fill="none" stroke="#b45309" stroke-width="1.5" stroke-dasharray="7 5" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="1245.0" y="2471" fill="#000">
+    <tspan x="1245.0" dy="0">[S-08: Khóa mới; version nháp hoặc base_revision đã đổi] · TC-15</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="2517" fill="#000">
+    <tspan x="1052.5" dy="0">VERSION_CONFLICT; không ghi đè bản mới</tspan>
+  </text>
+  <path d="M 1248 2531 L 857 2531" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="866,2526 857,2531 866,2536" fill="none" stroke="#b91c1c" />
+  <path d="M 815 2560 L 1675 2560" fill="none" stroke="#b45309" stroke-width="1.5" stroke-dasharray="7 5" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="1245.0" y="2585" fill="#000">
+    <tspan x="1245.0" dy="0">[S-09: Khóa mới, phiên bản đúng; lỗi khi ghi nháp/mục/điều kiện/lịch sử] · TC-17</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="2631" fill="#000">
+    <tspan x="1417.5" dy="0">Hủy toàn bộ giao dịch, cả tăng version và</tspan>
+    <tspan x="1417.5" dy="21">lịch sử</tspan>
+  </text>
+  <path d="M 1262 2666 L 1573 2666" fill="none" stroke="#1e293b" stroke-width="1.5" />
+  <polyline stroke-width="1.5" points="1564,2661 1573,2666 1564,2671" fill="#1e293b" stroke="#1e293b" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1417.5" y="2712" fill="#000">
+    <tspan x="1417.5" dy="0">Trạng thái trước lần lưu</tspan>
+  </text>
+  <path d="M 1573 2726 L 1262 2726" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="1271,2721 1262,2726 1271,2731" fill="none" stroke="#475569" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="2772" fill="#000">
+    <tspan x="1052.5" dy="0">Lỗi lưu; không còn dữ liệu ghi dở</tspan>
+  </text>
+  <path d="M 1248 2786 L 857 2786" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="866,2781 857,2786 866,2791" fill="none" stroke="#b91c1c" />
+  <path d="M 815 2815 L 1675 2815" fill="none" stroke="#b45309" stroke-width="1.5" stroke-dasharray="7 5" />
+  <text font-size="15" font-weight="700" text-anchor="middle" x="1245.0" y="2840" fill="#000">
+    <tspan x="1245.0" dy="0">[S-10: Ghi đầy đủ thành công] · TC-11, TC-14</tspan>
+  </text>
+  <text font-size="15" font-weight="400" text-anchor="middle" x="1052.5" y="2886" fill="#000">
+    <tspan x="1052.5" dy="0">Mã nháp, version mới và cảnh báo; giao dịch do Odoo</tspan>
+    <tspan x="1052.5" dy="21">quản lý</tspan>
+  </text>
+  <path d="M 1248 2921 L 857 2921" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="866,2916 857,2921 866,2926" fill="none" stroke="#475569" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="647.5" y="3015" fill="#000">
+    <tspan x="647.5" dy="0">Trả kết quả đã hoàn tất hoặc lỗi theo nhánh trên</tspan>
+  </text>
+  <path d="M 843 3029 L 452 3029" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="461,3024 452,3029 461,3034" fill="none" stroke="#475569" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="272.5" y="3075" fill="#000">
+    <tspan x="272.5" dy="0">Thành công: xác nhận. Lỗi: giữ nội dung, đối</tspan>
+    <tspan x="272.5" dy="21">chiếu/tải lại khi xung đột.</tspan>
+  </text>
+  <path d="M 438 3110 L 107 3110" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+  <polyline stroke-width="1.5" points="116,3105 107,3110 116,3115" fill="none" stroke="#475569" />
+  <rect x="25" y="3139" width="1650" height="69" fill="#f8fafc" stroke="#94a3b8" />
+  <text font-size="15" font-weight="400" text-anchor="middle" x="850.0" y="3164" fill="#000">
+    <tspan x="850.0" dy="0">Chỉ lưu cấu hình nháp, impact và lịch sử; không lưu giá trị mẫu M1/M2, không dùng phản hồi R2 thay cấu hình gốc, không sửa res.partner/ir.ui.view và không tự công bố (STD-MF-04). TC-15: hai phiên đọc v3 thì chỉ một phiên ghi v4; phiên sau</tspan>
+    <tspan x="850.0" dy="21">nhận xung đột. Mọi TC chưa chạy.</tspan>
+  </text>
+</svg>
