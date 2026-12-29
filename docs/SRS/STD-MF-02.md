@@ -2,11 +2,11 @@
 
 **Phụ trách rà soát:** Tuấn (NIC-8) · **Nguồn:** `Studio/REQUIREMENTS.md` (`STD-FR-02`, `STD-RQ-CORE-02`, `STD-AC-02`) · **Nền tảng:** Odoo 19.0 Community.
 
-> Ghi chú: Tài liệu này dùng để nhóm rà soát thiết kế cho luồng `STD-MF-02`. Các mục `G0-1`–`G0-6` trong [Fit-Gap](Fit-Gap.md) đang chờ chốt và 18 ca kiểm thử trong [ma trận kiểm thử](../testing/README.md) chưa chạy do chưa cài add-on `erp_studio_student`.
+> Ghi chú: Tài liệu này dùng để nhóm rà soát thiết kế cho luồng `STD-MF-02`. G0-1 đã xác nhận phạm vi 5 luồng nghiệp vụ và 2 luồng AI. Các mục `G0-2`–`G0-6` trong [Fit-Gap](Fit-Gap.md) còn nội dung chờ xác nhận hoặc kiểm tra và 18 ca kiểm thử trong [ma trận kiểm thử](../testing/README.md) chưa chạy do chưa cài add-on `erp_studio_student`.
 
 ## 1. Mục đích và ranh giới
 
-Là **Người thiết kế**, tôi muốn sắp xếp lại trường trên biểu mẫu có sẵn, đặt điều kiện ẩn/hiện, xem thử theo từng vai trò rồi lưu bản nháp để kiểm tra bố cục và quyền xem trước khi đưa đi duyệt.
+**Người thiết kế** cần sắp xếp lại trường trên biểu mẫu có sẵn, đặt điều kiện ẩn/hiện, xem thử theo từng vai trò rồi lưu bản nháp để kiểm tra bố cục và quyền xem trước khi đưa đi duyệt.
 
 - **Tác nhân:** Chỉ có một tác nhân là **Người thiết kế** (đã đăng nhập và có quyền cấu hình biểu mẫu được chọn).
 - **Vai trò mẫu và bản ghi mẫu:** Là dữ liệu người thiết kế chọn trong lúc xem trước (`UC-04`), không phải tác nhân riêng.
@@ -16,7 +16,7 @@ Là **Người thiết kế**, tôi muốn sắp xếp lại trường trên bi�
 
 ## 2. Ví dụ dùng chung của nhóm
 
-Cả nhóm thống nhất dùng biểu mẫu Liên hệ (`res.partner`, Form View `base.view_partner_form`) với 4 trường: `name`, `phone`, `email` (kiểu `char`) và `is_company` (kiểu `boolean`). Quy tắc minh họa là chỉ hiện **Điện thoại** khi `is_company = true`.
+Ví dụ kỹ thuật đang đề xuất dùng biểu mẫu Liên hệ (`res.partner`, Form View `base.view_partner_form`) với 4 trường: `name`, `phone`, `email` (kiểu `char`) và `is_company` (kiểu `boolean`). Quy tắc minh họa là chỉ hiện **Điện thoại** khi `is_company = true`.
 
 - **Mẫu M1 (Công ty Mẫu):** `is_company = true`, Điện thoại `000 000 0000`, Email `demo@example.invalid`.
 - **Mẫu M2 (Cá nhân):** `is_company = false`, dùng dữ liệu giả.
@@ -26,7 +26,7 @@ Cả nhóm thống nhất dùng biểu mẫu Liên hệ (`res.partner`, Form Vie
 | **R1** · Được xem Email | Tên, Điện thoại, Email | Tên, Email |
 | **R2** · Bị giới hạn Email | Tên, Điện thoại | Tên |
 
-`R1`, `R2` và `M1`, `M2` là dữ liệu minh họa để cả nhóm vẽ thống nhất, chưa cấu hình sẵn trên Odoo (chờ chốt ở `G0-2`, `G0-3`). Nếu tài khoản người thiết kế thực tế không có quyền xem Email thì chọn `R1` vẫn không thấy Email (`TC-10`). Cờ bắt buộc ở cấp model của cả 4 trường này đều là `false` nên khi thử nhánh trường bắt buộc bị ẩn sẽ dùng một trường bắt buộc giả lập riêng (`TC-12`).
+`R1`, `R2` và `M1`, `M2` đang có trong Studio Lab trên Odoo để minh họa. Add-on đồ án chưa được triển khai. Biểu mẫu và ma trận quyền chính thức còn chờ `G0-2`, `G0-3`. [Kiểm tra ngày 30/12/2026](../reports/2026-12-30-kiem-tra-Odoo.md) ghi bằng chứng của Lab. Nếu tài khoản người thiết kế thực tế không có quyền xem Email thì chọn `R1` vẫn không thấy Email (`TC-10`). Cờ bắt buộc ở cấp model của cả 4 trường này đều là `false` nên khi thử nhánh trường bắt buộc bị ẩn sẽ dùng một trường bắt buộc giả lập riêng (`TC-12`).
 
 ## 3. Tóm tắt 5 thao tác (khớp `Traceability` và `FLOW-02`)
 
@@ -55,7 +55,7 @@ Cả nhóm thống nhất dùng biểu mẫu Liên hệ (`res.partner`, Form Vie
 - **Luồng chính:**
   1. Người thiết kế kéo/chọn các trường hợp lệ vào nhóm (`group_name`), chỉnh vị trí (`position`), thứ tự bấm Tab (`tab_order`) và chọn `widget`.
   2. Máy chủ kiểm tra trường còn tồn tại, đúng model, không trùng vị trí trong nhóm, không trùng thứ tự Tab và widget nằm trong danh sách cho phép (tương thích kiểu trường).
-  3. Bố cục mới được cập nhật trên vùng làm việc của `UI-02`.
+  3. Bố cục mới được cập nhật trên vùng làm việc của `UI-02`. Theo phương án G0-5 trong từ điển dữ liệu, máy chủ suy ra `group_order` từ lần xuất hiện đầu của nhóm trong danh sách `items`. Hiển thị theo `(group_order, position)`, thứ tự nhập theo `tab_order`. Tên nhóm được chuẩn hóa trước khi so sánh. `group` trong API ánh xạ tới `group_name`, chưa hỗ trợ nhóm lồng. Kiểm thêm biến thể nhiều nhóm `TC-03b`.
 - **Ngoại lệ:** Trường đã xóa, khác model, widget ngoài danh sách hoặc trùng vị trí/thứ tự Tab thì báo đúng chỗ lỗi và không chấp nhận cấu hình sai. Nếu bố cục làm ẩn trường bắt buộc chưa có giá trị thì bật cảnh báo `BLOCK_APPROVAL`.
 - **Kết quả kiểm tra được:** Bố cục trên `UI-02` đổi đúng thứ tự và widget; cấu hình sai bị báo lỗi rõ chỗ cần sửa; form đang chạy giữ nguyên (`TC-03`, `TC-04`, `TC-12`).
 
@@ -88,18 +88,18 @@ Cả nhóm thống nhất dùng biểu mẫu Liên hệ (`res.partner`, Form Vie
   - **Duyệt và công bố:** Thuộc riêng `STD-MF-04`, không xảy ra trong `UC-05`.
 - **Luồng chính:**
   1. Người thiết kế nhập mô tả tác động (`impact`) rồi bấm lưu trên `UI-04`.
-  2. Giao diện gửi `LayoutDraft.save_draft` kèm **cấu hình gốc từ `UI-02`** (không lấy kết quả đã lọc của `R2` để ghi đè mất trường Email — `TC-14`), `base_revision`, `version` đã đọc và `request_key`.
+  2. Giao diện gửi `LayoutDraft.save_draft` kèm `view` đã xác minh và **cấu hình gốc từ `UI-02`** (không lấy kết quả đã lọc của `R2` để ghi đè mất trường Email — `TC-14`), `base_revision` và `request_key`. Tạo mới có thể bỏ mã nháp/phiên bản để máy chủ chuẩn hóa thành `draft_id=null`, expected version bằng 0. Cập nhật phải gửi mã nháp và `version` đã đọc, view phải khớp nháp.
   3. Máy chủ kiểm tra lại quyền, công ty, kiểm tra `impact` không trống và đối chiếu `request_key` (gửi lặp cùng nội dung thì trả kết quả cũ, cùng khóa nhưng khác nội dung thì báo `KEY_CONFLICT`).
   4. Máy chủ kiểm tra lại cấu hình, `base_revision` và `version`; nếu có trường bắt buộc bị ẩn chưa có giá trị thì gắn cảnh báo `BLOCK_APPROVAL`.
-  5. Trong một giao dịch duy nhất, máy chủ lưu `LayoutDraft` cùng các `LayoutItem`, `VisibilityRule` và tăng `version` (nếu lỗi giữa chừng thì hủy toàn bộ giao dịch — `TC-17`).
+  5. Trong một giao dịch duy nhất, máy chủ lưu `LayoutDraft` cùng các `LayoutItem`, `VisibilityRule`, lịch sử `SaveRequest` và tăng `version` (nếu lỗi giữa chừng thì hủy toàn bộ giao dịch — `TC-17`).
   6. Trả về mã nháp, phiên bản mới và cảnh báo (nếu có); không ghi đè `ir.ui.view` đang sử dụng.
-- **Ngoại lệ:** Thiếu `impact` hoặc `request_key` thì không ghi và báo nội dung cần điền (`TC-13`). Nếu bản nền đổi hoặc có người khác vừa lưu phiên bản mới hơn thì báo xung đột, không ghi đè (`TC-15`).
+- **Ngoại lệ:** Thiếu `impact`, `request_key` hoặc phiên bản khi cập nhật thì không ghi và báo nội dung cần điền (`TC-13`). Nếu bản nền đổi hoặc có người khác vừa lưu phiên bản mới hơn thì báo xung đột, không ghi đè (`TC-15`).
 - **Kết quả kiểm tra được:** Lưu xong nhận được mã nháp và `version` mới, giữ đủ cấu hình gốc (không lưu giá trị mẫu `M1`/`M2`), form đang chạy giữ nguyên; gửi lại yêu cầu mạng không tạo trùng bản nháp (`TC-11`–`TC-17`).
 
 ## 5. Hai tình huống cần chú ý và các mục chờ chốt G0
 
 - **Trường bị giới hạn quyền (`STD-AC-02`):** Điều kiện ẩn/hiện chỉ là hiển thị trên giao diện, không thay thế phân quyền. Máy chủ phải lọc dữ liệu cấm trước khi trả về, không dùng `sudo()`, không để vai trò mẫu mở rộng quyền thật của người gọi, và không để điều kiện hiển thị làm lộ gián tiếp giá trị bị ẩn (`TC-09`, `TC-10`, `TC-18`).
-- **Trường bắt buộc bị ẩn nhưng chưa có giá trị:** Nếu cho công bố thì người dùng cuối sẽ không thấy ô để nhập mà hệ thống vẫn bắt buộc lưu, gây kẹt thao tác. Vì vậy hệ thống phải báo rõ tên trường và gắn `BLOCK_APPROVAL` để chặn duyệt ở `STD-MF-04`. Phương án vẫn cho lưu `Draft` để sửa tiếp (theo `API-Contract` và `TC-12`) đang chờ chốt ở `G0-5`.
-- **Các mục cần chốt với nhóm trước khi code:** Toàn bộ 6 hạng mục `G0-1` đến `G0-6` được quản lý chung tại [Fit-Gap.md](Fit-Gap.md), gồm: phạm vi nghiệm thu (`G0-1`), xác minh 4 trường và view kế thừa của `res.partner` (`G0-2`), ma trận quyền `R1`/`R2` và dữ liệu `M1`/`M2` (`G0-3`), danh sách widget và toán tử DSL (`G0-4`), cấu trúc nhóm/quy tắc lưu nháp kèm `BLOCK_APPROVAL`/lịch sử `request_key`/cách đối chiếu hiệu lực xem trước (`G0-5`), và đường dẫn thư mục add-on trong Docker (`G0-6`).
+- **Trường bắt buộc bị ẩn nhưng chưa có giá trị:** Nếu cho công bố thì người dùng cuối sẽ không thấy ô để nhập mà hệ thống vẫn bắt buộc lưu, gây kẹt thao tác. Vì vậy hệ thống phải gắn `BLOCK_APPROVAL` để chặn duyệt ở `STD-MF-04`. Cảnh báo chỉ mô tả trường khi người nhận được phép đọc tên trường đó. Phương án vẫn cho lưu `Draft` để sửa tiếp (theo `API-Contract` và `TC-12`) đang chờ chốt ở `G0-5`. Nguồn giá trị hoặc bằng chứng preview còn hiệu lực phải được máy chủ xác minh để phân biệt mẫu đang trống với mẫu đã có giá trị hợp lệ. Không tin cờ hợp lệ do UI gửi hoặc lưu giá trị mẫu vào nháp. Kiểm riêng `TC-12a` và `TC-12b`.
+- **Các quyết định trước khi code** được quản lý tại [Fit-Gap.md](Fit-Gap.md). Phạm vi nghiệm thu (`G0-1`) đã được xác nhận. Các phần còn mở gồm xác minh 4 trường và view kế thừa của `res.partner` (`G0-2`), ma trận quyền `R1`/`R2` và dữ liệu `M1`/`M2` (`G0-3`), danh sách widget và toán tử DSL (`G0-4`), cấu trúc nhóm/quy tắc lưu nháp kèm `BLOCK_APPROVAL`/lịch sử `request_key`/cách đối chiếu hiệu lực xem trước (`G0-5`), và đường dẫn thư mục add-on trong Docker (`G0-6`).
 
 **Tài liệu đối chiếu:** [Fit-Gap](Fit-Gap.md) · [Traceability](Traceability.md) · [FLOW-02](diagrams/FLOW-02.svg) · [ACT-02](diagrams/ACT-02.svg) · [Data Dictionary](../SWD/Data-Dictionary.md) · [API Contract](../SWD/API-Contract.md) · [SEQ-Preview](../SWD/diagrams/SEQ-Preview.svg) · [SEQ-Save](../SWD/diagrams/SEQ-Save.svg) · [Ma trận kiểm thử](../testing/README.md).

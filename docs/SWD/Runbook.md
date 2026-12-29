@@ -4,6 +4,8 @@ Mở Docker Desktop và đợi Docker Engine sẵn sàng. Trong File Explorer, m
 
 Ngày 27/12/2026, nhóm đã kiểm tra Odoo **19.0-20261215** và PostgreSQL **15** trên máy của Thái. Đây là kết quả kiểm tra môi trường nền. Chức năng STD-MF-02 cần được kiểm tra riêng khi có mã nguồn.
 
+Ngày 30/12/2026 đã kiểm tra lại môi trường hiện hữu, xác nhận Odoo 19.0-20261215 và PostgreSQL 15.20 đang chạy. Studio Lab đã cài và bài kiểm chỉ đọc đạt 8 tổ hợp cùng một trường hợp từ chối. Xem [phiếu kiểm tra](../reports/2026-12-30-kiem-tra-Odoo.md) để phân biệt kết quả Lab với add-on đồ án chưa triển khai.
+
 ## 1. Kiểm tra trước khi chạy
 
 ```powershell

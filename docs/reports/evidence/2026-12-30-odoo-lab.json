@@ -1,0 +1,43 @@
+{
+  "checked_on": "2026-12-30",
+  "timezone": "Asia/Saigon",
+  "scope": "Studio Lab only",
+  "official_project_test_cases": "not run",
+  "postgresql_version": "15.20 (Debian 15.20-1.pgdg13+1)",
+  "odoo_version": "19.0-20261215",
+  "modules": [
+    {
+      "name": "web_studio",
+      "state": "uninstallable",
+      "installed_version": "19.0.1.0"
+    },
+    {
+      "name": "lab_studio_mf02",
+      "state": "installed",
+      "installed_version": "19.0.1.0.0"
+    },
+    {
+      "name": "contacts",
+      "state": "installed",
+      "installed_version": "19.0.1.0"
+    },
+    {
+      "name": "base",
+      "state": "installed",
+      "installed_version": "19.0.1.3"
+    },
+    {
+      "name": "web",
+      "state": "installed",
+      "installed_version": "19.0.1.0"
+    }
+  ],
+  "sample_counts": {
+    "M1": 1,
+    "M2": 1
+  },
+  "project_models": [],
+  "preview_combinations_passed": 8,
+  "access_denial_cases_passed": 1,
+  "read_only": true
+}

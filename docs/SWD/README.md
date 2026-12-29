@@ -1,6 +1,6 @@
 # Thiết kế phần mềm cho STD-MF-02
 
-**Rà soát ngày 29/12/2026 · Thái · NIC-12.** Kiến trúc dưới đây mô tả add-on đồ án dự kiến `erp_studio_student`. Tên package thể hiện trách nhiệm thiết kế, chưa phải toàn bộ thư mục hoặc API đã được triển khai.
+**Rà soát sau gộp ngày 30/12/2026 · Thái · NIC-12.** Kiến trúc dưới đây mô tả add-on đồ án dự kiến `erp_studio_student`. Tên package thể hiện trách nhiệm thiết kế, chưa phải toàn bộ thư mục hoặc API đã được triển khai.
 
 ## Ranh giới xử lý
 
@@ -19,7 +19,7 @@ Mũi tên nét đứt đi từ gói sử dụng đến gói được sử dụng
 | Giao diện · `views/static` | UI-01 chọn form. UI-02 giữ cấu hình đang sửa. UI-03 nhận kết quả đã lọc. UI-04 gửi cấu hình gốc và tác động để lưu. | Xóa kết quả cũ khi đổi vai trò/mẫu và bỏ phản hồi đến muộn. Không dùng phản hồi đã lọc của R2 thay cấu hình gốc để lưu. |
 | Điểm gọi nghiệp vụ · model methods | Nhóm các điểm gọi `get_form_schema`, `PreviewService.preview` và `LayoutDraft.save_draft` theo hợp đồng dự kiến. Điều phối sang xử lý bố cục hoặc dữ liệu nháp. | Đây là nhóm trách nhiệm logic, không yêu cầu tạo controller, server hoặc lớp trung gian mới. Mỗi phương thức công khai phải xác minh người gọi và công ty. |
 | Xử lý bố cục và xem trước · `services` | `get_form_schema` đọc schema. `validate` đối chiếu trường, kiểu, widget và điều kiện. `preview` dựng kết quả cho mẫu được phép. | Xem trước chỉ đọc. Không tự tạo nháp. Không nhận mã tùy ý hoặc bản ghi ngoài danh sách được cấp. |
-| Dữ liệu nháp · `models` | `LayoutDraft.save_draft` gọi kiểm tra cấu hình, quyền và phiên bản rồi ghi nháp, các mục, điều kiện cùng mô tả tác động qua ORM. | Ghi nguyên tử. Cơ chế lưu lịch sử khóa yêu cầu còn chờ G0-5. Giữ nguyên dữ liệu nghiệp vụ và view đang dùng. |
+| Dữ liệu nháp · `models` | `LayoutDraft.save_draft` gọi kiểm tra cấu hình, quyền và phiên bản rồi ghi nháp, các mục, điều kiện, mô tả tác động và lịch sử SaveRequest qua ORM theo phương án NIC-10/NIC-11. | Ghi nguyên tử. Đã có thiết kế SaveRequest, cơ chế thực thi và xác nhận chính sách còn chờ G0-5. Giữ nguyên dữ liệu nghiệp vụ và view đang dùng. |
 | Phân quyền · `security` | Nhóm, ACL, record rules và các kiểm tra quyền tại điểm đọc/ghi. Lấy người gọi và công ty từ phiên máy chủ. | Vai trò mẫu chỉ giới hạn thêm quyền. Kiểm tra quyền cả khi gọi trực tiếp phương thức. Không dùng nâng quyền để dựng kết quả xem trước. |
 | Odoo · `base/ORM` | Đọc `ir.ui.view`, `ir.model`, `ir.model.fields`, quyền hiện tại và hai liên hệ giả. Lưu các model nháp của add-on. | Chỉ đọc dữ liệu native trong MF-02. Không sửa `ir.ui.view` hoặc `res.partner` khi xem trước/lưu nháp. |
 | Odoo · `web` | Cung cấp khung giao diện và lời gọi đến model phía máy chủ. | Ẩn nút chỉ hỗ trợ giao diện. Quyền thực tế vẫn được kiểm tra tại máy chủ. |
@@ -34,7 +34,7 @@ Ba package con trong phần xử lý bố cục có trách nhiệm riêng.
 | Kiểm tra cấu hình | Cấu hình gốc cùng danh sách cho phép → lỗi trường/kiểu/widget/toán tử hoặc cấu hình hợp lệ. | STD-RQ-CORE-02, TC-03 đến TC-07 |
 | Xem trước | Cấu hình hợp lệ, mã vai trò, mã mẫu và quyền thật → kết quả đã lọc và cảnh báo theo quyền. | STD-AC-02, TC-08 đến TC-12, TC-18 |
 
-Gói dữ liệu nháp sử dụng lại phần kiểm tra cấu hình và kiểm tra quyền trước khi ghi. Chức năng xem trước không phụ thuộc thao tác ghi nháp. Các mũi tên đi tới ORM lần lượt phục vụ đọc dữ liệu nền, kiểm tra quyền và ghi dữ liệu custom. Lịch sử yêu cầu lưu vẫn là thiết kế đề xuất cần Trung và Thịnh thống nhất ở G0-5.
+Gói dữ liệu nháp sử dụng lại phần kiểm tra cấu hình và kiểm tra quyền trước khi ghi. Chức năng xem trước không phụ thuộc thao tác ghi nháp. Các mũi tên đi tới ORM lần lượt phục vụ đọc dữ liệu nền, kiểm tra quyền và ghi dữ liệu custom. Class, ERD và Sequence đã có phương án lịch sử SaveRequest. Nhóm tiếp tục xác nhận cơ chế giao dịch, revision nền và căn cứ cảnh báo S-06 ở G0-5 trước khi viết thao tác ghi.
 
 Trong gói xử lý bố cục, phần xem trước phụ thuộc phần kiểm tra cấu hình. Phần kiểm tra cấu hình dựa vào schema và danh mục được phép đã đọc từ form. Các quan hệ này cũng được thể hiện bằng mũi tên giữa ba package con.
 
@@ -70,7 +70,7 @@ Máy chủ lọc trường theo cả quyền người gọi lẫn vai trò mẫu
 | Giao diện tĩnh UI-01 đến UI-04 và dữ liệu có cấu trúc | Có thể chuẩn bị theo hợp đồng dự kiến. Danh sách trường/widget/toán tử vẫn phải lấy từ cấu hình đã được chốt. |
 | Kiểm tra cấu hình và đọc schema | Có thể viết kiểm tra kiểu và giao diện hàm. Chỉ nối với form thực sau khi kiểm tra model/view và quyền trên môi trường thử. |
 | Xem trước theo quyền | Dùng Studio Lab để giải thích ví dụ. Chốt G0-2 đến G0-4 và bổ sung TC-18 trước khi tích hợp logic chính thức. |
-| Lưu nháp, xử lý hai lần lưu và gửi lại | Chờ G0-5. Cập nhật ERD, Class và Sequence trước khi triển khai ghi. |
+| Lưu nháp, xử lý hai lần lưu và gửi lại | Chờ xác nhận G0-5 trên phương án ERD, Class và Sequence đã tích hợp. Bổ sung cơ chế giao dịch và căn cứ S-06 trước khi triển khai ghi. |
 | Công bố, khôi phục và AI | Lập thiết kế riêng cho các luồng tương ứng, giữ đầy đủ phạm vi toàn đồ án. |
 
 Studio Lab hiện là bản thử chỉ đọc hai liên hệ giả với bố cục cố định. Chưa có bằng chứng nó đáp ứng các thao tác sắp xếp, chọn widget hoặc lưu bản nháp tùy ý của add-on đồ án. Cả 18 ca trong [ma trận kiểm thử](../testing/README.md) vẫn chưa chạy cho `erp_studio_student`.

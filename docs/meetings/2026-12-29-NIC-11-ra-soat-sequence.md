@@ -56,3 +56,7 @@ State Machine có thể hữu ích khi nhóm thiết kế vòng đời nháp/ch�
 ## Cập nhật khi đồng bộ hai PR
 
 Đã bổ sung view trong lời gọi lưu, quy đổi phiên bản tạo mới tại máy chủ và ghi rõ căn cứ S-06 còn chờ G0-5. Hai Sequence chuyển về trắng đen, các nhãn điều kiện được dời khỏi đường dọc. PDF tổng hợp tạm giữ theo main và sẽ xuất lại sau khi cả phần Class/ERD và Sequence được gộp. Các kết quả xuất PDF ở trên ghi nhận bản nộp ban đầu.
+
+## Theo dõi sau ngày lập phiếu
+
+Ngày 30/12/2026, PR #1 đến #5 đã được gộp. Các nhận xét về PR đang mở, lịch sử yêu cầu còn thiếu hoặc Docker đang dừng ở trên ghi lại thời điểm rà soát ban đầu. Xem [kết quả rà soát sau gộp](2026-12-30-ra-soat-sau-gop.md) và [kiểm tra Odoo](../reports/2026-12-30-kiem-tra-Odoo.md) để biết tình trạng hiện tại. Phiếu này được giữ làm lịch sử, không tự xác nhận các chính sách G0 còn mở.

@@ -22,3 +22,7 @@
 ## Đồng bộ sau rà soát
 
 Đã làm rõ view của yêu cầu lưu và cách máy chủ chuẩn hóa phiên bản tạo mới để hai bộ thiết kế dùng cùng cách hiểu. Căn cứ kiểm tra trường bắt buộc và hiệu lực preview tiếp tục chờ G0-5. PDF tổng hợp tạm giữ theo main để hai PR không xung đột tệp nhị phân. Bản nguồn và SVG của phần việc vẫn được cập nhật. Sau khi cả NIC-10 và NIC-11 được gộp, cần xuất lại PDF chung đủ các sơ đồ mới. Chưa chạy kiểm thử add-on.
+
+## Ghi nhận sau khi gộp ngày 30/12/2026
+
+Phần việc đã được gộp vào main. PDF chung được xuất lại từ bộ SVG đã tích hợp. [Kết quả rà soát sau gộp](../../meetings/2026-12-30-ra-soat-sau-gop.md) và [báo cáo Sprint 3](../../reports/README.md) ghi tình trạng hiện tại. Các ghi nhận PDF tạm giữ ở trên mô tả giai đoạn trước khi gộp. Các mục G0 còn mở và trạng thái chưa chạy kiểm thử add-on được giữ nguyên.

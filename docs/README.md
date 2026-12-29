@@ -32,9 +32,9 @@ Người thiết kế muốn đưa Tên lên đầu biểu mẫu liên hệ và 
 
 Mở [So-do.html](So-do.html) bằng trình duyệt để xem cả 10 sơ đồ trên máy. BFD dùng tệp nguồn `.xml`, các sơ đồ còn lại dùng `.drawio`. Sau khi sửa, xuất lại SVG cùng tên để cập nhật trình xem.
 
-> Đây là bản thiết kế ban đầu để từng người kiểm tra, chỉnh sửa và gửi duyệt. Biểu mẫu liên hệ, hai vai trò mẫu và cách lưu là đề xuất. Nhóm chưa nghiệm thu thiết kế hoặc chạy thử tính năng STD-MF-02.
+> Bộ thiết kế của năm thành viên đã được gộp qua PR #1 đến #5. Biểu mẫu chính thức, ma trận quyền và các chính sách G0 còn nội dung cần xác nhận. Studio Lab đã chạy minh họa xem trước. Add-on đồ án và 18 ca kiểm thử chính thức chưa được triển khai/chạy. Xem [báo cáo hiện tại](reports/README.md) và [kiểm tra Odoo ngày 30/12](reports/2026-12-30-kiem-tra-Odoo.md).
 
-[Bản in PDF 10 trang](reports/So-do-STD-MF-02.pdf) đã được xuất lại ngày 29/12/2026, gồm đủ các sơ đồ trong trình xem và có mục lục theo mã sơ đồ. Các nhãn luồng dùng chữ đen, không có nền che đường nối. Khi chỉnh sửa, giữ cách trình bày này và bố trí chữ cách mũi tên. Cần xuất lại SVG, PNG của BFD và PDF sau khi sửa tệp nguồn để các bản xem thống nhất.
+[Bản in PDF 10 trang](reports/So-do-STD-MF-02.pdf) đã được xuất lại ngày 30/12/2026 từ SVG sau khi gộp phần của các thành viên, gồm đủ các sơ đồ trong trình xem và có mã sơ đồ cùng số trang để tra cứu. Các nhãn luồng dùng chữ đen, không có nền che đường nối. Khi chỉnh sửa, giữ cách trình bày này và bố trí chữ cách mũi tên. Cần xuất lại SVG, PNG của BFD và PDF sau khi sửa tệp nguồn để các bản xem thống nhất. PDF giữ trang theo tỉ lệ từng sơ đồ để chữ rõ, một số trang lớn hơn A3. Khi in cần chọn thu vừa trang. Script [export_diagram_pdf.cjs](../scripts/export_diagram_pdf.cjs) tạo PDF từ SVG.
 
 ## Phân công trong Sprint 3
 
@@ -44,14 +44,14 @@ Mở [So-do.html](So-do.html) bằng trình duyệt để xem cả 10 sơ đồ 
 | Thanh | [NIC-9](https://fitngthz.atlassian.net/jira/browse/NIC-9) | [Activity](SRS/diagrams/ACT-02.svg) và [luồng màn hình](SRS/diagrams/FLOW-02.svg) | [Yêu cầu giao diện](SRS/README.md) | 29/12 |
 | Trung | [NIC-10](https://fitngthz.atlassian.net/jira/browse/NIC-10) | [Class](SWD/diagrams/CLASS-02.svg) và [ERD](SWD/diagrams/ERD-02.svg) | [Từ điển dữ liệu](SWD/Data-Dictionary.md) | 29/12 |
 | Thịnh | [NIC-11](https://fitngthz.atlassian.net/jira/browse/NIC-11) | [Sequence xem trước](SWD/diagrams/SEQ-Preview.svg) và [lưu nháp](SWD/diagrams/SEQ-Save.svg) | [Ca kiểm tra](testing/README.md) | 29/12 |
-| Thái | [NIC-12](https://fitngthz.atlassian.net/jira/browse/NIC-12) | [Ngữ cảnh](SRS/diagrams/CTX-02.svg) và [Package](SWD/diagrams/PKG-02.svg) | [Khảo sát Odoo](SRS/Fit-Gap.md), [thiết kế](SWD/README.md) và [truy vết](SRS/Traceability.md) | 30/12 |
+| Thái | [NIC-12](https://fitngthz.atlassian.net/jira/browse/NIC-12) | [Ngữ cảnh](SRS/diagrams/CTX-02.svg) và [Package](SWD/diagrams/PKG-02.svg) | [Khảo sát Odoo](SRS/Fit-Gap.md), [thiết kế](SWD/README.md) và [truy vết](SRS/Traceability.md) | 29/12 |
 
 ## Từ bản vẽ đến mã nguồn
 
-1. **Thái chia sẻ bản đầu.** Đọc [quy trình Git và GitHub](CONTRIBUTING.md) để đưa bộ tài liệu lên nhánh riêng, rà soát rồi gộp vào `main`. Thành viên đồng bộ fork sau khi tài liệu đã có trên kho gốc.
-2. **Nhóm thống nhất ví dụ.** Dùng [bảng Fit–Gap](SRS/Fit-Gap.md) để chốt biểu mẫu, quyền và giới hạn. Xem [đối chiếu báo cáo mẫu](references/README.md) để biết hình nào dùng cho phần nào của báo cáo.
-3. **Mỗi thành viên cập nhật phần được giao.** Kiểm tra tên màn hình, trường, mũi tên, cả nhánh thành công lẫn lỗi. Gửi một Pull Request theo mã Jira, ghi nội dung đã sửa và cách kiểm tra. Gắn liên kết PR vào Jira.
-4. **Nhóm rà soát trước khi code.** So sánh [hợp đồng xử lý](SWD/API-Contract.md) với Class, ERD và Sequence. Chốt [phần cần tùy biến](SWD/CUSTOMIZATION.md), [môi trường Docker](SWD/Runbook.md) và các câu hỏi còn mở. Chỉ ghi kết quả kiểm thử có minh chứng.
+1. **Đồng bộ nội dung đã gộp.** PR của năm thành viên đã có trong main. Thành viên cập nhật fork trước khi tạo nhánh cho phần tiếp theo, theo [quy trình Git và GitHub](CONTRIBUTING.md).
+2. **Xác nhận các chính sách còn mở.** Dùng [Fit-Gap](SRS/Fit-Gap.md) để chốt biểu mẫu, quyền, danh sách cho phép và cơ chế lưu. Việc gộp PR chưa xác nhận thay các quyết định G0.
+3. **Triển khai theo phần đã đủ căn cứ.** Đối chiếu [hợp đồng xử lý](SWD/API-Contract.md), Class, ERD và Sequence. Có thể chuẩn bị khung và giao diện tĩnh. Phần đọc dữ liệu thật, xem trước và lưu cần đáp ứng điều kiện trong [thiết kế](SWD/README.md).
+4. **Ghi kết quả thật.** Bài kiểm Lab được ghi riêng tại [phiếu kiểm tra Odoo](reports/2026-12-30-kiem-tra-Odoo.md). TC-01 đến TC-18 tiếp tục chưa chạy cho add-on đồ án.
 
 ## Hồ sơ của nhóm
 

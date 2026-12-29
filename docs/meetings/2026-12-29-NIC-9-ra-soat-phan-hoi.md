@@ -28,3 +28,7 @@ Phương án cho lưu nháp khi có cảnh báo chặn duyệt, danh sách widge
 Kết quả phản hồi cũ của K1 chỉ xác nhận lần lưu K1. Khi muốn sửa tiếp sau K2, phải đọc lại trạng thái mới. Chi tiết này trong báo cáo là phù hợp và cần được giữ khi triển khai.
 
 Chưa đưa nội dung bản sửa từ PR Thanh vào nhánh công việc này. ACT-02 và FLOW-02 trong bản chung chỉ được chuẩn hóa định dạng cùng các sơ đồ khác theo yêu cầu trình bày. Không chạy kiểm thử Odoo hoặc đánh dấu 18 TC đã đạt từ kết quả đọc sơ đồ.
+
+## Theo dõi sau ngày lập phiếu
+
+Ngày 30/12/2026, PR #1 đến #5 đã được gộp. Các nhận xét về PR đang mở, lịch sử yêu cầu còn thiếu hoặc Docker đang dừng ở trên ghi lại thời điểm rà soát ban đầu. Xem [kết quả rà soát sau gộp](2026-12-30-ra-soat-sau-gop.md) và [kiểm tra Odoo](../reports/2026-12-30-kiem-tra-Odoo.md) để biết tình trạng hiện tại. Phiếu này được giữ làm lịch sử, không tự xác nhận các chính sách G0 còn mở.

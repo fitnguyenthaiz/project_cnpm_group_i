@@ -1,8 +1,8 @@
 # Báo cáo cá nhân · Sprint 3
 
-Mỗi thành viên bổ sung phần việc thật vào tệp của mình trước khi gửi Pull Request. Các tệp chưa điền vẫn là mẫu theo phân công. Báo cáo NIC-12 của Thái đã có kết quả rà soát ngày 29/12/2026.
+Các phần việc NIC-8 đến NIC-12 đã được gộp qua PR #1 đến #5. Các tệp dưới đây giữ báo cáo do từng thành viên cập nhật và quá trình rà soát. [Báo cáo Sprint 3](../reports/README.md) ghi tình trạng chung ngày 30/12/2026.
 
-| Thành viên | Mẫu | Điểm cần giải thích khi báo cáo |
+| Thành viên | Báo cáo | Điểm cần giải thích khi báo cáo |
 |---|---|---|
 | Tuấn | [NIC-8](tuan/NIC-8.md) | Ranh giới của người thiết kế và năm thao tác |
 | Thanh | [NIC-9](thanh/NIC-9.md) | Hai làn hoạt động và cách quay lại sửa bố cục |

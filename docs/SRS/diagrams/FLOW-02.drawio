@@ -272,7 +272,7 @@
         <mxCell id="v89" value="!" style="ellipse;html=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontStyle=1;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=2;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="UI-03">
           <mxGeometry x="44" y="422" width="30" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="v90" value="Mẫu riêng có trường bắt buộc bị ẩn và chưa có giá trị.&#10;Chặn duyệt. Chọn Sửa bố cục hoặc Tiếp tục để lưu nháp." style="text;html=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#000000;strokeColor=none;fillColor=none;strokeWidth=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="UI-03">
+        <mxCell id="v90" value="Mẫu riêng có trường bắt buộc bị ẩn và trống. Chặn duyệt.&#10;Chọn Sửa bố cục hoặc Tiếp tục. Lưu nháp chờ G0-5." style="text;html=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#000000;strokeColor=none;fillColor=none;strokeWidth=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="UI-03">
           <mxGeometry x="91" y="402" width="602" height="70" as="geometry" />
         </mxCell>
         <mxCell id="back" value="Sửa bố cục" style="rounded=1;arcSize=14;html=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;spacingRight=0;labelBackgroundColor=none;labelBorderColor=none;" vertex="1" parent="UI-03">

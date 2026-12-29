@@ -1,0 +1,12 @@
+{
+  "name": "studio-mf02-diagram-export",
+  "private": true,
+  "description": "Export integrated STD-MF-02 SVG diagrams to PDF",
+  "scripts": {
+    "export-pdf": "node export_diagram_pdf.cjs"
+  },
+  "dependencies": {
+    "pdf-lib": "1.17.1",
+    "playwright": "1.62.1"
+  }
+}

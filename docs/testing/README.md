@@ -97,9 +97,9 @@ TC-01/TC-03 thuộc UC-01/UC-02 và FLOW-02. Hai Sequence bắt đầu tại UI-
 
 [Fit-Gap](../SRS/Fit-Gap.md) quản lý G0-2/G0-3 về form/quyền/mẫu, G0-4 về widget/toán tử, G0-5 về lưu nháp. Khung critical nêu hợp đồng nguyên tử, không khẳng định cơ chế đã được cài đặt.
 
-Đề xuất để Trung/Thịnh/Thái duyệt tại G0-5: so sánh khóa theo thao tác, view, draft_id, cấu hình gốc chuẩn hóa, impact và các phiên bản đã gửi; không gồm lượt UI, role/sample hay giá trị preview. Phân vùng khóa theo owner/company; giữ kết quả cũ qua các lần lưu khác. Thời hạn giữ, cơ chế đồng thời, cách xác định revision và bằng chứng preview cùng bố cục chưa chốt. Class/ERD cần cập nhật sau khi nhóm thống nhất; NIC-11 không tự xác nhận quyết định này.
+Đề xuất để Trung/Thịnh/Thái duyệt tại G0-5: so sánh khóa theo thao tác, view, draft_id, cấu hình gốc chuẩn hóa, impact và các phiên bản đã gửi; không gồm lượt UI, role/sample hay giá trị preview. Phân vùng khóa theo owner/company; giữ kết quả cũ qua các lần lưu khác. Class/ERD đã có phương án SaveRequest và đề xuất giữ lịch sử khi nháp tồn tại. Cơ chế đồng thời, cách xác định revision, căn cứ preview và xác nhận chính sách lưu trữ tiếp tục chờ G0-5. Việc gộp tài liệu chưa thay cho quyết định này.
 
-Bản .drawio và .svg dùng cùng nội dung, chữ đen và nhãn không nền. PDF tổng hợp tạm giữ theo main để tránh xung đột với PR Class/ERD. Sẽ xuất một bản chung sau khi hai PR được gộp.
+Bản .drawio và .svg dùng cùng nội dung, chữ đen và nhãn không nền. PDF tổng hợp đã được xuất lại ngày 30/12/2026 sau khi cả NIC-10 và NIC-11 được gộp. Bản nguồn, SVG và PDF đã được kiểm tra cùng lượt.
 
 ## Cách ghi kết quả từng lần chạy
 
@@ -112,3 +112,7 @@ Ghi riêng từng biến thể khi một ca có nhiều lần thử. So sánh v�
 ### Bổ sung đối chiếu hợp đồng lưu
 
 Khi tạo mới, gửi view được phép cùng cấu hình và căn cứ nền, bỏ draft_id/version hoặc để máy chủ quy đổi thành null/0 trong nội dung chuẩn hóa. Khi cập nhật, view phải khớp nháp và version bắt buộc có giá trị đã đọc. Bổ sung biến thể view ngoài phạm vi hoặc không khớp nháp vào TC-02, biến thể thiếu version cập nhật vào TC-13. S-06/TC-12/TC-12b còn phụ thuộc nguồn giá trị hoặc bằng chứng preview được máy chủ xác minh tại G0-5. Không dùng cờ của UI làm kết quả kiểm tra. Tất cả các biến thể vẫn chưa chạy.
+
+### Bổ sung kiểm tra thứ tự nhiều nhóm
+
+TC-03b dùng ít nhất hai nhóm phẳng với tên không theo thứ tự chữ cái, chẳng hạn nhóm Z trước nhóm A. Thử các mục cùng nhóm nằm xen trong danh sách, sau đó đổi lần xuất hiện đầu của hai nhóm. Máy chủ phải suy ra group_order theo lần xuất hiện đầu sau chuẩn hóa tên, hiển thị theo (group_order, position) và giữ tab_order độc lập. Lưu rồi mở lại để đối chiếu thứ tự. API tiếp tục dùng group ánh xạ tới group_name. Không nhận group_order tự khai để đổi quy tắc. Đây là biến thể của TC-03 theo phương án G0-5, chưa chạy.
