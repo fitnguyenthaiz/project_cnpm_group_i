@@ -82,7 +82,7 @@
     <text x="1020.0" y="1165.3" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="20.0" font-weight="normal" fill="#000000">LayoutDraft · LayoutItem · VisibilityRule</text>
     <text x="1020.0" y="1192.3" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="20.0" font-weight="normal" fill="#000000">Phiên bản nháp và căn cứ nền</text>
     <text x="1020.0" y="1219.3" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="20.0" font-weight="normal" fill="#000000">Mô tả tác động, chủ sở hữu, công ty</text>
-    <text x="1020.0" y="1246.3" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="20.0" font-weight="normal" fill="#000000">Lịch sử yêu cầu lưu · đề xuất G0-5</text>
+    <text x="1020.0" y="1246.3" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="20.0" font-weight="normal" fill="#000000">Lịch sử yêu cầu lưu · SaveRequest (G0-5)</text>
   </g>
   <g id="label-web">
     <text x="1662.5" y="289.115" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21.0" font-weight="normal" fill="#000000">Odoo · web</text>

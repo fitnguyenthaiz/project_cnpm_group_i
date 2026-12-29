@@ -1,10 +1,14 @@
 # Biên bản rà soát thiết kế Sprint 3
 
+## Rà soát sau gộp ngày 30/12/2026
+
+[Phiếu rà soát sau gộp](2026-12-30-ra-soat-sau-gop.md) ghi nhận PR #1 đến #5 đã được tích hợp, các chỉnh sửa đồng bộ, kết quả kiểm tra tài liệu và các mục G0 còn mở. [Phiếu kiểm tra Odoo](../reports/2026-12-30-kiem-tra-Odoo.md) ghi bằng chứng chạy Lab cùng ngày. Đây là kết quả rà soát, chưa ghi nhận một cuộc họp hoặc phê duyệt tập thể mới.
+
 ## Rà soát NIC-12 ngày 29/12/2026
 
 [Phiếu rà soát của Thái](2026-12-29-NIC-12-ra-soat-thiet-ke.md) ghi kết quả đối chiếu các sơ đồ, liên kết PR đã đọc, điểm cần phối hợp và phần có thể chuẩn bị để code. Đây là kết quả rà soát tài liệu, chưa ghi nhận cuộc họp hoặc xác nhận tập thể.
 
-[Đối chiếu bản sửa của Thanh](2026-12-29-NIC-9-ra-soat-phan-hoi.md) ghi nhận ba góp ý về quyền trường nguồn, yêu cầu gửi lại và đường sửa lỗi đã được xử lý đúng trong thiết kế. PR tiếp tục chờ quyết định duyệt và gộp.
+[Đối chiếu bản sửa của Thanh](2026-12-29-NIC-9-ra-soat-phan-hoi.md) ghi nhận ba góp ý về quyền trường nguồn, yêu cầu gửi lại và đường sửa lỗi đã được xử lý đúng trong thiết kế. PR đã được gộp. Phiếu giữ nhận xét ở thời điểm rà soát ban đầu.
 
 ## Phạm vi đã xác nhận trước cuộc họp
 

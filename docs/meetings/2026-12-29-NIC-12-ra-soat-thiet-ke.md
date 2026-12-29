@@ -52,3 +52,7 @@ Chưa đủ cơ sở kết luận toàn bộ thiết kế đã sẵn sàng để
 Kiểm tra nguồn XML và SVG hợp lệ, chiều mũi tên phụ thuộc, nhãn dữ liệu đọc/ghi, phạm vi MF-04 và các đường dẫn nội bộ. Mở ảnh xuất để kiểm tra chữ tiếng Việt, bố cục trắng đen và độ rõ của đường nối.
 
 Theo yêu cầu trình bày bổ sung, cả 10 sơ đồ trên máy dùng chữ đen và nhãn luồng không có nền. Đã bỏ các hình chữ nhật trắng sau nhãn, dời nhãn D06/D07, các nhãn phụ thuộc của PKG-02 và nhãn điều kiện/cảnh báo trong hai Sequence. Giữ nguyên nội dung nhãn và các điểm đầu, cuối của luồng. Tệp nguồn, SVG, PNG của BFD và PDF 10 trang đã được đồng bộ. Việc chỉnh định dạng các sơ đồ chung không đưa nội dung mới từ PR thành viên vào nhánh. Các kiểm tra này chỉ xác nhận chất lượng tài liệu.
+
+## Theo dõi sau ngày lập phiếu
+
+Ngày 30/12/2026, PR #1 đến #5 đã được gộp. Các nhận xét về PR đang mở, lịch sử yêu cầu còn thiếu hoặc Docker đang dừng ở trên ghi lại thời điểm rà soát ban đầu. Xem [kết quả rà soát sau gộp](2026-12-30-ra-soat-sau-gop.md) và [kiểm tra Odoo](../reports/2026-12-30-kiem-tra-Odoo.md) để biết tình trạng hiện tại. Phiếu này được giữ làm lịch sử, không tự xác nhận các chính sách G0 còn mở.

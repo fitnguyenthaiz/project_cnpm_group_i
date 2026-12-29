@@ -735,8 +735,8 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="start" font-size="20px">
-                <text x="1026" y="1220" fill="#000000">Mẫu riêng có trường bắt buộc bị ẩn và chưa có giá trị.</text>
-                <text x="1026" y="1244" fill="#000000">Chặn duyệt. Chọn Sửa bố cục hoặc Tiếp tục để lưu nháp.</text>
+                <text x="1026" y="1220" fill="#000000">Mẫu riêng có trường bắt buộc bị ẩn và trống. Chặn duyệt.</text>
+                <text x="1026" y="1244" fill="#000000">Chọn Sửa bố cục hoặc Tiếp tục. Lưu nháp chờ G0-5.</text>
               </g>
             </g>
           </g>

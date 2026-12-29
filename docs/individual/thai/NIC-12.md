@@ -36,3 +36,11 @@ Docker Engine đang dừng ở lượt rà soát này. Không có kết quả ch
 - Trung và Thịnh hoàn thiện thiết kế dữ liệu, Sequence cùng chính sách gửi lại. Thái tổng hợp kết luận sau khi nhận xác nhận. Việc nghiệm thu toàn bộ thiết kế vẫn còn mở.
 
 [Quay lại danh sách nhóm](../README.md)
+
+## Tổng hợp sau gộp ngày 30/12/2026
+
+PR #1 đến #5 đã được gộp. Đã đối chiếu lại bài chính thức của các thành viên, cập nhật README, báo cáo chung, Fit-Gap, bảng truy vết và đặc tả. Thứ tự nhiều nhóm được đưa vào ca kiểm tra TC-03b. Nhãn cảnh báo trong Activity/Flow giữ rõ trạng thái đề xuất G0-5, Package nêu SaveRequest theo thiết kế dữ liệu đã tích hợp. PDF chung được xuất lại từ đủ 10 SVG.
+
+Đã kiểm tra Odoo đang chạy và bài kiểm Lab chỉ đọc đạt 8 tổ hợp cùng một trường hợp từ chối. Giao diện đã được xem với bốn lựa chọn R1/R2 và M1/M2. Chưa cài hoặc viết add-on erp_studio_student, chưa chạy 18 ca kiểm thử chính thức. Các nhận xét Docker dừng hoặc PR chưa gộp ở các mục trên ghi nhận lượt rà soát trước.
+
+[Kết quả sau gộp](../../meetings/2026-12-30-ra-soat-sau-gop.md) và [phiếu kiểm tra Odoo](../../reports/2026-12-30-kiem-tra-Odoo.md) giữ bằng chứng và những phần còn cần nhóm xác nhận.

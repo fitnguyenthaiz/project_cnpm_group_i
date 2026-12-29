@@ -650,8 +650,8 @@
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="22px">
                 <text x="1225" y="1440" fill="#000000">Cảnh báo chặn duyệt.</text>
-                <text x="1225" y="1466" fill="#000000">Vẫn cho lưu nháp</text>
-                <text x="1225" y="1492" fill="#000000">để sửa.</text>
+                <text x="1225" y="1466" fill="#000000">Đề xuất cho lưu nháp</text>
+                <text x="1225" y="1492" fill="#000000">để sửa, chờ G0-5.</text>
               </g>
             </g>
           </g>
@@ -820,9 +820,9 @@
             </g>
             <g>
               <g fill="#000000" font-family="Arial, sans-serif" text-anchor="middle" font-size="21px">
-                <text x="838" y="2781.5" fill="#000000">Kiểm tra lại cảnh báo chặn duyệt.</text>
-                <text x="838" y="2806.5" fill="#000000">Vẫn cho lưu nháp nếu chỉ có</text>
-                <text x="838" y="2831.5" fill="#000000">trường bắt buộc bị ẩn và trống.</text>
+                <text x="838" y="2781.5" fill="#000000">Kiểm tra cảnh báo chặn duyệt.</text>
+                <text x="838" y="2806.5" fill="#000000">Đề xuất cho lưu nháp khi bắt buộc</text>
+                <text x="838" y="2831.5" fill="#000000">bị ẩn và trống, chờ G0-5.</text>
               </g>
             </g>
           </g>
